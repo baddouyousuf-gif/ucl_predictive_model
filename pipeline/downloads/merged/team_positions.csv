@@ -1,0 +1,643 @@
+team,player,position,avg_x,avg_y,minutes,starts,touches_per_90,main_eleven,games
+AEK Athens,Filipe Relvas,Defender,34.261,67.978,1980.0,22,86.955,1,22
+AEK Athens,Harold Moukoudi,Defender,33.077,37.108,1980.0,22,67.0,1,22
+AEK Athens,Stavros Pilios,Defender,47.609,84.208,1961.0,22,67.098,1,22
+AEK Athens,Luka Jović,Striker,61.593,50.804,1770.0,21,27.78,1,22
+AEK Athens,Lazaros Rota,Defender,47.351,20.494,1752.0,20,69.195,1,22
+AEK Athens,Răzvan Marin,Midfielder,49.641,49.609,1611.0,18,83.137,1,22
+AEK Athens,Lovro Majer,Midfielder,55.99,44.803,1431.0,18,68.581,1,22
+AEK Athens,Aboubakary Koïta,Midfielder,62.408,45.326,1301.0,14,55.126,1,22
+AEK Athens,Milán Vitális,Midfielder,49.326,49.317,1041.0,13,59.671,1,22
+AEK Athens,Thomas Strakosha,Goalkeeper,8.4,49.848,1080.0,12,39.0,1,22
+AEK Athens,Barnabás Varga,Striker,61.23,45.284,994.0,11,30.388,1,22
+AEK Athens,Alberto Brignoli,Goalkeeper,8.902,49.446,900.0,10,39.5,0,22
+AEK Athens,Mijat Gaćinović,Midfielder,55.761,48.154,775.0,9,55.928,0,22
+AEK Athens,Kaan Kairinen,Midfielder,45.465,49.255,596.0,7,60.057,0,22
+AEK Athens,Zine,Striker,64.933,51.121,829.0,6,38.6,0,22
+AEK Athens,Petros Mantalos,Midfielder,62.368,62.938,499.0,5,69.294,0,22
+Arsenal,Gabriel Magalhães,Defender,38.208,67.947,1980.0,22,75.091,1,22
+Arsenal,David Raya,Goalkeeper,11.757,49.151,1870.0,21,51.497,1,22
+Arsenal,Declan Rice,Defensive Midfielder,49.838,45.244,1756.0,20,94.013,1,22
+Arsenal,Martin Ødegaard,Attacking Midfielder,60.139,39.469,1669.0,20,80.57,1,22
+Arsenal,Ezri Konsa,Defender,37.917,33.606,1558.0,18,70.976,1,22
+Arsenal,Noni Madueke,Attacking Midfielder,67.699,26.075,1320.0,15,57.571,1,22
+Arsenal,Kai Havertz,Striker,64.863,43.121,1263.0,15,36.935,1,22
+Arsenal,Riccardo Calafiori,Defender,49.365,74.793,1152.0,14,53.219,1,22
+Arsenal,Ben White,Defender,54.911,18.523,997.0,13,72.457,1,22
+Arsenal,Bruno Guimarães,Defensive Midfielder,50.541,48.358,1118.0,12,75.857,1,22
+Arsenal,Christos Tzolis,Attacking Midfielder,66.225,77.795,986.0,12,51.827,1,22
+Arsenal,Jurriën Timber,Defender,53.913,23.323,945.0,9,66.68,0,22
+Arsenal,Myles Lewis-Skelly,Defensive Midfielder,52.425,57.077,726.0,9,71.076,0,22
+Arsenal,Bukayo Saka,Attacking Midfielder,66.846,20.165,706.0,9,60.132,0,22
+Arsenal,Eberechi Eze,Attacking Midfielder,65.064,75.542,854.0,8,53.571,0,22
+Arsenal,Viktor Gyökeres,Striker,68.295,53.893,751.0,7,28.022,0,22
+Arsenal,Piero Hincapié,Defender,50.444,79.555,676.0,6,59.128,0,22
+Arsenal,Mikel Merino,Defensive Midfielder,55.479,55.959,628.0,6,57.6,0,22
+Aston Villa,Zion Suzuki,Goalkeeper,9.841,49.893,1890.0,21,54.333,1,22
+Aston Villa,Nicolas Jackson,Striker,63.605,58.9,1681.0,21,33.783,1,22
+Aston Villa,Victor Nilsson Lindelöf,Defender,33.555,34.392,1767.0,20,67.385,1,22
+Aston Villa,John McGinn,Attacking Midfielder,56.804,33.661,1743.0,20,49.64,1,22
+Aston Villa,Boubacar Kamara,Defensive Midfielder,44.976,42.128,1691.0,20,62.377,1,22
+Aston Villa,Ian Maatsen,Defender,47.286,82.646,1500.0,17,66.66,1,22
+Aston Villa,Pau Torres,Defender,35.388,68.406,1387.0,16,75.828,1,22
+Aston Villa,Johan Manzambi,Attacking Midfielder,58.18,63.082,1163.0,16,51.972,1,22
+Aston Villa,João Gomes,Defensive Midfielder,47.907,57.078,1072.0,13,64.703,1,22
+Aston Villa,Matty Cash,Defender,44.26,16.524,1126.0,12,62.445,1,22
+Aston Villa,Emiliano Buendía,Attacking Midfielder,57.462,58.635,1074.0,12,55.879,1,22
+Aston Villa,Alysson,Attacking Midfielder,61.812,20.61,872.0,10,43.495,0,22
+Aston Villa,Taylor Harwood-Bellis,Defender,40.937,26.201,743.0,8,75.043,0,22
+Aston Villa,Tyrone Mings,Defender,32.591,70.441,708.0,7,69.951,0,22
+Aston Villa,Ross Barkley,Defensive Midfielder,50.99,60.55,649.0,6,72.511,0,22
+Aston Villa,Aaron Wan-Bissaka,Defender,46.424,34.772,524.0,6,68.478,0,22
+Aston Villa,Leon Goretzka,Defensive Midfielder,47.45,50.966,466.0,5,54.059,0,22
+Aston Villa,George Hemmings,Attacking Midfielder,54.02,76.571,456.0,5,32.992,0,22
+Aston Villa,Ibrahim Mbaye,Attacking Midfielder,63.091,57.317,620.0,4,56.951,0,22
+Atletico Madrid,Jan Oblak,Goalkeeper,8.743,48.511,2160.0,24,46.125,1,24
+Atletico Madrid,Dávid Hancko,Defender,35.117,70.21,1923.0,21,86.048,1,24
+Atletico Madrid,Marcos Llorente,Defender,45.201,20.086,1904.0,21,81.25,1,24
+Atletico Madrid,Alejandro Grimaldo,Defender,49.022,80.072,1875.0,20,76.414,1,24
+Atletico Madrid,Giuliano Simeone,Midfielder,54.901,23.632,1824.0,20,63.921,1,24
+Atletico Madrid,Pablo Barrios,Midfielder,50.256,40.925,1464.0,19,87.484,1,24
+Atletico Madrid,Lee Kang-In,Striker,60.001,32.382,1407.0,18,64.648,1,24
+Atletico Madrid,Álex Baena,Midfielder,56.289,62.828,1401.0,18,67.104,1,24
+Atletico Madrid,Marc Pubill,Defender,36.123,28.963,1389.0,15,75.597,1,24
+Atletico Madrid,Julián Álvarez,Striker,60.602,55.016,1170.0,12,52.15,1,24
+Atletico Madrid,Koke,Midfielder,48.901,45.327,1152.0,12,96.975,1,24
+Atletico Madrid,Johnny Cardoso,Midfielder,48.96,59.225,960.0,10,82.039,0,24
+Atletico Madrid,Robin Le Normand,Defender,34.37,50.757,870.0,9,64.478,0,24
+Atletico Madrid,Morten Hjulmand,Midfielder,45.08,52.775,811.0,9,77.727,0,24
+Atletico Madrid,Cristian Romero,Defender,36.257,40.402,741.0,9,87.085,0,24
+Atletico Madrid,Ademola Lookman,Striker,66.632,76.285,735.0,9,44.056,0,24
+Atletico Madrid,Jonathan David,Striker,64.043,42.41,754.0,7,38.571,0,24
+Barcelona,Joan García,Goalkeeper,12.169,49.513,1998.0,23,46.351,1,24
+Barcelona,Pau Cubarsí,Defender,38.212,39.251,1682.0,19,105.838,1,24
+Barcelona,Gerard Martín,Defender,40.616,74.024,1625.0,19,89.082,1,24
+Barcelona,Lamine Yamal,Striker,67.755,22.834,1597.0,19,82.336,1,24
+Barcelona,Raphinha,Striker,64.194,44.545,1568.0,19,48.54,1,24
+Barcelona,Anthony Gordon,Striker,66.059,76.834,1506.0,18,54.856,1,24
+Barcelona,Pedri,Midfielder,54.808,54.953,1478.0,18,103.59,1,24
+Barcelona,Fermín López,Midfielder,58.14,37.859,1482.0,17,72.937,1,24
+Barcelona,Rodri,Midfielder,49.48,48.676,1355.0,16,123.487,1,24
+Barcelona,Eric García,Defender,43.83,39.874,1250.0,15,106.653,1,24
+Barcelona,João Cancelo,Defender,50.564,76.881,1122.0,12,87.513,1,24
+Barcelona,Karim Adeyemi,Striker,66.85,51.99,1047.0,11,61.72,0,24
+Barcelona,Dani Olmo,Midfielder,58.969,52.994,989.0,11,81.595,0,24
+Barcelona,Jules Koundé,Defender,45.642,19.964,1025.0,10,98.839,0,24
+Barcelona,Xavi Espart,Defender,49.853,70.621,742.0,9,82.914,0,24
+Barcelona,Marc Bernal,Defensive Midfielder,50.742,45.426,733.0,6,78.488,0,24
+Barcelona,Andreas Christensen,Defender,40.173,56.931,557.0,5,91.718,0,24
+Barcelona,Gabriel Jesus,Striker,67.419,55.264,482.0,4,42.508,0,24
+Bayern Munich,Dayot Upamecano,Defender,43.782,34.604,1510.0,17,101.181,1,20
+Bayern Munich,Aleksandar Pavlović,Defensive Midfielder,54.482,58.323,1354.0,16,120.643,1,20
+Bayern Munich,Michael Olise,Attacking Midfielder,68.168,25.93,1314.0,15,99.977,1,20
+Bayern Munich,Josip Stanišić,Defender,53.326,44.83,1275.0,14,90.956,1,20
+Bayern Munich,Joshua Kimmich,Defensive Midfielder,54.62,39.841,1225.0,14,123.225,1,20
+Bayern Munich,Harry Kane,Striker,60.258,55.939,1095.0,13,42.343,1,20
+Bayern Munich,Lennart Karl,Attacking Midfielder,64.509,27.008,1003.0,13,62.173,1,20
+Bayern Munich,Jonathan Tah,Defender,42.406,59.95,1087.0,12,91.565,1,20
+Bayern Munich,Nathaniel Brown,Attacking Midfielder,60.095,68.895,1080.0,12,60.361,1,20
+Bayern Munich,Konrad Laimer,Defender,57.89,22.296,1034.0,12,85.225,1,20
+Bayern Munich,Tom Bischof,Defensive Midfielder,52.985,51.974,1092.0,11,118.609,1,20
+Bayern Munich,Kim Min-Jae,Defender,40.996,53.29,1001.0,11,92.627,0,20
+Bayern Munich,Luis Díaz,Attacking Midfielder,69.649,75.536,982.0,10,70.532,0,20
+Bayern Munich,Alphonso Davies,Defender,58.516,79.519,932.0,9,87.5,0,20
+Bayern Munich,Jonas Urbig,Goalkeeper,12.562,49.841,856.0,9,57.111,0,20
+Bayern Munich,Manuel Neuer,Goalkeeper,13.828,48.295,674.0,8,42.463,0,20
+Bayern Munich,Ismael Saibari,Attacking Midfielder,65.504,58.749,493.0,6,51.13,0,20
+Bodo/Glimt,Fredrik Sjøvold,Defender,52.123,21.632,3414.0,39,99.596,1,39
+Bodo/Glimt,Odin Lurås Bjørtuft,Defender,45.756,41.182,3376.0,38,111.06,1,39
+Bodo/Glimt,Ole Blomberg,Striker,69.572,27.816,3104.0,38,58.124,1,39
+Bodo/Glimt,Nikita Haikin,Goalkeeper,11.91,48.384,3315.0,37,41.538,1,39
+Bodo/Glimt,Patrick Berg,Midfielder,55.358,47.088,3260.0,36,85.471,1,39
+Bodo/Glimt,Sondre Brunstad Fet,Midfielder,60.303,57.935,2760.0,33,54.388,1,39
+Bodo/Glimt,Jens Petter Hauge,Midfielder,68.372,71.977,2613.0,30,90.437,1,39
+Bodo/Glimt,Sondre Auklend,Midfielder,61.433,41.426,2599.0,29,65.249,1,39
+Bodo/Glimt,Fredrik André Bjørkan,Defender,55.357,80.458,2444.0,27,100.833,1,39
+Bodo/Glimt,Andreas Helmersen,Striker,62.531,52.089,1749.0,17,30.022,1,39
+Bodo/Glimt,Haitam Aleesami,Defender,44.492,64.753,1733.0,17,114.658,1,39
+Bodo/Glimt,Ola Brynhildsen,Striker,69.57,65.397,1516.0,17,39.137,0,39
+Bodo/Glimt,Jostein Gundersen,Defender,43.062,60.426,1320.0,16,108.472,0,39
+Bodo/Glimt,Isak Dybvik Määttä,Defender,59.949,75.314,1354.0,12,90.645,0,39
+Bodo/Glimt,K. Høgh,Striker,68.905,53.118,939.0,12,26.262,0,39
+Bodo/Glimt,Håkon Evjen,Midfielder,59.883,36.522,753.0,9,58.707,0,39
+Borussia Dortmund,Gregor Kobel,Goalkeeper,10.566,49.503,1620.0,18,45.944,1,20
+Borussia Dortmund,Waldemar Anton,Defender,39.861,44.612,1483.0,17,86.62,1,20
+Borussia Dortmund,Joane Gadou,Defender,43.181,24.939,1465.0,17,83.585,1,20
+Borussia Dortmund,Felix Nmecha,Midfielder,55.469,60.459,1450.0,17,69.29,1,20
+Borussia Dortmund,Nico Schlotterbeck,Defender,40.616,66.596,1427.0,16,93.532,1,20
+Borussia Dortmund,Daniel Svensson,Midfielder,51.423,72.861,1411.0,16,62.071,1,20
+Borussia Dortmund,Serhou Guirassy,Striker,64.591,53.449,1343.0,16,37.203,1,20
+Borussia Dortmund,Joey Veerman,Midfielder,48.192,47.251,1376.0,15,93.694,1,20
+Borussia Dortmund,Jobe Bellingham,Midfielder,52.48,43.752,1340.0,15,68.391,1,20
+Borussia Dortmund,Julian Ryerson,Midfielder,57.736,17.147,1278.0,14,69.874,1,20
+Borussia Dortmund,Maximilian Beier,Midfielder,58.725,60.389,1270.0,14,53.646,1,20
+Borussia Dortmund,Fábio Silva,Striker,63.333,55.665,1037.0,11,42.609,0,20
+Borussia Dortmund,Ramy Bensebaini,Defender,46.07,74.241,648.0,7,81.731,0,20
+Borussia Dortmund,Konstantinos Karetsas,Attacking Midfielder,63.085,31.938,576.0,7,63.134,0,20
+Borussia Dortmund,Ethan Nwaneri,Attacking Midfielder,59.045,36.376,503.0,5,57.115,0,20
+Borussia Dortmund,Carney Chukwuemeka,Attacking Midfielder,58.998,47.939,439.0,5,64.788,0,20
+Borussia Dortmund,Marcel Sabitzer,Attacking Midfielder,66.684,67.092,388.0,3,53.163,0,20
+Club Brugge,Yann Sommer,Goalkeeper,12.162,49.372,1890.0,21,58.333,1,21
+Club Brugge,Brandon Mechele,Defender,38.12,67.675,1890.0,21,99.762,1,21
+Club Brugge,Joaquin Seys,Defender,50.251,78.47,1878.0,21,82.859,1,21
+Club Brugge,Hans Vanaken,Defensive Midfielder,50.563,54.614,1780.0,20,95.865,1,21
+Club Brugge,Nicolò Tresoldi,Striker,60.934,51.514,1710.0,20,35.543,1,21
+Club Brugge,Carlos Forbs,Attacking Midfielder,70.664,19.318,1703.0,20,58.027,1,21
+Club Brugge,Kyriani Sabbe,Defender,49.326,21.295,1567.0,20,103.267,1,21
+Club Brugge,Freddie Potts,Defensive Midfielder,48.313,47.747,1710.0,19,82.013,1,21
+Club Brugge,Hugo Vetlesen,Attacking Midfielder,58.794,35.185,1288.0,16,53.077,1,21
+Club Brugge,Jorne Spileers,Defender,36.581,38.467,1063.0,12,100.122,1,21
+Club Brugge,Lee Han-Beom,Defender,37.044,36.392,936.0,10,105.6,1,21
+Club Brugge,Félix Lemaréchal,Attacking Midfielder,62.31,70.093,883.0,9,71.636,0,21
+Club Brugge,Jan Virgili,Attacking Midfielder,62.284,80.79,821.0,9,52.558,0,21
+Club Brugge,Mamadou Diakhon,Attacking Midfielder,71.545,81.275,499.0,5,66.154,0,21
+Club Brugge,Cheveyo Tsawa,Attacking Midfielder,55.626,42.757,433.0,4,80.122,0,21
+Club Brugge,Romeo Vermant,Attacking Midfielder,71.88,43.673,381.0,3,26.053,0,21
+Como,Jacobo Ramón,Defender,39.206,32.945,1921.0,20,102.65,1,22
+Como,Nico Paz,Attacking Midfielder,60.2,36.322,1714.0,20,79.292,1,22
+Como,Lucas Da Cunha,Attacking Midfielder,54.615,43.175,1616.0,20,84.744,1,22
+Como,T. Douvikas,Striker,66.949,46.82,1667.0,19,22.201,1,22
+Como,Yan Couto,Defender,53.568,17.261,1561.0,18,85.488,1,22
+Como,Jean Butez,Goalkeeper,10.745,49.113,1530.0,17,52.412,1,22
+Como,Álex Valle,Defender,48.049,80.321,1317.0,16,76.756,1,22
+Como,Máximo Perrone,Defensive Midfielder,48.549,46.951,1346.0,15,95.591,1,22
+Como,Martin Baturina,Attacking Midfielder,62.868,68.937,1084.0,15,64.178,1,22
+Como,Luis Milla,Defensive Midfielder,49.174,55.628,1178.0,14,99.658,1,22
+Como,Trevoh Chalobah,Defender,37.289,55.049,1155.0,14,87.117,1,22
+Como,Marc-Oliver Kempf,Defender,36.189,67.015,1112.0,12,88.43,0,22
+Como,Assane Diao,Attacking Midfielder,66.666,26.446,753.0,9,59.718,0,22
+Como,Maxence Caqueret,Attacking Midfielder,56.231,63.945,733.0,8,64.021,0,22
+Como,Kaiki Bruno,Defender,53.944,82.599,771.0,7,66.324,0,22
+Como,Samuele Ricci,Defensive Midfielder,50.592,44.746,565.0,5,93.6,0,22
+Como,Robert Sánchez,Goalkeeper,12.252,48.873,450.0,5,44.4,0,22
+Fenerbahce,Milan Škriniar,Defender,34.803,33.102,2499.0,28,79.988,1,28
+Fenerbahce,Mattéo Guendouzi,Defensive Midfielder,49.956,48.995,2141.0,24,67.198,1,28
+Fenerbahce,Mason Greenwood,Attacking Midfielder,59.524,33.174,2004.0,24,61.983,1,28
+Fenerbahce,Ederson,Goalkeeper,9.763,50.277,2070.0,23,52.522,1,28
+Fenerbahce,Nélson Semedo,Defender,45.004,17.59,1968.0,23,65.846,1,28
+Fenerbahce,N'Golo Kanté,Defensive Midfielder,50.73,51.804,1920.0,22,66.963,1,28
+Fenerbahce,Archie Brown,Defender,47.228,82.352,1828.0,20,65.487,1,28
+Fenerbahce,Nathan Aké,Defender,35.88,65.522,1704.0,20,70.89,1,28
+Fenerbahce,Oğuz Aydın,Attacking Midfielder,64.212,61.077,1473.0,16,66.088,1,28
+Fenerbahce,Vedat Muriqi,Striker,61.537,48.422,1405.0,16,34.495,1,28
+Fenerbahce,İrfan Kahveci,Attacking Midfielder,59.617,38.071,1298.0,15,58.915,1,28
+Fenerbahce,Kerem Aktürkoglu,Attacking Midfielder,59.601,73.181,1288.0,15,44.833,0,28
+Fenerbahce,İsmail Yüksek,Defensive Midfielder,45.924,48.729,1101.0,11,76.469,0,28
+Fenerbahce,Romelu Lukaku,Striker,61.541,46.597,741.0,7,28.102,0,28
+Fenerbahce,Levent Mercan,Defender,52.31,84.415,688.0,7,87.824,0,28
+Fenerbahce,Talisca,Striker,62.209,44.576,564.0,7,32.713,0,28
+Fenerbahce,Kojo Peprah Oppong,Defender,34.589,69.765,674.0,6,63.314,0,28
+Feyenoord,Mika Mármol,Defender,41.161,72.881,2033.0,23,90.133,1,23
+Feyenoord,Givairo Read,Defender,50.265,20.578,1967.0,23,73.711,1,23
+Feyenoord,Gjivai Zechiël,Midfielder,57.352,42.575,1766.0,21,64.41,1,23
+Feyenoord,Luciano Valente,Striker,58.14,69.653,1762.0,21,73.736,1,23
+Feyenoord,Charles Vanhoutte,Midfielder,48.968,46.394,1580.0,21,77.802,1,23
+Feyenoord,Anis Hadj Moussa,Striker,68.322,19.886,1767.0,20,62.954,1,23
+Feyenoord,Tjark Ernst,Goalkeeper,9.447,49.207,1530.0,17,47.294,1,23
+Feyenoord,Oussama Targhalline,Midfielder,53.419,55.562,1490.0,17,82.565,1,23
+Feyenoord,Nacho Ferri,Striker,60.739,52.722,1356.0,17,33.463,1,23
+Feyenoord,Javi López,Defender,51.149,85.039,1176.0,13,70.287,1,23
+Feyenoord,Tsuyoshi Watanabe,Defender,38.956,35.267,1174.0,13,75.514,1,23
+Feyenoord,Jeremiah St. Juste,Defender,34.317,48.856,912.0,11,70.855,0,23
+Feyenoord,Thijs Kraaijeveld,Defender,36.614,45.472,760.0,9,85.513,0,23
+Feyenoord,Florian Kastenmeier,Goalkeeper,13.041,49.7,540.0,6,60.833,0,23
+Feyenoord,Gaoussou Diarra,Striker,62.835,70.336,512.0,6,52.402,0,23
+Feyenoord,Sem Steijn,Midfielder,58.943,56.869,428.0,2,40.958,0,23
+Galatasaray,Uğurcan Çakır,Goalkeeper,12.455,49.253,1890.0,21,52.619,1,22
+Galatasaray,Yunus Akgün,Attacking Midfielder,59.029,27.982,1678.0,21,58.836,1,22
+Galatasaray,Lucas Torreira,Defensive Midfielder,49.802,45.342,1660.0,21,66.199,1,22
+Galatasaray,Davinson Sánchez,Defender,36.3,34.94,1760.0,20,76.551,1,22
+Galatasaray,Barış Alper Yılmaz,Attacking Midfielder,66.126,56.642,1608.0,19,47.271,1,22
+Galatasaray,Ismail Jakobs,Defender,45.563,78.717,1533.0,18,63.101,1,22
+Galatasaray,Aleksey Batrakov,Attacking Midfielder,59.962,51.774,1352.0,17,61.938,1,22
+Galatasaray,Roland Sallai,Defender,50.636,21.355,1401.0,16,73.444,1,22
+Galatasaray,Abdülkerim Bardakci,Defender,37.073,70.019,1389.0,16,73.46,1,22
+Galatasaray,Gabriel Sara,Defensive Midfielder,55.277,56.878,1292.0,15,80.017,1,22
+Galatasaray,Mario Lemina,Defensive Midfielder,43.887,53.768,1002.0,12,59.933,1,22
+Galatasaray,Eren Elmalı,Defender,52.199,83.474,954.0,10,62.594,0,22
+Galatasaray,Victor Osimhen,Striker,73.598,50.338,819.0,10,27.246,0,22
+Galatasaray,Deniz Gül,Striker,75.753,55.592,730.0,7,24.59,0,22
+Galatasaray,Wilfried Singo,Defender,42.14,30.162,618.0,6,65.0,0,22
+Galatasaray,Rafael Leão,Attacking Midfielder,64.204,78.774,591.0,6,61.078,0,22
+Galatasaray,Leroy Sané,Attacking Midfielder,62.348,30.213,684.0,5,56.693,0,22
+Inter Milan,Nicolò Barella,Midfielder,55.934,35.367,1701.0,20,81.63,1,22
+Inter Milan,Manuel Akanji,Defender,38.549,45.153,1649.0,18,88.745,1,22
+Inter Milan,Josep Martínez,Goalkeeper,10.094,49.482,1530.0,17,50.529,1,22
+Inter Milan,Marcus Thuram,Striker,67.13,50.359,1407.0,17,37.884,1,22
+Inter Milan,Federico Dimarco,Midfielder,54.891,82.972,1405.0,17,85.616,1,22
+Inter Milan,Yann Aurel Bisseck,Defender,41.833,36.791,1323.0,15,80.67,1,22
+Inter Milan,Alessandro Bastoni,Defender,43.648,69.476,1213.0,15,102.16,1,22
+Inter Milan,Carlos Augusto,Defender,46.37,76.022,1217.0,13,80.221,1,22
+Inter Milan,Andy Diouf,Midfielder,58.763,20.445,1122.0,13,64.519,1,22
+Inter Milan,Francesco Pio Esposito,Striker,60.906,52.653,1112.0,13,38.558,1,22
+Inter Milan,Petar Sučić,Midfielder,54.326,54.288,1142.0,12,75.437,1,22
+Inter Milan,Piotr Zieliński,Midfielder,51.261,57.698,962.0,11,69.877,0,22
+Inter Milan,Lautaro Martínez,Striker,63.958,53.699,950.0,11,52.153,0,22
+Inter Milan,Hakan Çalhanoğlu,Midfielder,49.606,50.044,761.0,11,95.109,0,22
+Inter Milan,Djed Spence,Midfielder,50.471,16.821,788.0,8,77.368,0,22
+Inter Milan,Benjamin Pavard,Defender,38.663,25.219,608.0,7,84.817,0,22
+Inter Milan,Henrikh Mkhitaryan,Midfielder,53.066,67.2,561.0,6,82.174,0,22
+Inter Milan,Ivan Provedel,Goalkeeper,10.462,48.058,450.0,5,46.2,0,22
+Inter Milan,Curtis Jones,Midfielder,58.027,62.159,463.0,3,89.231,0,22
+Inter Milan,Ange-Yoan Bonny,Striker,71.348,46.125,436.0,2,36.0,0,22
+LASK,Alemão,Defender,37.882,56.1,2068.0,24,81.252,1,24
+LASK,Xavier Mbuyamba,Defender,39.479,29.711,2008.0,22,72.345,1,24
+LASK,Lukas Jungwirth,Goalkeeper,11.664,51.062,1960.0,22,46.469,1,24
+LASK,Sascha Horvath,Midfielder,59.057,68.114,1798.0,21,71.979,1,24
+LASK,Kasper Jørgensen,Midfielder,54.89,16.492,1615.0,19,54.83,1,24
+LASK,Robert Ljubičić,Midfielder,56.459,44.12,1569.0,19,60.874,1,24
+LASK,Andrés Andrade,Defender,43.232,76.092,1515.0,17,85.47,1,24
+LASK,Melayro Bogarde,Midfielder,51.267,55.151,1398.0,16,66.781,1,24
+LASK,Christoph Lang,Striker,66.796,68.834,1141.0,14,42.095,1,24
+LASK,Moses Usor,Striker,69.193,43.358,1185.0,13,49.848,1,24
+LASK,Samuel Adeniran,Striker,63.946,55.005,1128.0,13,34.101,1,24
+LASK,Yvan Dibango,Midfielder,53.704,85.275,1067.0,12,70.926,0,24
+LASK,George Bello,Midfielder,56.587,85.169,1063.0,11,58.806,0,24
+LASK,Kryštof Daněk,Midfielder,58.862,31.7,930.0,10,49.852,0,24
+LASK,Saša Kalajdžić,Striker,59.448,52.653,877.0,8,48.807,0,24
+LASK,Miguel Freckleton,Defender,42.666,78.159,717.0,7,80.286,0,24
+LASK,Florian Flecker,Midfielder,59.98,18.44,580.0,5,54.773,0,24
+LASK,Daniel Elfadli,Midfielder,45.469,40.387,498.0,5,55.847,0,24
+LASK,Alessandro Schöpf,Midfielder,52.062,57.266,612.0,4,77.596,0,24
+Lens,Robin Risser,Goalkeeper,12.105,51.305,1800.0,20,51.95,1,20
+Lens,Florian Thauvin,Attacking Midfielder,60.903,34.947,1697.0,19,71.351,1,20
+Lens,Matthieu Udol,Midfielder,47.006,84.001,1638.0,19,69.78,1,20
+Lens,Amadou Haidara,Midfielder,48.526,55.049,1096.0,12,60.269,1,20
+Lens,Michaël Cuisance,Midfielder,52.007,41.637,975.0,12,59.374,1,20
+Lens,Ismaëlo Ganiou,Defender,37.267,31.372,1007.0,11,79.178,1,20
+Lens,Yacine Titraoui,Midfielder,45.919,47.516,998.0,11,70.9,1,20
+Lens,Samson Baidoo,Defender,34.37,44.499,980.0,11,81.72,1,20
+Lens,Saud Abdulhamid,Midfielder,51.483,14.943,965.0,11,61.584,1,20
+Lens,Jean-Clair Todibo,Defender,34.392,60.831,898.0,11,75.477,1,20
+Lens,Ruben Aguilar,Midfielder,49.407,15.129,939.0,10,76.221,1,20
+Lens,Florian Sotoca,Attacking Midfielder,55.307,63.305,810.0,9,47.238,0,20
+Lens,Abdallah Sima,Striker,64.39,55.52,755.0,9,39.467,0,20
+Lens,Franjo Ivanović,Striker,56.935,66.584,666.0,9,49.508,0,20
+Lens,Kyllian Antonio,Defender,36.505,49.846,809.0,8,70.25,0,20
+Lens,Michał Skóras,Midfielder,54.18,53.324,629.0,7,68.865,0,20
+Lens,Andrija Bulatović,Midfielder,45.976,47.968,526.0,5,56.783,0,20
+Lens,Thorgan Hazard,Attacking Midfielder,60.171,58.992,475.0,5,41.07,0,20
+Lens,Mezian Mesloub,Attacking Midfielder,61.257,47.327,469.0,4,76.289,0,20
+Lens,Junior Kadile,Attacking Midfielder,59.564,72.31,360.0,3,53.921,0,20
+Lille,Berke Özer,Goalkeeper,9.904,49.449,1710.0,19,53.895,1,20
+Lille,Nathan Ngoy,Defender,35.111,33.328,1709.0,19,79.994,1,20
+Lille,Hákon Arnar Haraldsson,Striker,54.666,50.185,1586.0,19,53.258,1,20
+Lille,Nabil Bentaleb,Defensive Midfielder,43.955,52.598,1497.0,18,79.728,1,20
+Lille,Alexsandro Ribeiro,Defender,31.068,62.425,1530.0,17,81.588,1,20
+Lille,Benjamin André,Midfielder,48.791,58.196,1378.0,17,69.956,1,20
+Lille,Ngal Ayel Mukau,Midfielder,51.838,28.329,1239.0,15,53.518,1,20
+Lille,Romain Perraud,Defender,47.585,84.02,1129.0,13,67.22,1,20
+Lille,Ethan Mbappé,Attacking Midfielder,64.063,25.67,869.0,12,55.839,1,20
+Lille,Ayase Ueda,Striker,65.385,49.86,842.0,9,27.332,1,20
+Lille,Soriba Diaoune,Striker,59.781,79.125,770.0,9,58.454,1,20
+Lille,Dilane Bakwa,Striker,58.893,28.929,777.0,7,64.121,0,20
+Lille,Maxima Goffi,Defender,40.218,19.995,730.0,7,83.284,0,20
+Lille,Calvin Verdonk,Defender,49.054,85.254,679.0,7,80.735,0,20
+Lille,Tiago Santos,Defender,50.856,17.179,562.0,7,63.416,0,20
+Lille,Tanguy Nianzou,Defender,34.893,45.975,505.0,6,72.113,0,20
+Lille,Olivier Giroud,Striker,62.666,56.806,537.0,5,24.454,0,20
+Lille,Isaac Cossier,Defender,36.112,70.211,411.0,4,78.75,0,20
+Liverpool,Alisson Becker,Goalkeeper,11.642,49.907,1980.0,22,46.182,1,22
+Liverpool,Jérémy Jacquet,Defender,38.356,41.078,1901.0,22,73.666,1,22
+Liverpool,Florian Wirtz,Attacking Midfielder,61.012,55.669,1755.0,20,76.388,1,22
+Liverpool,Ronald Araujo,Defender,41.615,23.119,1491.0,18,66.47,1,22
+Liverpool,Virgil van Dijk,Defender,39.501,65.461,1575.0,17,82.235,1,22
+Liverpool,Alexander Isak,Striker,69.002,51.324,1483.0,17,27.766,1,22
+Liverpool,Miloš Kerkez,Defender,49.666,83.221,1499.0,16,68.778,1,22
+Liverpool,Alexis Mac Allister,Defensive Midfielder,51.953,51.451,1456.0,16,72.867,1,22
+Liverpool,Dominik Szoboszlai,Defensive Midfielder,55.07,44.665,1377.0,16,83.346,1,22
+Liverpool,Bradley Barcola,Attacking Midfielder,62.91,64.735,1303.0,16,50.908,1,22
+Liverpool,Víctor Muñoz,Attacking Midfielder,64.023,34.484,916.0,10,47.618,1,22
+Liverpool,Cody Gakpo,Attacking Midfielder,64.459,59.979,913.0,10,57.613,0,22
+Liverpool,Trey Nyoni,Defensive Midfielder,48.097,56.298,956.0,9,102.336,0,22
+Liverpool,Rio Ngumoha,Attacking Midfielder,71.051,53.303,837.0,9,56.966,0,22
+Liverpool,Ryan Gravenberch,Defensive Midfielder,52.817,50.776,545.0,6,62.234,0,22
+Liverpool,Konstantinos Tsimikas,Defender,51.034,82.07,481.0,6,87.996,0,22
+Liverpool,Jeremie Frimpong,Defender,56.489,16.232,507.0,5,69.196,0,22
+Liverpool,Lewis Koumas,Striker,63.597,43.458,416.0,4,23.108,0,22
+Manchester City,Gianluigi Donnarumma,Goalkeeper,10.568,49.875,1980.0,22,45.227,1,22
+Manchester City,Erling Haaland,Striker,62.188,51.058,1880.0,21,26.713,1,22
+Manchester City,Elliot Anderson,Defensive Midfielder,50.406,47.41,1737.0,20,105.124,1,22
+Manchester City,Marc Guéhi,Defender,40.148,60.207,1710.0,20,90.684,1,22
+Manchester City,Enzo Fernández,Defensive Midfielder,56.979,46.601,1451.0,18,83.151,1,22
+Manchester City,Joško Gvardiol,Defender,46.933,76.664,1488.0,17,77.648,1,22
+Manchester City,Rúben Dias,Defender,38.17,47.892,1482.0,17,100.523,1,22
+Manchester City,Abdukodir Khusanov,Defender,43.559,33.026,1405.0,15,92.468,1,22
+Manchester City,Iliman Ndiaye,Attacking Midfielder,66.688,27.75,1259.0,14,65.669,1,22
+Manchester City,Rayan Cherki,Attacking Midfielder,61.893,47.381,1091.0,13,94.201,1,22
+Manchester City,Matheus Nunes,Defender,46.09,21.146,1161.0,12,78.826,1,22
+Manchester City,Jérémy Doku,Attacking Midfielder,66.577,81.053,1011.0,11,69.681,0,22
+Manchester City,Antoine Semenyo,Attacking Midfielder,65.715,60.849,880.0,10,55.592,0,22
+Manchester City,Ayyoub Bouaddi,Defensive Midfielder,48.129,48.601,873.0,9,73.373,0,22
+Manchester City,Nico O'Reilly,Defender,52.01,73.222,781.0,8,67.134,0,22
+Manchester City,Phil Foden,Attacking Midfielder,62.963,32.36,727.0,8,77.075,0,22
+Manchester United,Senne Lammens,Goalkeeper,9.735,49.666,1980.0,22,44.227,1,22
+Manchester United,Bruno Fernandes,Attacking Midfielder,59.108,53.063,1854.0,21,78.641,1,22
+Manchester United,Bryan Mbeumo,Attacking Midfielder,62.967,34.783,1766.0,20,43.282,1,22
+Manchester United,Youri Tielemans,Defensive Midfielder,51.352,42.238,1388.0,18,80.423,1,22
+Manchester United,Harry Maguire,Defender,39.555,45.102,1562.0,17,77.747,1,22
+Manchester United,Diogo Dalot,Defender,47.461,43.412,1510.0,16,76.995,1,22
+Manchester United,Matheus Cunha,Striker,59.542,59.161,1197.0,14,54.051,1,22
+Manchester United,Kobbie Mainoo,Defensive Midfielder,49.459,55.328,1186.0,13,92.935,1,22
+Manchester United,Lisandro Martínez,Defender,37.304,69.954,1078.0,13,73.699,1,22
+Manchester United,Leny Yoro,Defender,40.616,25.741,977.0,13,73.225,1,22
+Manchester United,Luke Shaw,Defender,47.442,81.531,838.0,10,71.614,1,22
+Manchester United,Andrey Santos,Defensive Midfielder,46.026,54.633,827.0,10,74.021,0,22
+Manchester United,Amad Diallo,Attacking Midfielder,62.533,20.851,700.0,9,50.303,0,22
+Manchester United,Noussair Mazraoui,Defender,48.555,26.214,680.0,7,82.37,0,22
+Manchester United,Mason Mount,Attacking Midfielder,53.56,46.968,663.0,6,73.354,0,22
+Manchester United,Patrick Dorgu,Attacking Midfielder,56.854,80.733,603.0,6,60.698,0,22
+Manchester United,Ayden Heaven,Defender,35.553,70.935,587.0,6,72.7,0,22
+Manchester United,Marcus Rashford,Attacking Midfielder,66.754,74.846,557.0,6,49.056,0,22
+Manchester United,Joshua Zirkzee,Striker,60.187,48.527,537.0,5,50.857,0,22
+Manchester United,Carlos Baleba,Defensive Midfielder,47.376,51.414,397.0,5,64.206,0,22
+Manchester United,Matthijs de Ligt,Defender,31.588,36.221,428.0,4,61.676,0,22
+Napoli,Rasmus Højlund,Striker,63.965,48.733,1646.0,20,28.398,1,22
+Napoli,Amir Rrahmani,Defender,37.684,41.203,1622.0,18,88.0,1,22
+Napoli,Scott McTominay,Midfielder,53.706,59.225,1495.0,17,60.164,1,22
+Napoli,Giovanni Di Lorenzo,Defender,49.664,21.069,1430.0,17,65.958,1,22
+Napoli,Matteo Politano,Striker,58.924,15.184,1322.0,17,51.178,1,22
+Napoli,Rafa Marín,Defender,36.447,59.655,1379.0,16,76.294,1,22
+Napoli,Billy Gilmour,Midfielder,49.056,48.423,1280.0,14,87.376,1,22
+Napoli,Noa Lang,Striker,61.585,79.164,1214.0,14,54.202,1,22
+Napoli,Kevin De Bruyne,Midfielder,53.889,52.295,1285.0,13,68.009,1,22
+Napoli,Vanja Milinković-Savić,Goalkeeper,12.426,50.845,1125.0,12,51.167,1,22
+Napoli,Mathías Olivera,Defender,42.303,76.528,1052.0,12,69.434,1,22
+Napoli,Frank Anguissa,Midfielder,48.658,39.365,936.0,11,57.734,0,22
+Napoli,Leonardo Spinazzola,Defender,54.894,73.619,959.0,10,69.857,0,22
+Napoli,Alex Meret,Goalkeeper,8.968,50.514,855.0,10,51.158,0,22
+Napoli,Stanislav Lobotka,Midfielder,49.314,52.997,794.0,9,65.844,0,22
+Napoli,Sam Beukema,Defender,41.383,28.544,774.0,9,89.37,0,22
+Napoli,Benoît Badiashile,Defender,37.419,67.065,579.0,6,78.3,0,22
+PSV Eindhoven,Matěj Kovár,Goalkeeper,12.022,49.246,2070.0,23,60.826,1,23
+PSV Eindhoven,Sergiño Dest,Defender,54.564,22.89,1900.0,22,84.837,1,23
+PSV Eindhoven,Guus Til,Midfielder,62.266,34.131,1814.0,22,43.172,1,23
+PSV Eindhoven,Kodai Sano,Defensive Midfielder,54.115,47.834,1876.0,21,79.778,1,23
+PSV Eindhoven,Armando Obispo,Defender,40.797,56.453,1778.0,20,79.989,1,23
+PSV Eindhoven,Ruben van Bommel,Attacking Midfielder,61.972,79.98,1530.0,20,64.74,1,23
+PSV Eindhoven,Lutsharel Geertruida,Defender,44.364,40.467,1591.0,18,86.992,1,23
+PSV Eindhoven,Mauro Júnior,Defender,51.339,63.445,1291.0,16,100.736,1,23
+PSV Eindhoven,Ivan Perišić,Attacking Midfielder,58.557,36.617,1287.0,16,70.349,1,23
+PSV Eindhoven,Sven Mijnans,Attacking Midfielder,60.004,55.481,1136.0,13,61.853,1,23
+PSV Eindhoven,Filip Kostić,Defender,49.837,78.805,1121.0,13,77.798,1,23
+PSV Eindhoven,Ricardo Pepi,Striker,66.251,59.315,1034.0,11,26.742,0,23
+PSV Eindhoven,Paul Wanner,Midfielder,54.638,52.931,926.0,11,62.05,0,23
+PSV Eindhoven,Esmir Bajraktarević,Attacking Midfielder,66.883,18.606,829.0,8,74.093,0,23
+PSV Eindhoven,Ryan Flamingo,Defender,45.145,34.762,584.0,5,96.2,0,23
+PSV Eindhoven,Noah Fernandez,Defensive Midfielder,56.927,57.53,501.0,5,88.919,0,23
+PSV Eindhoven,Yarek Gąsiorowski,Defender,41.325,68.939,476.0,5,102.512,0,23
+Paris Saint-Germain,Matvey Safonov,Goalkeeper,9.265,49.411,1800.0,20,39.35,1,20
+Paris Saint-Germain,Vítinha,Midfielder,50.154,50.422,1429.0,16,125.088,1,20
+Paris Saint-Germain,Achraf Hakimi,Defender,57.891,17.843,1337.0,16,109.511,1,20
+Paris Saint-Germain,Willian Pacho,Defender,33.701,57.452,1362.0,15,76.473,1,20
+Paris Saint-Germain,Warren Zaïre-Emery,Defender,49.875,47.511,1325.0,15,89.64,1,20
+Paris Saint-Germain,João Neves,Midfielder,52.333,41.68,1085.0,13,92.343,1,20
+Paris Saint-Germain,Maghnes Akliouche,Striker,59.774,33.27,1066.0,12,83.375,1,20
+Paris Saint-Germain,Ferrán Torres,Striker,66.38,44.59,1160.0,11,33.441,1,20
+Paris Saint-Germain,Fabián Ruiz,Midfielder,50.939,60.171,1057.0,11,97.021,1,20
+Paris Saint-Germain,Ilya Zabarnyi,Defender,36.757,28.76,1021.0,11,90.727,1,20
+Paris Saint-Germain,Lucas Hernández,Defender,39.771,71.698,962.0,10,93.772,1,20
+Paris Saint-Germain,Marquinhos,Defender,36.098,30.967,871.0,10,89.581,0,20
+Paris Saint-Germain,Désiré Doué,Striker,63.644,51.806,788.0,10,81.761,0,20
+Paris Saint-Germain,Ousmane Dembélé,Striker,67.72,33.198,693.0,9,82.097,0,20
+Paris Saint-Germain,Nuno Mendes,Defender,50.564,80.169,662.0,8,87.754,0,20
+Paris Saint-Germain,Senny Mayulu,Striker,63.135,56.103,645.0,8,62.872,0,20
+Paris Saint-Germain,Mika Godts,Striker,65.458,76.669,757.0,6,80.043,0,20
+Paris Saint-Germain,Dro Fernández,Midfielder,59.01,46.832,481.0,6,74.056,0,20
+Paris Saint-Germain,Khvicha Kvaratskhelia,Striker,67.638,80.167,460.0,6,71.5,0,20
+Porto,Jakub Kiwior,Defender,36.676,65.763,1890.0,21,87.286,1,21
+Porto,Diogo Costa,Goalkeeper,11.911,48.607,1890.0,21,52.333,1,21
+Porto,Pepê,Striker,60.202,49.157,1736.0,21,54.124,1,21
+Porto,Gabriel Veiga,Midfielder,55.113,59.591,1454.0,20,67.405,1,21
+Porto,Victor Froholdt,Midfielder,55.194,39.801,1665.0,19,43.027,1,21
+Porto,Jan Bednarek,Defender,38.283,39.094,1623.0,19,90.0,1,21
+Porto,Pablo Rosario,Midfielder,46.867,46.283,1647.0,18,57.096,1,21
+Porto,Alberto Costa,Defender,50.981,21.534,1552.0,17,63.188,1,21
+Porto,Zaidu Sanusi,Defender,45.684,80.771,1009.0,13,60.031,1,21
+Porto,André Silva,Striker,65.414,50.567,983.0,12,35.701,1,21
+Porto,William Gomes,Striker,67.05,24.013,834.0,12,46.06,1,21
+Porto,Martim Fernandes,Defender,45.99,54.408,677.0,7,57.47,0,21
+Porto,Samuel Aghehowa,Striker,65.416,48.036,661.0,7,30.75,0,21
+Porto,Borja Sainz,Striker,63.171,68.117,724.0,6,43.157,0,21
+Porto,Alan Varela,Midfielder,51.71,49.266,465.0,5,67.692,0,21
+Porto,Francisco Moura,Defender,49.102,81.758,400.0,4,68.174,0,21
+Porto,Hwang In-Beom,Midfielder,53.841,55.822,483.0,2,53.71,0,21
+RB Leipzig,Willi Orbán,Defender,38.169,33.74,1783.0,20,84.296,1,20
+RB Leipzig,Maarten Vandevoordt,Goalkeeper,10.733,49.281,1620.0,18,54.167,1,20
+RB Leipzig,David Raum,Defender,46.216,82.472,1603.0,18,102.352,1,20
+RB Leipzig,Antonio Nusa,Attacking Midfielder,65.668,78.31,1547.0,18,57.339,1,20
+RB Leipzig,Neil El Aynaoui,Midfielder,47.91,48.665,1510.0,18,74.457,1,20
+RB Leipzig,Ezechiel Banzuzi,Midfielder,51.199,60.989,1297.0,16,56.64,1,20
+RB Leipzig,Brajan Gruda,Attacking Midfielder,63.5,22.065,1215.0,15,67.599,1,20
+RB Leipzig,Castello Lukeba,Defender,32.62,64.587,1170.0,13,83.974,1,20
+RB Leipzig,Ridle Baku,Defender,50.976,18.961,1100.0,13,87.803,1,20
+RB Leipzig,Rômulo,Striker,62.371,45.356,1036.0,12,41.599,1,20
+RB Leipzig,Christopher Nkunku,Attacking Midfielder,63.927,63.434,1027.0,11,41.53,1,20
+RB Leipzig,Tidiam Gomis,Striker,63.31,56.702,817.0,6,58.109,0,20
+RB Leipzig,Benjamin Henrichs,Defender,47.506,21.303,637.0,6,86.079,0,20
+RB Leipzig,Rocco Reitz,Midfielder,56.45,40.28,594.0,6,51.578,0,20
+RB Leipzig,Christoph Baumgartner,Midfielder,59.641,58.146,548.0,6,55.189,0,20
+RB Leipzig,Maxime Estève,Defender,36.733,65.067,518.0,6,104.348,0,20
+RB Leipzig,Nicolas Seiwald,Midfielder,47.159,52.085,610.0,5,64.8,0,20
+Real Betis,Álvaro Vallés,Goalkeeper,10.877,50.592,2070.0,23,47.522,1,23
+Real Betis,Natan,Defender,32.114,63.831,1670.0,19,67.419,1,23
+Real Betis,Abdessamad Ezzalzouli,Attacking Midfielder,62.554,80.682,1541.0,18,61.082,1,23
+Real Betis,Isco,Attacking Midfielder,59.094,55.234,1412.0,18,83.243,1,23
+Real Betis,Fran García,Defender,48.572,84.66,1554.0,16,76.25,1,23
+Real Betis,Marc Roca,Defensive Midfielder,46.14,57.321,1483.0,16,80.699,1,23
+Real Betis,Antony,Attacking Midfielder,61.044,20.145,1290.0,16,72.15,1,23
+Real Betis,Héctor Bellerín,Defender,45.786,15.607,1340.0,15,63.78,1,23
+Real Betis,Marc Bartra,Defender,37.284,32.199,1255.0,14,73.629,1,23
+Real Betis,Pablo Fornals,Defensive Midfielder,53.707,49.303,1213.0,14,84.611,1,23
+Real Betis,C. Hernández,Striker,63.43,49.978,993.0,12,41.593,1,23
+Real Betis,Nelson Deossa,Defensive Midfielder,54.159,38.008,997.0,10,78.007,0,23
+Real Betis,Facundo Bernal,Defensive Midfielder,44.442,49.339,751.0,10,60.756,0,23
+Real Betis,Troy Parrott,Striker,63.77,53.579,889.0,9,33.216,0,23
+Real Betis,Diego Llorente,Defender,34.861,38.925,737.0,9,69.607,0,23
+Real Betis,Rodrigo Riquelme,Attacking Midfielder,63.944,53.175,720.0,8,56.728,0,23
+Real Betis,Ángel Ortiz,Defender,51.247,15.429,629.0,7,82.78,0,23
+Real Betis,Valentín Gómez,Defender,35.294,74.167,638.0,6,80.481,0,23
+Real Betis,Dani Ceballos,Defensive Midfielder,44.365,64.514,467.0,4,72.222,0,23
+Real Madrid,Thibaut Courtois,Goalkeeper,10.285,50.828,2070.0,23,44.565,1,24
+Real Madrid,Kylian Mbappé,Striker,70.695,57.653,2058.0,23,55.086,1,24
+Real Madrid,Jude Bellingham,Attacking Midfielder,57.269,62.473,1881.0,21,70.353,1,24
+Real Madrid,Federico Valverde,Defender,48.801,32.027,1843.0,21,72.071,1,24
+Real Madrid,Arda Güler,Attacking Midfielder,57.682,38.146,1473.0,19,82.146,1,24
+Real Madrid,Dean Huijsen,Defender,36.046,67.957,1619.0,18,82.967,1,24
+Real Madrid,Marc Cucurella,Defender,46.971,84.287,1669.0,17,81.654,1,24
+Real Madrid,Ibrahima Konaté,Defender,34.171,33.888,1575.0,17,66.294,1,24
+Real Madrid,Vinícius Júnior,Attacking Midfielder,69.776,78.219,1355.0,16,54.64,1,24
+Real Madrid,Yan Diomande,Attacking Midfielder,60.133,63.128,1432.0,15,72.029,1,24
+Real Madrid,Aurélien Tchouaméni,Defensive Midfielder,44.542,55.748,1102.0,14,70.654,1,24
+Real Madrid,Bernardo Silva,Defensive Midfielder,49.217,45.986,1048.0,11,72.314,0,24
+Real Madrid,Antonio Rüdiger,Defender,30.842,51.854,981.0,11,68.571,0,24
+Real Madrid,Eduardo Camavinga,Defensive Midfielder,46.883,52.591,978.0,10,73.936,0,24
+Real Madrid,Denzel Dumfries,Defender,51.772,16.69,720.0,8,47.963,0,24
+Real Madrid,Álvaro Carreras,Defender,48.968,80.739,484.0,7,91.987,0,24
+Real Madrid,Trent Alexander-Arnold,Defender,49.912,21.722,495.0,6,78.527,0,24
+Roma,Mario Hermoso,Defender,42.704,75.335,1562.0,19,87.889,1,22
+Roma,Donyell Malen,Striker,70.181,58.917,1429.0,18,36.488,1,22
+Roma,Bryan Cristante,Midfielder,48.96,39.486,1498.0,17,92.51,1,22
+Roma,Matías Soulé,Attacking Midfielder,61.864,37.674,1513.0,16,76.963,1,22
+Roma,E. Ndicka,Defender,36.515,50.401,1420.0,15,68.636,1,22
+Roma,Wesley,Midfielder,55.736,70.981,1273.0,15,78.122,1,22
+Roma,Gianluca Mancini,Defender,44.094,25.681,1118.0,14,63.132,1,22
+Roma,Mile Svilar,Goalkeeper,11.034,48.776,1170.0,13,55.231,1,22
+Roma,Nahuel Molina,Midfielder,54.75,54.977,1111.0,13,74.022,1,22
+Roma,Manu Koné,Midfielder,51.872,60.011,968.0,13,72.542,1,22
+Roma,Leonardo Balerdi,Defender,38.654,29.845,1143.0,12,77.32,1,22
+Roma,Paulo Dybala,Attacking Midfielder,65.759,34.431,1049.0,12,73.714,0,22
+Roma,Emanuele Lulli,Midfielder,57.465,14.415,1009.0,11,65.111,0,22
+Roma,Marten de Roon,Midfielder,46.106,43.286,1003.0,11,76.971,0,22
+Roma,Rodrigo Mora,Attacking Midfielder,63.809,68.912,879.0,11,60.649,0,22
+Roma,Pierluigi Gollini,Goalkeeper,11.166,49.631,630.0,7,49.714,0,22
+Roma,Niccolò Pisilli,Midfielder,53.825,59.188,888.0,6,73.814,0,22
+Roma,Santiago Castro,Striker,61.144,49.909,537.0,4,39.331,0,22
+Roma,Daniele Ghilardi,Defender,45.658,20.414,476.0,3,67.667,0,22
+Sabah,Stas Pokatilov,Goalkeeper,8.607,49.955,930.0,10,52.355,1,10
+Sabah,Ivan Lepinjica,Defensive Midfielder,44.414,52.668,929.0,10,68.59,1,10
+Sabah,Tymoteusz Puchacz,Defender,46.94,85.188,900.0,10,69.8,1,10
+Sabah,Akim Zedadka,Defender,39.627,17.778,867.0,10,73.08,1,10
+Sabah,Umarali Rakhmonaliev,Defensive Midfielder,47.817,41.423,849.0,10,60.212,1,10
+Sabah,Steve Solvet,Defender,29.674,38.241,821.0,9,58.648,1,10
+Sabah,Veljko Simić,Attacking Midfielder,55.614,56.371,702.0,9,50.513,1,10
+Sabah,Joy-Lance Mickels,Striker,63.754,66.611,841.0,8,39.459,1,10
+Sabah,Rəhman Daşdəmirov,Defender,29.836,62.978,523.0,5,64.5,1,10
+Sabah,Christian Nwachukwu,Attacking Midfielder,62.907,65.133,399.0,5,41.261,1,10
+Sabah,Kaheem Parris,Attacking Midfielder,57.881,20.767,386.0,5,39.392,1,10
+Sabah,Aden McCarthy,Defender,31.331,71.175,377.0,4,55.764,0,10
+Sabah,A. İsayev,Attacking Midfielder,57.124,57.174,373.0,3,52.468,0,10
+Sabah,Xander Severina,Attacking Midfielder,56.725,21.771,281.0,3,38.715,0,10
+Sabah,Du Queiroz,Attacking Midfielder,52.951,55.87,261.0,3,36.633,0,10
+Sabah,Orphé Mbina,Striker,62.225,50.946,333.0,2,16.875,0,10
+Sabah,Erivaldo Almeida,Defender,27.001,69.083,182.0,2,56.928,0,10
+Shakhtar Donetsk,Pedro Henrique,Defender,43.552,83.111,540.0,6,94.667,1,6
+Shakhtar Donetsk,Dmytro Riznyk,Goalkeeper,12.752,49.533,540.0,6,55.667,1,6
+Shakhtar Donetsk,M. Matviienko,Defender,38.002,69.005,539.0,6,98.683,1,6
+Shakhtar Donetsk,Vinícius Tobias,Defender,48.521,15.763,532.0,6,74.267,1,6
+Shakhtar Donetsk,Oleg Ocheretko,Midfielder,51.195,43.199,522.0,6,51.897,1,6
+Shakhtar Donetsk,Alisson Santana,Midfielder,60.755,23.719,518.0,6,55.251,1,6
+Shakhtar Donetsk,Marlon Gomes,Midfielder,51.329,60.834,488.0,6,52.377,1,6
+Shakhtar Donetsk,Valeriy Bondar,Defender,38.698,31.143,450.0,5,70.8,1,6
+Shakhtar Donetsk,Kauã Elias,Striker,60.656,56.755,315.0,4,31.143,1,6
+Shakhtar Donetsk,Gleiker Mendoza,Midfielder,58.49,83.032,299.0,4,53.934,1,6
+Shakhtar Donetsk,Yegor Nazaryna,Defensive Midfielder,48.652,54.601,303.0,3,77.034,1,6
+Shakhtar Donetsk,Newerton,Midfielder,63.757,81.155,241.0,2,44.118,0,6
+Shakhtar Donetsk,Isaque,Attacking Midfielder,45.84,61.412,202.0,1,52.584,0,6
+Shakhtar Donetsk,Lassina Traoré,Striker,53.279,56.7,132.0,1,20.854,0,6
+Slavia Prague,Jakub Markovič,Goalkeeper,13.045,47.274,1890.0,21,59.19,1,24
+Slavia Prague,Michal Sadílek,Midfielder,52.688,55.423,1852.0,21,63.397,1,24
+Slavia Prague,David Zima,Defender,36.437,52.499,1666.0,20,59.64,1,24
+Slavia Prague,Wiktor Nowak,Midfielder,53.593,47.044,1660.0,19,48.104,1,24
+Slavia Prague,Tomás Holeš,Defender,41.459,27.168,1567.0,19,80.294,1,24
+Slavia Prague,Emmanuel Ayaosi,Attacking Midfielder,64.226,41.71,1657.0,18,51.472,1,24
+Slavia Prague,Tomás Vlček,Defender,39.592,36.687,1230.0,15,60.37,1,24
+Slavia Prague,Mubarak Suleiman,Midfielder,57.755,62.281,1314.0,14,64.592,1,24
+Slavia Prague,Danijel Šturm,Attacking Midfielder,65.557,53.803,1035.0,13,52.2,1,24
+Slavia Prague,Mojmír Chytil,Striker,70.273,45.316,1087.0,12,33.179,1,24
+Slavia Prague,Ange N'Guessan,Defender,36.942,63.111,1024.0,12,71.369,1,24
+Slavia Prague,Oskar Kubiak,Midfielder,49.919,76.17,855.0,10,62.603,0,24
+Slavia Prague,Samuel Isife,Midfielder,52.654,17.461,789.0,10,79.489,0,24
+Slavia Prague,David Jurásek,Midfielder,54.926,84.447,846.0,9,81.367,0,24
+Slavia Prague,Lukás Provod,Attacking Midfielder,65.768,51.422,835.0,9,65.106,0,24
+Slavia Prague,David Moses,Midfielder,51.165,48.816,726.0,7,60.055,0,24
+Slavia Prague,Stepán Chaloupek,Defender,37.02,71.072,718.0,7,70.122,0,24
+Slavia Prague,Mikulás Konečný,Defender,37.578,56.955,693.0,7,60.462,0,24
+Slavia Prague,Tomás Chorý,Striker,69.959,43.786,572.0,6,37.736,0,24
+Slavia Prague,Pavel Kačor,Midfielder,54.366,54.224,512.0,3,52.656,0,24
+Slovan Bratislava,Svetozar Marković,Defender,33.015,54.842,1870.0,21,72.289,1,26
+Slovan Bratislava,Kenan Bajrič,Defender,39.098,33.148,1767.0,21,89.338,1,26
+Slovan Bratislava,Peter Pokorný,Defensive Midfielder,46.075,50.551,1848.0,20,69.189,1,26
+Slovan Bratislava,Sandro Cruz,Defender,44.095,78.773,1632.0,18,76.106,1,26
+Slovan Bratislava,Tigran Barseghyan,Midfielder,62.951,23.533,1539.0,18,60.607,1,26
+Slovan Bratislava,César Blackman,Defender,47.414,18.325,1555.0,16,73.698,1,26
+Slovan Bratislava,Rahim Ibrahim,Midfielder,55.704,50.517,1166.0,16,48.825,1,26
+Slovan Bratislava,Andraž Šporar,Striker,64.736,50.836,1302.0,15,33.831,1,26
+Slovan Bratislava,Artur Gajdoš,Midfielder,57.481,55.68,1156.0,15,66.366,1,26
+Slovan Bratislava,Dominik Takác,Goalkeeper,9.557,49.565,1290.0,14,44.581,1,26
+Slovan Bratislava,Daiki Matsuoka,Defender,52.242,24.506,1134.0,12,60.463,1,26
+Slovan Bratislava,Suleiman Camara,Midfielder,62.276,65.446,1097.0,12,38.586,0,26
+Slovan Bratislava,Aleksandar Popović,Goalkeeper,10.214,48.149,1080.0,12,49.25,0,26
+Slovan Bratislava,Alexej Maroš,Midfielder,67.918,56.664,799.0,10,58.462,0,26
+Slovan Bratislava,Cristian Martínez,Midfielder,52.168,43.215,881.0,9,65.841,0,26
+Slovan Bratislava,Kevin Wimmer,Defender,37.641,68.439,847.0,9,103.294,0,26
+Slovan Bratislava,Nino Marcelli,Midfielder,61.992,74.117,921.0,8,58.869,0,26
+Slovan Bratislava,Samuel Kozlovský,Defender,45.658,80.646,754.0,8,88.125,0,26
+Slovan Bratislava,Alen Mustafić,Midfielder,52.934,45.609,889.0,7,58.818,0,26
+Slovan Bratislava,Adam Griger,Striker,66.815,50.139,575.0,7,22.184,0,26
+Slovan Bratislava,D. Ihnatenko,Defensive Midfielder,46.471,48.124,468.0,5,86.742,0,26
+Sporting CP,Sergi Altimira,Defensive Midfielder,46.401,48.365,1882.0,21,90.813,1,21
+Sporting CP,Gonçalo Inácio,Defender,36.836,69.533,1800.0,20,92.7,1,21
+Sporting CP,Maxi Araújo,Defender,48.733,81.407,1626.0,18,75.997,1,21
+Sporting CP,Luis Suárez,Striker,63.127,51.941,1583.0,18,35.664,1,21
+Sporting CP,Iván Fresneda,Defender,47.208,18.316,1557.0,17,89.115,1,21
+Sporting CP,Issa Doumbia,Defensive Midfielder,52.962,62.561,1441.0,17,52.064,1,21
+Sporting CP,Geny Catamo,Attacking Midfielder,59.287,16.857,1230.0,15,62.0,1,21
+Sporting CP,Rui Silva,Goalkeeper,9.671,49.276,990.0,11,45.909,1,21
+Sporting CP,Eduardo Quaresma,Defender,35.475,34.171,973.0,11,85.33,1,21
+Sporting CP,Silas Andersen,Midfielder,49.257,47.446,955.0,10,69.172,1,21
+Sporting CP,Kaique,Goalkeeper,10.501,49.365,900.0,10,46.9,1,21
+Sporting CP,Flávio Gonçalves,Attacking Midfielder,61.772,61.513,816.0,10,54.487,0,21
+Sporting CP,Rodrigo Zalazar,Attacking Midfielder,60.412,44.183,866.0,9,64.971,0,21
+Sporting CP,Luís Guilherme,Attacking Midfielder,62.717,30.714,860.0,9,62.43,0,21
+Sporting CP,Nestory Irankunda,Striker,62.183,80.732,614.0,7,54.145,0,21
+Sporting CP,Zeno Debast,Defender,35.831,34.276,420.0,5,111.429,0,21
+Sporting CP,Fotis Ioannidis,Striker,61.184,50.562,454.0,4,33.283,0,21
+VfB Stuttgart,Chris Führich,Attacking Midfielder,61.529,80.056,1366.0,17,71.25,1,20
+VfB Stuttgart,Ramon Hendriks,Defender,42.19,64.946,1348.0,15,74.214,1,20
+VfB Stuttgart,Jeff Chabot,Defender,34.58,57.827,1317.0,15,74.818,1,20
+VfB Stuttgart,Maximilian Mittelstädt,Defender,48.328,79.295,1303.0,14,94.703,1,20
+VfB Stuttgart,Bilal El Khannouss,Attacking Midfielder,62.085,49.266,1294.0,14,73.438,1,20
+VfB Stuttgart,Deniz Undav,Attacking Midfielder,59.669,52.167,1277.0,14,43.298,1,20
+VfB Stuttgart,Angelo Stiller,Defensive Midfielder,51.166,57.217,1243.0,14,101.486,1,20
+VfB Stuttgart,Ermedin Demirović,Striker,62.705,48.72,1132.0,14,32.997,1,20
+VfB Stuttgart,Grischa Prömel,Midfielder,50.181,46.178,1168.0,13,64.39,1,20
+VfB Stuttgart,Finn Jeltsch,Defender,38.361,29.447,1140.0,12,81.009,1,20
+VfB Stuttgart,Dennis Seimen,Goalkeeper,9.638,50.762,1080.0,12,51.917,1,20
+VfB Stuttgart,Jamie Leweling,Attacking Midfielder,60.85,30.081,960.0,10,55.527,0,20
+VfB Stuttgart,Josha Vagnoman,Midfielder,50.276,19.624,815.0,10,68.224,0,20
+VfB Stuttgart,Atakan Karazor,Defensive Midfielder,48.104,48.903,661.0,9,74.488,0,20
+VfB Stuttgart,Fabian Bredlow,Goalkeeper,10.171,50.114,720.0,8,53.75,0,20
+VfB Stuttgart,Dženan Pejčinović,Striker,57.905,46.676,685.0,6,40.196,0,20
+VfB Stuttgart,Luca Jaquez,Defender,39.629,43.674,499.0,6,69.652,0,20
+VfB Stuttgart,Nikolas Nartey,Midfielder,49.094,50.144,393.0,4,81.788,0,20
+VfB Stuttgart,Yanik Spalt,Midfielder,48.971,53.933,372.0,3,57.541,0,20
+Viking,Gianni Stensness,Defender,38.339,34.415,3150.0,36,76.314,1,38
+Viking,Peter Christiansen,Striker,66.379,47.576,3093.0,35,28.909,1,38
+Viking,Henrik Heggheim,Defender,46.529,24.832,2762.0,35,62.706,1,38
+Viking,Zlatko Tripić,Midfielder,62.851,61.332,2987.0,34,82.124,1,38
+Viking,Kristoffer Askildsen,Midfielder,51.555,47.007,2780.0,34,60.96,1,38
+Viking,Henrik Falchener,Defender,36.138,60.941,2308.0,28,79.934,1,38
+Viking,Arild Østbø,Goalkeeper,11.663,47.159,2340.0,26,53.308,1,38
+Viking,Kristoffer Haugen,Defender,48.984,80.407,2104.0,26,73.037,1,38
+Viking,Joe Bell,Midfielder,48.291,49.986,1860.0,24,63.679,1,38
+Viking,Simen Kvia-Egeskog,Midfielder,60.255,62.181,2085.0,21,42.249,1,38
+Viking,Tobias Moi,Midfielder,49.166,46.21,1880.0,20,59.052,1,38
+Viking,Erik Botheim,Striker,63.74,47.991,1382.0,16,31.86,0,38
+Viking,Henrik Rørvik Bjørdal,Midfielder,56.861,32.223,1302.0,15,63.57,0,38
+Viking,Lubomír Belko,Goalkeeper,12.127,48.436,1080.0,12,53.25,0,38
+Viking,Vetle Auklend,Defender,46.525,78.098,1065.0,10,75.505,0,38
+Viking,E. Austbø,Midfielder,63.812,64.418,845.0,10,56.941,0,38
+Viking,Niklas Fuglestad,Midfielder,67.746,26.255,814.0,9,41.813,0,38
+Viking,Herman Haugen,Defender,48.215,22.585,920.0,6,49.261,0,38
+Villarreal,Pape Gueye,Midfielder,48.57,51.406,1718.0,19,79.373,1,23
+Villarreal,Renato Veiga,Defender,35.03,64.954,1581.0,18,87.666,1,23
+Villarreal,Santi Comesaña,Midfielder,48.254,46.908,1352.0,17,73.048,1,23
+Villarreal,Alberto Moleiro,Striker,61.398,56.262,1267.0,16,62.658,1,23
+Villarreal,Santiago Mouriño,Defender,42.533,25.437,1346.0,15,81.492,1,23
+Villarreal,Tajon Buchanan,Midfielder,58.928,48.887,1218.0,15,51.269,1,23
+Villarreal,Georges Mikautadze,Striker,65.235,57.753,1356.0,14,47.926,1,23
+Villarreal,Péter Gulácsi,Goalkeeper,8.862,48.276,1260.0,14,41.857,1,23
+Villarreal,Alex Freeman,Defender,45.037,22.814,1352.0,13,88.987,1,23
+Villarreal,Carlos Romero,Defender,49.7,78.559,1131.0,12,66.687,1,23
+Villarreal,Sergi Cardona,Defender,48.168,81.49,1042.0,12,77.38,1,23
+Villarreal,Ayoze Pérez,Striker,63.404,46.564,957.0,11,34.68,0,23
+Villarreal,Pau Navarro,Defender,32.268,34.606,886.0,10,74.518,0,23
+Villarreal,Carlos Maciá,Midfielder,49.63,51.225,856.0,9,64.481,0,23
+Villarreal,Nicolas Pépé,Midfielder,66.09,23.751,834.0,9,75.043,0,23
+Villarreal,Luíz Júnior,Goalkeeper,9.185,48.711,810.0,9,39.333,0,23
+Villarreal,Logan Costa,Defender,36.175,55.006,803.0,9,93.474,0,23
+Villarreal,Tani Oluwaseyi,Midfielder,48.642,72.722,789.0,7,39.293,0,23
+Villarreal,Gerard Moreno,Striker,64.441,39.638,648.0,7,60.621,0,23
+Villarreal,Juan Foyth,Defender,38.597,36.983,558.0,6,92.432,0,23
+Villarreal,Nathan Saliba,Midfielder,51.109,48.022,554.0,6,61.454,0,23

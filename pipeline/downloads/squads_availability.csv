@@ -1,0 +1,987 @@
+team,player,position,in_strongest_xi,status,detail,expected_return,out_md7,out_md8,minutes_share,minutes_basis,league_minutes,ucl_minutes,ucl_starts,goals,assists,ucl_yellows,league_rating,market_value_eur_m,uefa_registered,last_played,strength_score,source_url,as_of
+AEK Athens,Thomas Strakosha,GK,1,available,,,0.0,0.0,0.524,league+ucl,810,180,2,0,0,0,7.11,1.74,1,2026-12-23,0.734,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Harold Moukoudi,DEF,1,available,,,0.0,0.0,1,league+ucl,1350,540,6,2,1,2,7.23,4.64,1,2026-12-23,0.965,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Filipe Relvas,DEF,1,available,,,0.0,0.0,1,league+ucl,1350,540,6,1,0,1,7.48,2.34,1,2026-12-23,0.93,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Lazaros Rota,DEF,1,suspended,Sent off on matchday 6 (second yellow),,1.0,0.0,0.879,league+ucl,1122,540,6,1,2,2,7.27,2.31,1,2026-12-23,0.918,https://www.sdna.gr/podosfairo/1494740_hanei-roma-o-lazaros-rota,2026-12-25
+AEK Athens,Stavros Pilios,DEF,1,available,,,0.0,0.0,0.989,league+ucl,1330,540,6,3,3,1,7.62,1.84,1,2026-12-23,0.871,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Lovro Majer,MID,1,available,,,0.0,0.0,0.697,league+ucl,890,427,6,2,5,2,7.28,6.68,1,2026-12-23,0.875,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Aboubakary Koïta,MID,1,available,,,0.0,0.0,0.65,league+ucl,915,314,3,5,3,0,7.32,3.93,1,2026-12-23,0.865,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Răzvan Marin,MID,1,available,,,0.0,0.0,0.807,league+ucl,1099,426,5,2,5,2,7.47,2.2,1,2026-12-23,0.77,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Milán Vitális,MID,1,available,,,0.0,0.0,0.59,league+ucl,796,319,4,2,2,0,7.36,1.74,1,2026-12-23,0.66,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Luka Jović,ATT,1,available,,,0.0,0.0,0.908,league+ucl,1221,496,6,8,3,1,7.22,5.48,1,2026-12-23,0.988,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Zine,ATT,1,available,,,0.0,0.0,0.434,league+ucl,598,222,1,7,2,0,7.23,2.23,1,2026-12-23,0.531,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Alberto Brignoli,GK,0,available,,,0.0,0.0,0.476,league+ucl,540,360,4,0,0,0,,0.14,1,2026-12-02,0.332,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Georgios Sarakasidis,GK,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,,0,,0.156,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Marios Balamotis,GK,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,0,,,0,,0.065,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Spyros Christakopoulos,DEF,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.024,league+ucl,45,0,0,0,0,,,0.31,0,,0.281,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Christos Alexiou,DEF,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,1.62,0,2026-12-02,0.266,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Charalambos Lykogiannis,DEF,0,available,,,0.0,0.0,0.011,league+ucl,20,0,0,0,0,0,,0.62,1,2026-12-13,0.129,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Martin Georgiev,DEF,0,available,,,0.0,0.0,0.025,league+ucl,48,0,0,0,0,0,,,1,2026-12-02,0.078,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Domagoj Vida,DEF,0,available,,,0.0,0.0,0.001,league+ucl,0,2,0,0,0,0,,0.06,1,2026-12-08,0.07,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Mijat Gaćinović,MID,0,available,,,0.0,0.0,0.439,league+ucl,577,252,3,2,2,0,7.18,0.97,1,2026-12-23,0.527,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Kaan Kairinen,MID,0,available,,,0.0,0.0,0.221,league+ucl,334,84,1,0,0,0,,4.94,1,2026-12-20,0.499,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Kervin Arriaga,MID,0,out,Broken collarbone; Early February 2027,2027-02-07,0.97,0.91,0.166,league+ucl,140,174,2,0,0,1,,1.45,1,2026-11-04,0.469,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Hakim Sahabo,MID,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,1.58,0,,0.375,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,João Mário,MID,0,available,,,0.0,0.0,0.159,league+ucl,181,119,1,0,2,0,,0.8,1,2026-12-23,0.281,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Dimitrios Kaloskamis,MID,0,available,,,0.0,0.0,0.005,league+ucl,10,0,0,0,0,0,,1.52,1,2026-12-13,0.234,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Petros Mantalos,MID,0,available,,,0.0,0.0,0.237,league+ucl,406,41,0,0,3,0,6.89,0.23,1,2026-12-20,0.165,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Dereck Kutesa,ATT,0,available,,,0.0,0.0,0.154,league+ucl,165,127,2,0,1,0,,1.78,1,2026-12-23,0.461,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Barnabás Varga,ATT,0,available,,,0.0,0.0,0.475,league+ucl,692,206,2,6,1,1,7.4,2.14,1,2026-12-23,0.425,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Oleksandr Zubkov,ATT,0,out,Not in the UEFA Champions League squad list; Broken leg; Late December 2026,2026-12-25,1.0,1.0,0.125,league+ucl,199,37,0,1,0,0,,3.68,0,2026-11-04,0.422,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Frantzdy Pierrot,ATT,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,0.57,0,,0.312,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Zois Karagyris,ATT,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,,0,,0.156,https://www.fotmob.com/teams/8563/squad,2026-12-25
+AEK Athens,Argyris Argyriou,ATT,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.001,league+ucl,2,0,0,0,0,,,,0,2026-12-16,0.086,https://www.fotmob.com/teams/8563/squad,2026-12-25
+Arsenal,David Raya,GK,1,available,,,0.0,0.0,0.944,league+ucl,1420,450,5,0,0,0,7.23,25.89,1,2026-12-20,0.678,https://www.fotmob.com/teams/9825/squad,2026-12-25
+Arsenal,Gabriel,DEF,1,available,,,0.0,0.0,1,league+ucl,1440,540,6,2,1,0,7.28,73.94,1,2026-12-20,0.938,https://www.fotmob.com/teams/9825/squad,2026-12-25
+Arsenal,Ezri Konsa,DEF,1,available,,,0.0,0.0,0.787,league+ucl,1091,467,6,1,0,2,7.15,57.94,1,2026-12-20,0.719,https://www.fotmob.com/teams/9825/squad,2026-12-25
+Arsenal,Piero Hincapié,DEF,1,available,,,0.0,0.0,0.341,league+ucl,340,336,4,1,0,0,,60.28,1,2026-12-20,0.608,https://www.fotmob.com/teams/9825/squad,2026-12-25
+Arsenal,Jurriën Timber,DEF,1,available,,,0.0,0.0,0.478,league+ucl,650,296,3,2,0,0,6.8,66.44,1,2026-12-20,0.582,https://www.fotmob.com/teams/9825/squad,2026-12-25
+Arsenal,Declan Rice,MID,1,available,,,0.0,0.0,0.887,league+ucl,1216,540,6,1,7,1,7.65,106.87,1,2026-12-20,0.984,https://www.fotmob.com/teams/9825/squad,2026-12-25
+Arsenal,Martin Ødegaard,MID,1,available,,,0.0,0.0,0.843,league+ucl,1301,368,4,7,2,2,7.58,67.9,1,2026-12-20,0.766,https://www.fotmob.com/teams/9825/squad,2026-12-25
+Arsenal,Bruno Guimarães,MID,1,available,,,0.0,0.0,0.564,league+ucl,864,253,2,3,0,1,7.13,67.47,1,2026-12-20,0.625,https://www.fotmob.com/teams/9825/squad,2026-12-25
+Arsenal,Bukayo Saka,ATT,1,doubtful,Muscle injury; Back in training,2026-12-29,0.04,0.01,0.357,league+ucl,598,108,2,4,1,0,,96.77,1,2026-10-21,0.804,https://www.fotmob.com/teams/9825/squad,2026-12-25
+Arsenal,Viktor Gyökeres,ATT,1,available,,,0.0,0.0,0.379,league+ucl,336,415,5,3,3,0,6.5,58.15,1,2026-12-13,0.484,https://www.fotmob.com/teams/9825/squad,2026-12-25
+Arsenal,Christos Tzolis,ATT,1,available,,,0.0,0.0,0.498,league+ucl,779,208,2,1,3,0,7.14,48.84,1,2026-12-20,0.475,https://www.fotmob.com/teams/9825/squad,2026-12-25
+Arsenal,Kepa Arrizabalaga,GK,0,available,,,0.0,0.0,0.056,league+ucl,20,90,1,0,0,0,,4.51,1,2026-11-24,0.078,https://www.fotmob.com/teams/9825/squad,2026-12-25
+Arsenal,Illan Meslier,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,7.94,1,,0.036,https://www.fotmob.com/teams/9825/squad,2026-12-25
+Arsenal,Riccardo Calafiori,DEF,0,available,,,0.0,0.0,0.582,league+ucl,1038,114,1,1,2,0,7.03,77.44,1,2026-12-13,0.578,https://www.fotmob.com/teams/9825/squad,2026-12-25
+Arsenal,William Saliba,DEF,0,available,,,0.0,0.0,0.114,league+ucl,180,45,0,0,0,0,,111.97,1,2026-12-13,0.5,https://www.fotmob.com/teams/9825/squad,2026-12-25
+Arsenal,Ben White,DEF,0,available,,,0.0,0.0,0.504,league+ucl,760,237,3,0,5,0,7.57,39.2,1,2026-12-20,0.391,https://www.fotmob.com/teams/9825/squad,2026-12-25
+Arsenal,Cristhian Mosquera,DEF,0,available,,,0.0,0.0,0.099,league+ucl,169,28,0,0,0,0,,56.4,1,2026-11-04,0.164,https://www.fotmob.com/teams/9825/squad,2026-12-25
+Arsenal,Myles Lewis-Skelly,MID,0,available,,,0.0,0.0,0.368,league+ucl,505,223,3,0,1,1,6.72,72.64,1,2026-12-13,0.51,https://www.fotmob.com/teams/9825/squad,2026-12-25
+Arsenal,Martín Zubimendi,MID,0,available,,,0.0,0.0,0.104,league+ucl,107,99,1,0,0,0,,70.04,1,2026-12-20,0.5,https://www.fotmob.com/teams/9825/squad,2026-12-25
+Arsenal,Eberechi Eze,MID,0,available,,,0.0,0.0,0.431,league+ucl,536,318,3,4,0,0,6.78,58.18,1,2026-12-20,0.438,https://www.fotmob.com/teams/9825/squad,2026-12-25
+Arsenal,Mikel Merino,MID,0,available,,,0.0,0.0,0.318,league+ucl,376,253,3,0,2,1,6.59,20.43,1,2026-12-20,0.297,https://www.fotmob.com/teams/9825/squad,2026-12-25
+Arsenal,Noni Madueke,ATT,0,available,,,0.0,0.0,0.667,league+ucl,894,426,5,3,2,0,7.2,53.15,1,2026-12-20,0.672,https://www.fotmob.com/teams/9825/squad,2026-12-25
+Arsenal,Kai Havertz,ATT,0,available,,,0.0,0.0,0.638,league+ucl,1153,110,1,6,2,2,7.13,53.71,1,2026-12-20,0.438,https://www.fotmob.com/teams/9825/squad,2026-12-25
+Arsenal,Max Dowman,ATT,0,available,,,0.0,0.0,0.044,league+ucl,67,21,0,0,0,0,,59.96,1,2026-12-13,0.203,https://www.fotmob.com/teams/9825/squad,2026-12-25
+Aston Villa,Zion Suzuki,GK,1,available,,,0.0,0.0,0.955,league+ucl,1350,540,6,0,0,0,7.18,36.88,1,2026-12-21,0.903,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Aston Villa,Ian Maatsen,DEF,1,available,,,0.0,0.0,0.758,league+ucl,1140,360,4,0,0,2,6.91,43.44,1,2026-12-21,0.846,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Aston Villa,Taylor Harwood-Bellis,DEF,1,available,,,0.0,0.0,0.375,league+ucl,563,180,2,0,0,0,,27.46,1,2026-12-21,0.687,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Aston Villa,Victor Nilsson Lindelöf,DEF,1,out,Hamstring injury; Late December 2026,2026-12-25,0.02,0.01,0.892,league+ucl,1227,540,6,0,0,0,6.51,4.63,1,2026-12-13,0.671,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Aston Villa,Pau Torres,DEF,1,available,,,0.0,0.0,0.701,league+ucl,937,450,5,0,3,0,6.52,19.41,1,2026-12-21,0.639,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Aston Villa,Johan Manzambi,MID,1,available,,,0.0,0.0,0.587,league+ucl,881,282,4,4,8,0,7.59,71.39,1,2026-12-21,0.985,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Aston Villa,Boubacar Kamara,MID,1,available,,,0.0,0.0,0.854,league+ucl,1288,403,5,0,2,1,7.06,53.38,1,2026-12-21,0.833,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Aston Villa,João Gomes,MID,1,available,,,0.0,0.0,0.542,league+ucl,756,317,4,2,2,2,6.71,47.67,1,2026-12-21,0.757,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Aston Villa,Nicolas Jackson,ATT,1,available,,,0.0,0.0,0.849,league+ucl,1195,487,6,12,1,2,7.43,54.36,1,2026-12-21,0.972,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Aston Villa,John McGinn,ATT,1,available,,,0.0,0.0,0.88,league+ucl,1249,494,6,3,5,3,7.3,12.38,1,2026-12-21,0.722,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Aston Villa,Ibrahim Mbaye,ATT,1,available,,,0.0,0.0,0.314,league+ucl,338,283,3,1,4,0,6.72,80.97,1,2026-12-21,0.625,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Aston Villa,Marco Bizot,GK,0,available,,,0.0,0.0,0.045,league+ucl,90,0,0,0,0,0,,1.08,1,,0.014,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Aston Villa,Matty Cash,DEF,0,available,,,0.0,0.0,0.569,league+ucl,926,201,2,0,0,0,6.68,23.62,1,2026-12-21,0.522,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Aston Villa,Matteo Ruggeri,DEF,0,out,Not in the UEFA Champions League squad list; Flagged unfit by UEFA Fantasy; no return date found,,1.0,1.0,0.08,league+ucl,158,0,0,0,0,0,,36.8,0,,0.44,https://gaming.uefa.com/en/uclfantasy/,2026-12-25
+Aston Villa,Aaron Wan-Bissaka,DEF,0,available,,,0.0,0.0,0.265,league+ucl,366,158,2,0,0,0,,17.59,1,2026-12-21,0.306,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Aston Villa,Tyrone Mings,DEF,0,available,,,0.0,0.0,0.358,league+ucl,528,180,2,0,0,0,6.78,2.02,1,2026-12-21,0.233,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Aston Villa,Lamare Bogarde,DEF,0,available,,,0.0,0.0,0.019,league+ucl,16,22,0,0,0,0,,19.81,1,2026-09-08,0.189,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Aston Villa,Modou Kéba Cissé,DEF,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,11.29,0,,0.139,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Aston Villa,Amadou Onana,MID,0,out,Not in the UEFA Champions League squad list; Cruciate ligament injury; Mid April 2027,2027-04-15,1.0,1.0,0.0,league+ucl,0,0,0,0,0,0,,44.13,0,,0.815,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Aston Villa,George Hemmings,MID,0,available,,,0.0,0.0,0.186,league+ucl,318,50,1,0,0,0,,22.43,1,2026-12-08,0.321,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Aston Villa,Leon Goretzka,MID,0,out,Hamstring injury; Mid January 2027,2027-01-15,0.42,0.18,0.236,league+ucl,308,160,1,2,0,0,,9.8,1,2026-12-13,0.224,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Aston Villa,Ross Barkley,MID,0,available,,,0.0,0.0,0.328,league+ucl,430,220,2,3,1,1,6.32,2.18,1,2026-12-21,0.167,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Aston Villa,Alysson Edward,ATT,0,available,,,0.0,0.0,0.442,league+ucl,668,207,2,8,2,0,7.29,21.46,1,2026-12-21,0.431,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Aston Villa,Emiliano Buendía,ATT,0,available,,,0.0,0.0,0.543,league+ucl,829,246,3,3,2,1,6.82,13.95,1,2026-12-21,0.361,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Aston Villa,Brian Madjo,ATT,0,available,,,0.0,0.0,0.041,league+ucl,82,0,0,2,0,0,,30.08,1,2026-12-05,0.333,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Aston Villa,Alejandro Garnacho,ATT,0,available,,,0.0,0.0,0.032,league+ucl,34,29,0,0,0,0,,28.9,1,2026-10-21,0.315,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Aston Villa,Tammy Abraham,ATT,0,available,,,0.0,0.0,0.064,league+ucl,71,55,0,1,0,0,,20.07,1,2026-11-03,0.194,https://www.fotmob.com/teams/10252/squad,2026-12-25
+Atletico Madrid,Jan Oblak,GK,1,available,,,0.0,0.0,1,league+ucl,1620,540,6,0,0,0,6.83,12.08,1,2026-12-20,0.734,https://www.fotmob.com/teams/9906/squad,2026-12-25
+Atletico Madrid,Dávid Hancko,DEF,1,available,,,0.0,0.0,0.89,league+ucl,1473,450,5,1,2,0,7.09,39.14,1,2026-12-20,0.797,https://www.fotmob.com/teams/9906/squad,2026-12-25
+Atletico Madrid,Cristian Romero,DEF,1,doubtful,Physical discomfort; Doubtful,2027-01-01,0.06,0.02,0.343,league+ucl,574,167,2,1,1,0,,40.74,1,2026-12-20,0.777,https://www.fotmob.com/teams/9906/squad,2026-12-25
+Atletico Madrid,Marcos Llorente,DEF,1,available,,,0.0,0.0,0.881,league+ucl,1364,540,6,2,1,0,7.23,11.53,1,2026-12-20,0.719,https://www.fotmob.com/teams/9906/squad,2026-12-25
+Atletico Madrid,Álex Baena,MID,1,out,Groin injury; Early January 2027,2027-01-07,0.16,0.06,0.649,league+ucl,1052,349,6,7,5,0,7.41,44.04,1,2026-12-09,0.95,https://www.fotmob.com/teams/9906/squad,2026-12-25
+Atletico Madrid,Pablo Barrios,MID,1,available,,,0.0,0.0,0.678,league+ucl,1039,426,5,1,1,1,7.29,69.14,1,2026-12-20,0.922,https://www.fotmob.com/teams/9906/squad,2026-12-25
+Atletico Madrid,Giuliano Simeone,MID,1,available,,,0.0,0.0,0.845,league+ucl,1359,466,5,5,3,2,7.36,41.38,1,2026-12-20,0.859,https://www.fotmob.com/teams/9906/squad,2026-12-25
+Atletico Madrid,Alejandro Grimaldo,MID,1,available,,,0.0,0.0,0.868,league+ucl,1394,481,5,9,3,0,7.67,20.32,1,2026-12-20,0.672,https://www.fotmob.com/teams/9906/squad,2026-12-25
+Atletico Madrid,Johnny Cardoso,MID,1,available,,,0.0,0.0,0.444,league+ucl,671,289,3,1,1,0,6.83,22.35,1,2026-12-20,0.602,https://www.fotmob.com/teams/9906/squad,2026-12-25
+Atletico Madrid,Julián Álvarez,ATT,1,doubtful,Foot injury; Doubtful,2027-01-01,0.06,0.02,0.542,league+ucl,709,461,6,4,7,0,7.43,100.11,1,2026-12-09,0.925,https://www.fotmob.com/teams/9906/squad,2026-12-25
+Atletico Madrid,Lee Kang-In,ATT,1,available,,,0.0,0.0,0.651,league+ucl,1141,266,3,3,2,0,7.2,39.36,1,2026-12-20,0.688,https://www.fotmob.com/teams/9906/squad,2026-12-25
+Atletico Madrid,Juan Musso,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,2.04,1,2026-12-16,0.047,https://www.fotmob.com/teams/9906/squad,2026-12-25
+Atletico Madrid,Salvi Esquivel,GK,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,1.66,0,,0.039,https://www.fotmob.com/teams/9906/squad,2026-12-25
+Atletico Madrid,Marc Pubill,DEF,0,available,,,0.0,0.0,0.643,league+ucl,999,389,4,2,0,1,6.88,68.19,1,2026-12-20,0.695,https://www.fotmob.com/teams/9906/squad,2026-12-25
+Atletico Madrid,Robin Le Normand,DEF,0,available,,,0.0,0.0,0.403,league+ucl,604,266,3,1,0,1,6.99,17.73,1,2026-12-20,0.406,https://www.fotmob.com/teams/9906/squad,2026-12-25
+Atletico Madrid,Dani Martínez,DEF,0,available,,,0.0,0.0,0.102,league+ucl,221,0,0,0,0,0,,,1,2026-12-16,0.078,https://www.fotmob.com/teams/9906/squad,2026-12-25
+Atletico Madrid,Koke,MID,0,available,,,0.0,0.0,0.534,league+ucl,906,247,3,0,0,0,7.12,2.83,1,2026-12-20,0.517,https://www.fotmob.com/teams/9906/squad,2026-12-25
+Atletico Madrid,Morten Hjulmand,MID,0,out,Thigh injury; Early January 2027,2027-01-07,0.16,0.06,0.376,league+ucl,691,122,1,0,0,0,7.11,42.11,1,2026-12-16,0.408,https://www.fotmob.com/teams/9906/squad,2026-12-25
+Atletico Madrid,Ademola Lookman,MID,0,doubtful,Knee injury; Back in training,2026-12-29,0.04,0.01,0.34,league+ucl,609,126,0,2,1,0,6.61,40.47,1,2026-11-03,0.354,https://www.fotmob.com/teams/9906/squad,2026-12-25
+Atletico Madrid,Rodrigo Mendoza,MID,0,available,,,0.0,0.0,0.136,league+ucl,259,34,0,0,0,0,6.41,23.91,1,2026-12-16,0.203,https://www.fotmob.com/teams/9906/squad,2026-12-25
+Atletico Madrid,Obed Vargas,MID,0,available,,,0.0,0.0,0.006,league+ucl,0,12,0,0,0,0,,14.23,1,2026-12-16,0.145,https://www.fotmob.com/teams/9906/squad,2026-12-25
+Atletico Madrid,Alexander Sørloth,ATT,0,doubtful,Muscle injury; Back in training,2026-12-29,0.04,0.01,0.112,league+ucl,108,133,2,1,0,0,,12.46,1,2026-11-25,0.417,https://www.fotmob.com/teams/9906/squad,2026-12-25
+Atletico Madrid,Jonathan David,ATT,0,available,,,0.0,0.0,0.349,league+ucl,602,152,1,5,5,0,7.16,32.83,1,2026-12-20,0.406,https://www.fotmob.com/teams/9906/squad,2026-12-25
+Atletico Madrid,Arnau Ortiz,ATT,0,available,,,0.0,0.0,0.128,league+ucl,274,3,0,0,0,0,,5.72,1,2026-12-20,0.149,https://www.fotmob.com/teams/9906/squad,2026-12-25
+Barcelona,Joan García,GK,1,doubtful,Head injury; Doubtful,2027-01-01,0.06,0.02,0.925,league+ucl,1458,540,6,0,0,0,7.16,43.19,1,2026-12-19,0.841,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Barcelona,Pau Cubarsí,DEF,1,available,,,0.0,0.0,0.779,league+ucl,1232,450,5,0,2,0,7.36,143.77,1,2026-12-19,0.923,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Barcelona,Jules Koundé,DEF,1,available,,,0.0,0.0,0.475,league+ucl,738,287,3,1,2,0,7.13,53.16,1,2026-12-19,0.817,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Barcelona,Eric García,DEF,1,available,,,0.0,0.0,0.579,league+ucl,1087,163,2,1,0,0,7.38,46.61,1,2026-12-19,0.756,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Barcelona,Gerard Martín,DEF,1,available,,,0.0,0.0,0.752,league+ucl,1175,450,5,1,1,0,7.22,37.49,1,2026-12-19,0.673,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Barcelona,Fermín López,MID,1,available,,,0.0,0.0,0.687,league+ucl,1074,409,4,12,8,0,7.75,96.26,1,2026-12-19,0.834,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Barcelona,Rodri,MID,1,available,,,0.0,0.0,0.628,league+ucl,1017,339,4,1,2,0,7.7,53.16,1,2026-12-19,0.813,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Barcelona,Pedri,MID,1,available,,,0.0,0.0,0.684,league+ucl,1168,310,5,1,5,0,7.6,88.18,1,2026-12-19,0.804,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Barcelona,Lamine Yamal,ATT,1,out,Muscle injury; Early January 2027,2027-01-07,0.16,0.06,0.739,league+ucl,1237,360,4,15,15,0,8.62,209.36,1,2026-12-02,1.0,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Barcelona,Anthony Gordon,ATT,1,available,,,0.0,0.0,0.698,league+ucl,1094,413,5,6,5,0,7.43,72.81,1,2026-12-19,0.88,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Barcelona,Raphinha,ATT,1,available,,,0.0,0.0,0.726,league+ucl,1263,306,4,29,5,1,8.49,53.64,1,2026-12-19,0.774,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Barcelona,Dominik Livaković,GK,0,available,,,0.0,0.0,0.054,league+ucl,117,0,0,0,0,0,,2.23,1,2026-12-19,0.058,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Barcelona,Wojciech Szczęsny,GK,0,available,,,0.0,0.0,0.021,league+ucl,45,0,0,0,0,0,,0.42,1,,0.043,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Barcelona,João Cancelo,DEF,0,available,,,0.0,0.0,0.519,league+ucl,736,386,4,3,5,1,7.15,5.1,1,2026-12-19,0.385,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Barcelona,Andreas Christensen,DEF,0,out,Physical discomfort; Early January 2027,2027-01-07,0.16,0.06,0.258,league+ucl,467,90,1,0,1,0,6.81,5.83,1,2026-12-02,0.332,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Barcelona,Xavi Espart,DEF,0,available,,,0.0,0.0,0.344,league+ucl,668,74,1,2,2,0,7.46,30.48,1,2026-12-19,0.317,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Barcelona,Alejandro Balde,DEF,0,available,,,0.0,0.0,0.105,league+ucl,132,94,1,0,2,0,,42.92,1,2026-12-15,0.264,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Barcelona,Brian Fariñas,DEF,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.107,league+ucl,145,86,1,0,0,,,,0,2026-12-15,0.091,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Barcelona,Dani Olmo,MID,0,available,,,0.0,0.0,0.458,league+ucl,687,302,4,2,6,1,7.32,55.65,1,2026-12-19,0.789,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Barcelona,Frenkie de Jong,MID,0,out,Calf injury; Early January 2027,2027-01-07,0.16,0.06,0.177,league+ucl,298,85,1,0,0,0,,23.57,1,2026-11-25,0.34,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Barcelona,Marc Bernal,MID,0,available,,,0.0,0.0,0.34,league+ucl,564,170,1,0,2,0,7.13,48.79,1,2026-12-15,0.337,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Barcelona,Gavi,MID,0,available,,,0.0,0.0,0.2,league+ucl,278,154,1,1,0,0,6.74,31.54,1,2026-12-19,0.284,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Barcelona,Karim Adeyemi,ATT,0,available,,,0.0,0.0,0.485,league+ucl,749,299,3,6,4,0,7.32,41.81,1,2026-12-19,0.562,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Barcelona,Roony Bardghji,ATT,0,out,Not in the UEFA Champions League squad list; Cruciate ligament injury; Late February 2027,2027-02-25,1.0,1.0,0.0,league+ucl,0,0,0,0,0,0,,12.2,0,,0.269,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Barcelona,Gabriel Jesus,ATT,0,available,,,0.0,0.0,0.224,league+ucl,327,156,1,7,3,0,,14.9,1,2026-12-19,0.24,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Barcelona,Hamza Abdelkarim,ATT,0,out,Thigh injury; Early January 2027,2027-01-07,0.16,0.06,0.006,league+ucl,12,0,0,0,0,0,,,1,,0.038,https://www.fotmob.com/teams/8634/squad,2026-12-25
+Bayern Munich,Jonas Urbig,GK,1,available,,,0.0,0.0,0.476,league+ucl,676,180,2,0,0,0,7.25,21.5,1,2026-12-18,0.49,https://www.fotmob.com/teams/9823/squad,2026-12-25
+Bayern Munich,Dayot Upamecano,DEF,1,available,,,0.0,0.0,0.839,league+ucl,1015,495,5,5,0,0,7.89,67.33,1,2026-12-18,0.783,https://www.fotmob.com/teams/9823/squad,2026-12-25
+Bayern Munich,Josip Stanišić,DEF,1,available,,,0.0,0.0,0.708,league+ucl,911,363,4,0,0,1,7.21,40.53,1,2026-12-18,0.719,https://www.fotmob.com/teams/9823/squad,2026-12-25
+Bayern Munich,Konrad Laimer,DEF,1,out,Ankle injury; Early March 2027,2027-03-07,1.0,1.0,0.574,league+ucl,610,424,5,2,1,2,7.28,34.74,1,2026-11-28,0.669,https://www.fotmob.com/teams/9823/squad,2026-12-25
+Bayern Munich,Aleksandar Pavlović,MID,1,out,Illness; About 1-2 weeks,2027-01-05,0.12,0.04,0.752,league+ucl,994,360,4,2,3,0,7.86,92.34,1,2026-12-13,0.848,https://www.fotmob.com/teams/9823/squad,2026-12-25
+Bayern Munich,Tom Bischof,MID,1,available,,,0.0,0.0,0.607,league+ucl,691,401,5,0,5,0,7.36,48.05,1,2026-12-18,0.812,https://www.fotmob.com/teams/9823/squad,2026-12-25
+Bayern Munich,Joshua Kimmich,MID,1,available,,,0.0,0.0,0.681,league+ucl,785,440,5,1,5,1,7.76,36.35,1,2026-12-08,0.799,https://www.fotmob.com/teams/9823/squad,2026-12-25
+Bayern Munich,Michael Olise,ATT,1,available,,,0.0,0.0,0.731,league+ucl,971,344,4,10,4,2,8.23,167.15,1,2026-12-18,1.0,https://www.fotmob.com/teams/9823/squad,2026-12-25
+Bayern Munich,Lennart Karl,ATT,1,available,,,0.0,0.0,0.557,league+ucl,687,316,4,4,3,0,7.24,70.89,1,2026-12-18,0.812,https://www.fotmob.com/teams/9823/squad,2026-12-25
+Bayern Munich,Harry Kane,ATT,1,out,Ankle injury; Mid February 2027,2027-02-15,0.99,0.98,0.608,league+ucl,735,360,4,8,11,0,7.89,34.9,1,2026-11-03,0.75,https://www.fotmob.com/teams/9823/squad,2026-12-25
+Bayern Munich,Luis Díaz,ATT,1,available,,,0.0,0.0,0.546,league+ucl,701,282,3,6,1,0,7.3,79.61,1,2026-12-18,0.679,https://www.fotmob.com/teams/9823/squad,2026-12-25
+Bayern Munich,Manuel Neuer,GK,0,out,Foot injury; Early January 2027,2027-01-07,0.16,0.06,0.374,league+ucl,404,270,3,0,0,0,,2.13,1,2026-11-03,0.438,https://www.fotmob.com/teams/9823/squad,2026-12-25
+Bayern Munich,Sven Ulreich,GK,0,available,,,0.0,0.0,0.15,league+ucl,180,90,1,0,0,0,,0.28,1,2026-12-13,0.203,https://www.fotmob.com/teams/9823/squad,2026-12-25
+Bayern Munich,Nathaniel Brown,DEF,0,available,,,0.0,0.0,0.6,league+ucl,873,207,2,3,2,0,7.31,62.87,1,2026-12-18,0.594,https://www.fotmob.com/teams/9823/squad,2026-12-25
+Bayern Munich,Alphonso Davies,DEF,0,available,,,0.0,0.0,0.518,league+ucl,622,310,3,2,3,0,7.49,44.43,1,2026-12-18,0.594,https://www.fotmob.com/teams/9823/squad,2026-12-25
+Bayern Munich,Kim Min-Jae,DEF,0,available,,,0.0,0.0,0.556,league+ucl,676,325,4,0,0,0,7.4,16.54,1,2026-12-18,0.562,https://www.fotmob.com/teams/9823/squad,2026-12-25
+Bayern Munich,Jonathan Tah,DEF,0,available,,,0.0,0.0,0.604,league+ucl,816,271,3,0,0,0,7.54,28.58,1,2026-12-13,0.531,https://www.fotmob.com/teams/9823/squad,2026-12-25
+Bayern Munich,Hiroki Ito,DEF,0,available,,,0.0,0.0,0.127,league+ucl,89,139,2,1,0,0,,16.05,1,2026-12-18,0.297,https://www.fotmob.com/teams/9823/squad,2026-12-25
+Bayern Munich,Sacha Boey,DEF,0,available,,,0.0,0.0,0.137,league+ucl,246,1,0,0,0,0,,6.31,1,2026-12-13,0.188,https://www.fotmob.com/teams/9823/squad,2026-12-25
+Bayern Munich,Jamal Musiala,MID,0,out,Thigh injury; Early January 2027,2027-01-07,0.16,0.06,0.137,league+ucl,168,79,1,2,1,0,,86.86,1,2026-11-25,0.76,https://www.fotmob.com/teams/9823/squad,2026-12-25
+Bayern Munich,Ismael Saibari,MID,0,out,Ankle injury; Late January 2027,2027-01-25,0.79,0.54,0.274,league+ucl,362,131,1,2,2,1,7.21,59.96,1,2026-10-21,0.54,https://www.fotmob.com/teams/9823/squad,2026-12-25
+Bayern Munich,Serge Gnabry,MID,0,available,,,0.0,0.0,0.178,league+ucl,253,68,1,1,0,0,6.68,13.16,1,2026-12-18,0.375,https://www.fotmob.com/teams/9823/squad,2026-12-25
+Bayern Munich,Bara Ndiaye,MID,0,available,,,0.0,0.0,0.031,league+ucl,55,1,0,0,0,0,,10.43,1,2026-12-18,0.149,https://www.fotmob.com/teams/9823/squad,2026-12-25
+Bayern Munich,Noah Codjo-Evora,ATT,0,available,,,0.0,0.0,0.16,league+ucl,243,45,0,0,0,0,,0.44,1,2026-12-18,0.318,https://www.fotmob.com/teams/9823/squad,2026-12-25
+Bodo/Glimt,Nikita Haikin,GK,1,available,,,0.0,0.0,0.931,league+ucl,2520,495,6,0,0,0,7.14,1.58,1,2026-12-13,0.817,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Fredrik Sjøvold,DEF,1,available,,,0.0,0.0,0.964,league+ucl,2584,540,6,5,4,0,7.65,11.64,1,2026-12-13,0.987,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Odin Lurås Bjørtuft,DEF,1,available,,,0.0,0.0,0.952,league+ucl,2639,447,5,0,2,1,7.35,3.99,1,2026-12-13,0.933,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Fredrik André Bjørkan,DEF,1,available,,,0.0,0.0,0.676,league+ucl,1677,514,6,3,3,0,7.14,2.24,1,2026-12-13,0.851,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Patrick Berg,MID,1,available,,,0.0,0.0,0.914,league+ucl,2420,540,6,3,2,0,7.88,10.77,1,2026-12-13,0.974,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Håkon Evjen,MID,1,out,Knee injury; Early January 2027,2027-01-07,0.16,0.06,0.232,league+ucl,753,0,0,5,2,0,,4.22,1,,0.857,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Sondre Brunstad Fet,MID,1,available,,,0.0,0.0,0.768,league+ucl,1999,488,6,5,7,1,7.44,1.24,1,2026-12-13,0.791,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Sondre Auklend,MID,1,available,,,0.0,0.0,0.726,league+ucl,1869,482,6,1,7,0,7.12,2.73,1,2026-12-13,0.691,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Ole Blomberg,ATT,1,available,,,0.0,0.0,0.87,league+ucl,2284,534,6,12,7,0,7.66,4.48,1,2026-12-13,0.961,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Jens Petter Hauge,ATT,1,available,,,0.0,0.0,0.724,league+ucl,1910,437,5,9,6,0,7.73,12.66,1,2026-12-13,0.942,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Andreas Helmersen,ATT,1,available,,,0.0,0.0,0.472,league+ucl,1169,360,4,16,5,0,7.13,1.84,1,2026-12-13,0.568,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Martin Lund Andersen,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,,1,,0.161,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Isak Sjong,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,,1,,0.134,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Julian Faye Lund,GK,0,available,,,0.0,0.0,0.069,league+ucl,180,45,0,0,0,0,,0.29,1,2026-09-10,0.107,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Jostein Gundersen,DEF,0,available,,,0.0,0.0,0.395,league+ucl,1013,266,3,0,0,1,,1.09,1,2026-12-13,0.585,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Villads Nielsen,DEF,0,available,,,0.0,0.0,0.17,league+ucl,460,90,1,0,0,0,,2.07,1,2026-11-28,0.376,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Haitam Aleesami,DEF,0,available,,,0.0,0.0,0.483,league+ucl,1290,275,3,1,0,0,7.41,0.32,1,2026-12-13,0.308,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Isak Dybvik Määttä,DEF,0,available,,,0.0,0.0,0.404,league+ucl,1265,43,0,1,0,0,6.82,1.63,1,2026-12-13,0.253,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Mathias Blix Olsen,DEF,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,,1,,0.214,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Matias Jaiteh,DEF,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,,1,,0.214,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Kasper Johansen Solhaug,DEF,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,,1,,0.134,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Joshua Kitolano,MID,0,available,,,0.0,0.0,0.129,league+ucl,303,114,1,2,0,0,,1.89,1,2026-12-13,0.366,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Magnus Bech Riisnæs,MID,0,available,,,0.0,0.0,0.015,league+ucl,48,0,0,0,0,0,,2.04,1,2026-11-28,0.271,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Ulrik Saltnes,MID,0,available,,,0.0,0.0,0.204,league+ucl,597,63,0,0,2,0,,0.25,1,2026-12-13,0.264,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Assan Sanyang,MID,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,,1,,0.118,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Ola Brynhildsen,ATT,0,available,,,0.0,0.0,0.434,league+ucl,1213,194,2,5,2,0,6.86,1.78,1,2026-12-13,0.497,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,August Mikkelsen,ATT,0,out,Groin injury; Early January 2027,2027-01-07,0.16,0.06,0.002,league+ucl,6,0,0,0,0,0,,0.5,1,,0.357,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Bodo/Glimt,Joel Mvuka,ATT,0,available,,,0.0,0.0,0.055,league+ucl,160,18,0,1,0,0,,1.54,1,2026-12-09,0.17,https://www.fotmob.com/teams/8402/squad,2026-12-25
+Borussia Dortmund,Gregor Kobel,GK,1,out,Knee surgery; Early January 2027,2027-01-07,0.16,0.06,0.9,league+ucl,1080,540,6,0,0,0,7.49,33.93,1,2026-12-09,0.888,https://www.fotmob.com/teams/9789/squad,2026-12-25
+Borussia Dortmund,Nico Schlotterbeck,DEF,1,available,,,0.0,0.0,0.793,league+ucl,1067,360,4,1,0,0,7.52,55.48,1,2026-12-19,0.984,https://www.fotmob.com/teams/9789/squad,2026-12-25
+Borussia Dortmund,Joane Gadou,DEF,1,available,,,0.0,0.0,0.814,league+ucl,1073,393,4,0,1,1,7.22,34.73,1,2026-12-19,0.785,https://www.fotmob.com/teams/9789/squad,2026-12-25
+Borussia Dortmund,Waldemar Anton,DEF,1,available,,,0.0,0.0,0.824,league+ucl,1033,450,5,0,1,1,7.15,13.41,1,2026-12-19,0.728,https://www.fotmob.com/teams/9789/squad,2026-12-25
+Borussia Dortmund,Felix Nmecha,MID,1,available,,,0.0,0.0,0.806,league+ucl,1019,432,5,7,1,0,7.73,67.4,1,2026-12-12,0.932,https://www.fotmob.com/teams/9789/squad,2026-12-25
+Borussia Dortmund,Joey Veerman,MID,1,available,,,0.0,0.0,0.764,league+ucl,866,510,6,0,4,2,7.28,25.05,1,2026-12-19,0.85,https://www.fotmob.com/teams/9789/squad,2026-12-25
+Borussia Dortmund,Jobe Bellingham,MID,1,available,,,0.0,0.0,0.744,league+ucl,1023,317,3,0,3,1,7.28,46.84,1,2026-12-19,0.782,https://www.fotmob.com/teams/9789/squad,2026-12-25
+Borussia Dortmund,Maximilian Beier,MID,1,available,,,0.0,0.0,0.706,league+ucl,987,283,3,4,5,0,7.08,40.89,1,2026-12-19,0.738,https://www.fotmob.com/teams/9789/squad,2026-12-25
+Borussia Dortmund,Daniel Svensson,MID,1,available,,,0.0,0.0,0.784,league+ucl,974,437,5,1,0,0,7.21,23.05,1,2026-12-19,0.7,https://www.fotmob.com/teams/9789/squad,2026-12-25
+Borussia Dortmund,Julian Ryerson,MID,1,available,,,0.0,0.0,0.71,league+ucl,815,463,5,0,0,1,6.87,19.41,1,2026-12-19,0.647,https://www.fotmob.com/teams/9789/squad,2026-12-25
+Borussia Dortmund,Serhou Guirassy,ATT,1,available,,,0.0,0.0,0.746,league+ucl,983,360,4,10,2,0,7.22,29.59,1,2026-12-19,0.755,https://www.fotmob.com/teams/9789/squad,2026-12-25
+Borussia Dortmund,Alexander Meyer,GK,0,available,,,0.0,0.0,0.1,league+ucl,180,0,0,0,0,0,,0.25,1,2026-12-19,0.167,https://www.fotmob.com/teams/9789/squad,2026-12-25
+Borussia Dortmund,Patrick Drewes,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,0.32,1,,0.046,https://www.fotmob.com/teams/9789/squad,2026-12-25
+Borussia Dortmund,Ramy Bensebaini,DEF,0,available,,,0.0,0.0,0.36,league+ucl,352,296,4,0,0,1,6.87,3.14,1,2026-12-12,0.471,https://www.fotmob.com/teams/9789/squad,2026-12-25
+Borussia Dortmund,Filippo Mane,DEF,0,available,,,0.0,0.0,0.137,league+ucl,155,91,1,0,0,0,,6.31,1,2026-12-12,0.245,https://www.fotmob.com/teams/9789/squad,2026-12-25
+Borussia Dortmund,Kauã Prates,DEF,0,available,,,0.0,0.0,0.008,league+ucl,7,8,0,0,0,0,,14.15,1,2026-12-06,0.167,https://www.fotmob.com/teams/9789/squad,2026-12-25
+Borussia Dortmund,Emre Can,DEF,0,out,Not in the UEFA Champions League squad list; Cruciate ligament injury; Early January 2027,2027-01-07,1.0,1.0,0.0,league+ucl,0,0,0,0,0,0,,1.97,0,,0.16,https://www.fotmob.com/teams/9789/squad,2026-12-25
+Borussia Dortmund,Jan-Luca Riedl,DEF,0,available,,,0.0,0.0,0.006,league+ucl,10,1,0,0,0,0,,,1,2026-12-19,0.02,https://www.fotmob.com/teams/9789/squad,2026-12-25
+Borussia Dortmund,Giannis Konstantelias,MID,0,out,Not in the UEFA Champions League squad list; Cruciate ligament injury; Late May 2027,2027-05-25,1.0,1.0,0.03,league+ucl,54,0,0,1,0,0,,24.23,0,,0.56,https://www.fotmob.com/teams/9789/squad,2026-12-25
+Borussia Dortmund,Samuele Inácio,MID,0,out,Meniscus injury; Early January 2027,2027-01-07,0.16,0.06,0.037,league+ucl,6,60,1,0,0,0,,25.13,1,2026-10-14,0.445,https://www.fotmob.com/teams/9789/squad,2026-12-25
+Borussia Dortmund,Ethan Nwaneri,MID,0,available,,,0.0,0.0,0.281,league+ucl,358,147,1,0,0,0,6.74,45.5,1,2026-12-09,0.377,https://www.fotmob.com/teams/9789/squad,2026-12-25
+Borussia Dortmund,Carney Chukwuemeka,MID,0,available,,,0.0,0.0,0.244,league+ucl,272,168,2,0,1,0,6.7,18.18,1,2026-12-19,0.337,https://www.fotmob.com/teams/9789/squad,2026-12-25
+Borussia Dortmund,Marcel Sabitzer,MID,0,available,,,0.0,0.0,0.216,league+ucl,277,111,1,0,1,0,6.66,2.35,1,2026-12-06,0.167,https://www.fotmob.com/teams/9789/squad,2026-12-25
+Borussia Dortmund,Fábio Silva,ATT,0,available,,,0.0,0.0,0.577,league+ucl,690,348,4,5,5,1,6.93,23.86,1,2026-12-19,0.632,https://www.fotmob.com/teams/9789/squad,2026-12-25
+Borussia Dortmund,Konstantinos Karetsas,ATT,0,available,,,0.0,0.0,0.32,league+ucl,407,169,2,1,3,0,6.85,46.05,1,2026-12-19,0.617,https://www.fotmob.com/teams/9789/squad,2026-12-25
+Club Brugge,Yann Sommer,GK,1,available,,,0.0,0.0,1,league+ucl,1350,540,6,0,0,0,7.09,1.79,1,2026-12-20,0.676,https://www.fotmob.com/teams/8342/squad,2026-12-25
+Club Brugge,Joaquin Seys,DEF,1,available,,,0.0,0.0,0.994,league+ucl,1339,539,6,1,6,1,7.48,26.71,1,2026-12-20,0.966,https://www.fotmob.com/teams/8342/squad,2026-12-25
+Club Brugge,Kyriani Sabbe,DEF,1,available,,,0.0,0.0,0.829,league+ucl,1113,454,6,0,2,0,7.5,18.53,1,2026-12-20,0.915,https://www.fotmob.com/teams/8342/squad,2026-12-25
+Club Brugge,Brandon Mechele,DEF,1,available,,,0.0,0.0,1,league+ucl,1350,540,6,2,0,1,7.44,2.1,1,2026-12-20,0.693,https://www.fotmob.com/teams/8342/squad,2026-12-25
+Club Brugge,Jorne Spileers,DEF,1,available,,,0.0,0.0,0.562,league+ucl,732,331,4,0,0,2,6.84,3.8,1,2026-12-20,0.619,https://www.fotmob.com/teams/8342/squad,2026-12-25
+Club Brugge,Freddie Potts,MID,1,available,,,0.0,0.0,0.905,league+ucl,1189,521,6,1,0,0,7.34,12.57,1,2026-12-20,0.818,https://www.fotmob.com/teams/8342/squad,2026-12-25
+Club Brugge,Hans Vanaken,MID,1,available,,,0.0,0.0,0.942,league+ucl,1253,527,6,5,3,1,7.85,3.55,1,2026-12-20,0.71,https://www.fotmob.com/teams/8342/squad,2026-12-25
+Club Brugge,Hugo Vetlesen,MID,1,available,,,0.0,0.0,0.681,league+ucl,963,324,4,6,3,2,7.39,4.67,1,2026-12-20,0.528,https://www.fotmob.com/teams/8342/squad,2026-12-25
+Club Brugge,Nicolò Tresoldi,ATT,1,available,,,0.0,0.0,0.905,league+ucl,1194,516,6,17,3,0,7.6,40.55,1,2026-12-20,0.983,https://www.fotmob.com/teams/8342/squad,2026-12-25
+Club Brugge,Carlos Forbs,ATT,1,available,,,0.0,0.0,0.901,league+ucl,1174,529,6,6,9,1,7.84,23.89,1,2026-12-20,0.949,https://www.fotmob.com/teams/8342/squad,2026-12-25
+Club Brugge,Félix Lemaréchal,ATT,1,available,,,0.0,0.0,0.467,league+ucl,563,320,3,2,1,3,6.94,7.03,1,2026-12-20,0.608,https://www.fotmob.com/teams/8342/squad,2026-12-25
+Club Brugge,Nordin Jackers,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,0.84,1,,0.035,https://www.fotmob.com/teams/8342/squad,2026-12-25
+Club Brugge,Joel Ordóñez,DEF,0,doubtful,Foot injury; Day to day,2026-12-29,0.04,0.01,0.0,league+ucl,0,0,0,0,0,0,,43.33,1,,1.0,https://www.fotmob.com/teams/8342/squad,2026-12-25
+Club Brugge,Lee Han-Beom,DEF,0,available,,,0.0,0.0,0.495,league+ucl,727,209,2,1,0,1,7.44,7.25,1,2026-12-20,0.375,https://www.fotmob.com/teams/8342/squad,2026-12-25
+Club Brugge,Matteo Dams,DEF,0,available,,,0.0,0.0,0.002,league+ucl,1,2,0,0,0,0,,4.12,1,2026-11-25,0.14,https://www.fotmob.com/teams/8342/squad,2026-12-25
+Club Brugge,Hugo Siquet,DEF,0,available,,,0.0,0.0,0.136,league+ucl,167,90,0,1,0,0,6.46,3.79,1,2026-12-08,0.102,https://www.fotmob.com/teams/8342/squad,2026-12-25
+Club Brugge,Cheveyo Tsawa,MID,0,available,,,0.0,0.0,0.23,league+ucl,324,110,1,0,1,0,,9.32,1,2026-12-20,0.409,https://www.fotmob.com/teams/8342/squad,2026-12-25
+Club Brugge,Milan Robberechts,MID,0,available,,,0.0,0.0,0.019,league+ucl,27,8,0,0,0,0,,0.65,1,2026-12-04,0.018,https://www.fotmob.com/teams/8342/squad,2026-12-25
+Club Brugge,Jan Virgili,ATT,0,available,,,0.0,0.0,0.434,league+ucl,543,278,4,2,3,2,6.84,20.15,1,2026-12-20,0.589,https://www.fotmob.com/teams/8342/squad,2026-12-25
+Club Brugge,Romeo Vermant,ATT,0,available,,,0.0,0.0,0.203,league+ucl,338,45,0,2,2,1,6.57,13.89,1,2026-12-20,0.273,https://www.fotmob.com/teams/8342/squad,2026-12-25
+Club Brugge,Mamadou Diakhon,ATT,0,available,,,0.0,0.0,0.265,league+ucl,439,62,0,1,2,0,7.23,10.04,1,2026-12-08,0.246,https://www.fotmob.com/teams/8342/squad,2026-12-25
+Club Brugge,Andrej Vasović,ATT,0,available,,,0.0,0.0,0.005,league+ucl,9,1,0,0,0,0,,8.59,1,2026-12-08,0.239,https://www.fotmob.com/teams/8342/squad,2026-12-25
+Como,Jean Butez,GK,1,available,,,0.0,0.0,0.773,league+ucl,1170,360,4,0,0,0,6.99,7.63,1,2026-12-19,0.659,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Jacobo Ramón,DEF,1,available,,,0.0,0.0,0.97,league+ucl,1381,540,6,5,2,1,7.57,48.11,1,2026-12-19,0.977,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Trevoh Chalobah,DEF,1,available,,,0.0,0.0,0.583,league+ucl,804,351,4,0,0,0,7.21,38.65,1,2026-12-19,0.939,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Álex Valle,DEF,1,available,,,0.0,0.0,0.665,league+ucl,777,540,6,1,3,0,6.88,17.74,1,2026-12-19,0.79,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Yan Couto,DEF,1,available,,,0.0,0.0,0.788,league+ucl,1162,399,5,0,4,1,7.38,18.4,1,2026-12-19,0.676,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Nico Paz,MID,1,available,,,0.0,0.0,0.866,league+ucl,1216,498,6,8,10,3,7.82,63.57,1,2026-12-19,1.0,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Lucas Da Cunha,MID,1,available,,,0.0,0.0,0.816,league+ucl,1216,400,5,3,1,1,7.39,32.94,1,2026-12-19,0.847,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Máximo Perrone,MID,1,available,,,0.0,0.0,0.68,league+ucl,885,461,5,1,2,1,6.89,44.31,1,2026-12-19,0.841,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Anastasios Douvikas,ATT,1,available,,,0.0,0.0,0.842,league+ucl,1301,366,4,13,2,0,6.92,25.89,1,2026-12-19,0.773,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Martin Baturina,ATT,1,available,,,0.0,0.0,0.548,league+ucl,743,343,4,5,3,0,7.04,57.5,1,2026-12-12,0.739,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Assane Diao,ATT,1,available,,,0.0,0.0,0.38,league+ucl,574,179,3,4,1,1,7.17,36.36,1,2026-12-19,0.674,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Robert Sánchez,GK,0,available,,,0.0,0.0,0.227,league+ucl,270,180,2,0,0,0,,15.9,1,2026-12-02,0.318,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Mauro Vigorito,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,0.24,1,,0.106,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Lorenzo Luigi Ginelli,GK,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,,0,,0.08,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Marc-Oliver Kempf,DEF,0,available,,,0.0,0.0,0.563,league+ucl,827,287,3,1,0,1,7.0,2.68,1,2026-12-19,0.415,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Kaiki,DEF,0,available,,,0.0,0.0,0.389,league+ucl,680,91,1,1,2,0,7.05,14.86,1,2026-12-19,0.307,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Ivan Smolčić,DEF,0,available,,,0.0,0.0,0.198,league+ucl,242,150,1,0,0,2,,4.87,1,2026-12-19,0.199,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Willy Kambwala,DEF,0,available,,,0.0,0.0,0.026,league+ucl,52,0,0,0,0,0,,4.41,1,,0.183,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Adam Asfour,DEF,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,,0,,0.182,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Cristiano De Paoli,DEF,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,,0,,0.182,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Edoardo Goldaniga,DEF,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,1.28,1,,0.133,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Alberto Dossena,DEF,0,available,,,0.0,0.0,0.005,league+ucl,0,10,0,0,0,0,,3.83,1,2026-12-02,0.114,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Luis Milla,MID,0,available,,,0.0,0.0,0.595,league+ucl,790,388,5,1,1,0,7.08,5.83,1,2026-12-19,0.664,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Maxence Caqueret,MID,0,available,,,0.0,0.0,0.37,league+ucl,547,186,2,0,2,0,6.72,15.93,1,2026-12-19,0.561,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Samuele Ricci,MID,0,available,,,0.0,0.0,0.286,league+ucl,513,53,0,0,0,0,6.73,22.67,1,2026-12-19,0.375,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Adrian Lahdo,MID,0,available,,,0.0,0.0,0.009,league+ucl,18,0,0,0,0,0,,16.14,1,2026-12-02,0.288,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Ettore Broggian,MID,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,,0,,0.182,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Mattia Liberali,MID,0,available,,,0.0,0.0,0.132,league+ucl,218,44,0,2,2,0,,12.33,1,2026-12-02,0.17,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Matteo Papaccioli,MID,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.018,league+ucl,6,29,0,0,0,,,,0,2026-11-29,0.08,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Moise Kean,ATT,0,out,Thigh injury; Early January 2027,2027-01-07,0.16,0.06,0.093,league+ucl,160,25,0,0,1,0,,36.1,1,2026-09-10,0.591,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Jesús Rodríguez,ATT,0,out,Not in the UEFA Champions League squad list; Muscle injury; Early January 2027,2027-01-07,1.0,1.0,0.122,league+ucl,175,67,0,0,0,0,,39.03,0,2026-10-14,0.549,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Jayden Addai,ATT,0,doubtful,Muscle injury; Doubtful,2027-01-01,0.06,0.02,0.071,league+ucl,140,0,0,0,0,0,,24.78,1,2026-12-12,0.533,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Como,Kevin Fustini,ATT,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,,0,,0.182,https://www.fotmob.com/teams/10171/squad,2026-12-25
+Fenerbahce,Ederson,GK,1,available,,,0.0,0.0,0.955,league+ucl,1350,540,6,0,0,0,7.46,5.75,1,2026-12-18,0.843,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,Archie Brown,DEF,1,available,,,0.0,0.0,0.757,league+ucl,958,540,6,2,5,3,7.22,17.37,1,2026-12-18,0.943,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,Milan Škriniar,DEF,1,available,,,0.0,0.0,0.989,league+ucl,1419,540,6,4,1,1,7.3,5.35,1,2026-12-18,0.828,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,Nathan Aké,DEF,1,available,,,0.0,0.0,0.611,league+ucl,918,291,4,0,0,0,6.84,7.69,1,2026-12-18,0.744,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,Nélson Semedo,DEF,1,available,,,0.0,0.0,0.739,league+ucl,1119,345,4,0,1,0,7.0,2.07,1,2026-12-05,0.539,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,İsmail Yüksek,MID,1,available,,,0.0,0.0,0.513,league+ucl,579,437,5,0,0,3,7.02,13.63,1,2026-12-22,0.763,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,Mattéo Guendouzi,MID,1,available,,,0.0,0.0,0.809,league+ucl,1229,372,4,3,1,2,6.98,24.92,1,2026-12-18,0.76,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,Mason Greenwood,ATT,1,available,,,0.0,0.0,0.833,league+ucl,1155,495,6,13,7,0,7.95,41.06,1,2026-12-18,1.0,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,Vedat Muriqi,ATT,1,available,,,0.0,0.0,0.621,league+ucl,845,385,5,10,1,0,7.13,5.3,1,2026-12-18,0.746,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,Kerem Aktürkoglu,ATT,1,available,,,0.0,0.0,0.455,league+ucl,663,238,3,1,5,1,6.96,18.43,1,2026-12-22,0.684,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,Oğuz Aydın,ATT,1,available,,,0.0,0.0,0.675,league+ucl,1051,285,3,5,6,1,7.53,9.66,1,2026-12-18,0.681,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,Tarık Çetin,GK,0,available,,,0.0,0.0,0.045,league+ucl,90,0,0,0,0,0,,0.48,1,,0.049,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,Mert Günok,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,0.39,1,2026-12-22,0.029,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,Jayden Oosterwolde,DEF,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,14.55,1,,0.778,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,Kojo Peprah Oppong,DEF,0,doubtful,Neck injury; Doubtful,2027-01-01,0.06,0.02,0.341,league+ucl,410,265,2,0,0,0,,15.49,1,2026-12-22,0.551,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,Mert Müldür,DEF,0,available,,,0.0,0.0,0.233,league+ucl,282,180,2,0,0,1,,3.81,1,2026-12-22,0.42,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,Levent Mercan,DEF,0,available,,,0.0,0.0,0.325,league+ucl,615,29,0,0,3,0,7.32,4.39,1,2026-12-22,0.254,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,Yiğit Efe Demir,DEF,0,available,,,0.0,0.0,0.003,league+ucl,6,0,0,0,0,0,,4.35,1,2026-12-22,0.178,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,Ognjen Mimović,DEF,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,2.34,1,,0.162,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,Marco Asensio,MID,0,out,Knee injury; Early January 2027,2027-01-07,0.16,0.06,0.094,league+ucl,187,0,0,2,0,0,,9.16,1,,0.667,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,N'Golo Kanté,MID,0,available,,,0.0,0.0,0.796,league+ucl,1127,450,5,0,0,1,7.14,2.11,1,2026-12-18,0.646,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,Bartuğ Elmaz,MID,0,available,,,0.0,0.0,0.048,league+ucl,12,83,1,0,0,0,,2.26,1,2026-12-22,0.183,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,Mert Hakan Yandaş,MID,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.019,league+ucl,38,0,0,0,0,,,0.24,0,,0.02,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,Dorgeles Nene,ATT,0,available,,,0.0,0.0,0.153,league+ucl,187,116,1,1,0,0,6.48,23.95,1,2026-12-22,0.426,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,İrfan Kahveci,ATT,0,available,,,0.0,0.0,0.575,league+ucl,942,197,2,5,4,0,7.33,1.71,1,2026-12-22,0.276,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,Romelu Lukaku,ATT,0,available,,,0.0,0.0,0.366,league+ucl,568,157,1,1,3,0,6.47,2.33,1,2026-12-22,0.197,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Fenerbahce,Amara Diouf,ATT,0,out,Not in the UEFA Champions League squad list; Thigh injury; Doubtful,2027-01-01,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,1.39,0,,0.148,https://www.fotmob.com/teams/8695/squad,2026-12-25
+Feyenoord,Tjark Ernst,GK,1,available,,,0.0,0.0,0.739,league+ucl,1170,360,4,0,0,0,6.61,7.62,1,2026-11-03,0.586,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Givairo Read,DEF,1,doubtful,Injured against Twente in December; no diagnosis found,,0.3,0.2,0.95,league+ucl,1455,512,6,2,6,1,7.33,36.43,1,2026-12-20,1.0,https://www.fcupdate.nl/voetbalnieuws/2026/12/givairo-read-feyenoord-rode-kaart-van-persie-blessure-winterstop,2026-12-25
+Feyenoord,Mika Mármol,DEF,1,available,,,0.0,0.0,0.982,league+ucl,1493,540,6,1,1,1,7.01,16.83,1,2026-12-20,0.956,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Javi López,DEF,1,available,,,0.0,0.0,0.568,league+ucl,715,461,6,1,0,0,6.47,5.69,1,2026-12-20,0.766,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Jeremiah St. Juste,DEF,1,doubtful,Injured; Day to day,2026-12-29,0.04,0.01,0.441,league+ucl,664,248,3,0,0,0,7.18,1.73,1,2026-10-21,0.654,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Gjivai Zechiël,MID,1,available,,,0.0,0.0,0.854,league+ucl,1305,462,5,8,5,1,7.61,24.06,1,2026-12-20,0.902,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Luciano Valente,MID,1,available,,,0.0,0.0,0.851,league+ucl,1296,466,6,7,3,1,7.47,24.03,1,2026-12-20,0.899,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Oussama Targhalline,MID,1,available,,,0.0,0.0,0.72,league+ucl,996,494,5,0,1,1,7.15,15.39,1,2026-12-20,0.866,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Charles Vanhoutte,MID,1,available,,,0.0,0.0,0.763,league+ucl,1139,440,6,0,1,3,7.29,6.28,1,2026-12-20,0.788,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Anis Hadj Moussa,ATT,1,available,,,0.0,0.0,0.853,league+ucl,1336,430,5,9,3,0,7.83,30.82,1,2026-12-20,0.989,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Nacho Ferri,ATT,1,available,,,0.0,0.0,0.655,league+ucl,959,397,5,7,3,0,7.0,12.83,1,2026-12-20,0.786,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Florian Kastenmeier,GK,0,available,,,0.0,0.0,0.261,league+ucl,360,180,2,0,0,0,,0.57,1,2026-12-20,0.44,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Mannou Berger,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,0.27,1,,0.229,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Liam Bossin,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,0.24,1,,0.077,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Jordan Bos,DEF,0,doubtful,Knee injury; Day to day,2026-12-29,0.04,0.01,0.0,league+ucl,0,0,0,0,0,0,,15.54,1,,0.857,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Thijs Kraaijeveld,DEF,0,available,,,0.0,0.0,0.367,league+ucl,566,194,3,0,0,1,6.61,7.44,1,2026-12-20,0.606,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Thomas Beelen,DEF,0,doubtful,Broken leg; Day to day,2026-12-29,0.04,0.01,0.0,league+ucl,0,0,0,0,0,0,,2.39,1,,0.486,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Tsuyoshi Watanabe,DEF,0,available,,,0.0,0.0,0.568,league+ucl,970,206,1,0,1,0,6.83,6.78,1,2026-12-13,0.39,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Gijs Smal,DEF,0,available,,,0.0,0.0,0.056,league+ucl,116,0,0,0,0,0,,3.55,1,2026-12-16,0.346,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Bart Nieuwkoop,DEF,0,doubtful,Knee injury; Day to day,2026-12-29,0.04,0.01,0.0,league+ucl,0,0,0,0,0,0,,0.85,1,,0.286,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Kwame Tabiri,DEF,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,,0,,0.171,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Hakeem Agboluaje,DEF,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,,1,,0.171,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Mats Deijl,DEF,0,available,,,0.0,0.0,0.026,league+ucl,41,12,0,0,0,0,,1.41,1,2026-12-20,0.121,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Tijme Wessels,DEF,0,out,Knee injury; Late December 2026,2026-12-25,0.02,0.01,0.009,league+ucl,18,0,0,0,0,0,,,1,,0.094,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Jakub Moder,MID,0,available,,,0.0,0.0,0.078,league+ucl,161,0,0,1,0,0,,5.79,1,2026-12-20,0.425,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Sem Steijn,MID,0,available,,,0.0,0.0,0.208,league+ucl,368,62,0,5,1,0,7.24,11.34,1,2026-12-16,0.366,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Shaqueel van Persie,ATT,0,available,,,0.0,0.0,0.18,league+ucl,268,104,1,0,0,0,6.06,8.53,1,2026-12-20,0.476,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Reiss Nelson,ATT,0,available,,,0.0,0.0,0.093,league+ucl,126,66,1,0,0,0,,4.68,1,2026-12-08,0.396,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Jivayno Zinhagel,ATT,0,available,,,0.0,0.0,0.021,league+ucl,44,0,0,1,0,0,,1.82,1,,0.3,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Tobias van den Elshout,ATT,0,available,,,0.0,0.0,0.146,league+ucl,223,79,0,0,0,0,,2.14,1,2026-12-20,0.234,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Gonçalo Borges,ATT,0,available,,,0.0,0.0,0.067,league+ucl,80,58,0,0,1,1,,2.25,1,2026-12-16,0.177,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Theodoros Delianidis,ATT,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.002,league+ucl,4,0,0,0,0,,,,0,,0.171,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Ilai Grootfaam,ATT,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,,0,,0.171,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Jerayno Schaken,ATT,0,available,,,0.0,0.0,0.114,league+ucl,128,108,1,1,2,0,,,1,2026-12-16,0.134,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Feyenoord,Gaoussou Diarra,ATT,0,available,,,0.0,0.0,0.248,league+ucl,445,68,0,2,2,1,6.99,1.44,1,2026-12-20,0.132,https://www.fotmob.com/teams/10235/squad,2026-12-25
+Galatasaray,Uğurcan Çakır,GK,1,available,,,0.0,0.0,0.955,league+ucl,1350,540,6,0,0,0,7.08,14.95,1,2026-12-19,0.871,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Galatasaray,Davinson Sánchez,DEF,1,available,,,0.0,0.0,0.889,league+ucl,1220,540,6,1,3,1,7.01,15.47,1,2026-12-19,0.88,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Galatasaray,Ismail Jakobs,DEF,1,available,,,0.0,0.0,0.774,league+ucl,1006,527,6,0,1,2,6.95,4.81,1,2026-12-19,0.793,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Galatasaray,Roland Sallai,DEF,1,available,,,0.0,0.0,0.708,league+ucl,1052,349,4,1,2,3,7.35,11.33,1,2026-12-19,0.671,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Galatasaray,Abdülkerim Bardakci,DEF,1,available,,,0.0,0.0,0.702,league+ucl,1029,360,4,2,0,0,6.9,2.49,1,2026-12-19,0.58,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Galatasaray,Aleksey Batrakov,MID,1,available,,,0.0,0.0,0.683,league+ucl,916,436,6,7,6,1,7.46,33.59,1,2026-12-19,0.974,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Galatasaray,Lucas Torreira,MID,1,doubtful,Injured against Alanyaspor on 19 December; no diagnosis found,,0.15,0.1,0.838,league+ucl,1135,525,6,4,5,1,7.5,6.26,1,2026-12-19,0.806,https://www.takvim.com.tr/spor/galatasaray/2026/12/19/galatasarayin-yildizi-sakatlandi-maca-devam-edemedi,2026-12-25
+Galatasaray,Gabriel Sara,MID,1,available,,,0.0,0.0,0.653,league+ucl,1079,213,2,3,7,0,7.81,25.14,1,2026-12-19,0.636,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Galatasaray,Victor Osimhen,ATT,1,doubtful,Knee injury; Back in training,2026-12-29,0.04,0.01,0.414,league+ucl,555,265,3,10,3,0,8.27,66.32,1,2026-11-03,1.0,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Galatasaray,Barış Alper Yılmaz,ATT,1,suspended,Straight red on matchday 6; two matches reported and appeal planned; no final decision found,,1.0,0.8,0.812,league+ucl,1129,478,6,7,4,1,7.41,29.01,1,2026-12-19,0.961,https://www.fotomac.com.tr/galatasaray/2026/12/10/baris-en-az-2-mac-yok,2026-12-25
+Galatasaray,Yunus Akgün,ATT,1,available,,,0.0,0.0,0.847,league+ucl,1192,486,6,4,2,1,7.65,19.17,1,2026-12-19,0.897,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Galatasaray,Jankat Yılmaz,GK,0,available,,,0.0,0.0,0.045,league+ucl,90,0,0,0,0,0,,1.57,1,2026-12-23,0.106,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Galatasaray,Günay Güvenç,GK,0,suspended,Red card on matchday 6; ban length not found,,1.0,0.3,0.0,league+ucl,0,0,0,0,0,0,,0.38,1,,0.028,https://www.soccernews.com/soccer-stats/uefa-champions-league/injuries-suspensions/,2026-12-25
+Galatasaray,Enes Büyük,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,,1,,0.022,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Galatasaray,Wilfried Singo,DEF,0,available,,,0.0,0.0,0.313,league+ucl,416,203,2,0,2,0,,22.62,1,2026-12-23,0.617,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Galatasaray,Eren Elmalı,DEF,0,available,,,0.0,0.0,0.482,league+ucl,672,283,3,1,0,2,6.97,4.16,1,2026-12-19,0.468,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Galatasaray,El Chadaille Bitshiabu,DEF,0,available,,,0.0,0.0,0.019,league+ucl,37,0,0,0,0,0,,20.84,1,2026-12-23,0.284,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Galatasaray,Arda Ünyay,DEF,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,1.56,0,,0.207,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Galatasaray,Kazımcan Karataş,DEF,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.019,league+ucl,38,0,0,0,0,,,1.81,0,2026-12-23,0.138,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Galatasaray,Kaan Ayhan,DEF,0,available,,,0.0,0.0,0.069,league+ucl,136,0,0,0,0,0,,0.76,1,2026-12-23,0.057,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Galatasaray,Mario Lemina,MID,0,available,,,0.0,0.0,0.507,league+ucl,691,312,4,1,0,1,6.82,2.1,1,2026-12-12,0.588,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Galatasaray,Lesley Ugochukwu,MID,0,available,,,0.0,0.0,0.127,league+ucl,174,78,0,0,0,0,,24.23,1,2026-12-23,0.31,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Galatasaray,Renato Nhaga,MID,0,available,,,0.0,0.0,0.054,league+ucl,91,15,0,1,0,0,,8.5,1,2026-12-23,0.194,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Galatasaray,Eyüp Aydın,MID,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,0.77,0,,0.138,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Galatasaray,İlkay Gündoğan,MID,0,available,,,0.0,0.0,0.068,league+ucl,122,12,0,0,0,0,,0.87,1,2026-12-23,0.065,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Galatasaray,Rafael Leão,ATT,0,out,Hamstring Injury; Early January 2027,2027-01-07,0.16,0.06,0.299,league+ucl,447,145,1,2,1,1,7.35,40.06,1,2026-11-03,0.681,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Galatasaray,Deniz Gül,ATT,0,available,,,0.0,0.0,0.369,league+ucl,670,61,0,2,0,1,6.48,12.54,1,2026-12-23,0.42,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Galatasaray,Leroy Sané,ATT,0,available,,,0.0,0.0,0.347,league+ucl,565,122,1,0,0,0,6.56,11.34,1,2026-12-23,0.282,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Galatasaray,Berat Luş,ATT,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,1.92,1,2026-12-23,0.144,https://www.fotmob.com/teams/8637/squad,2026-12-25
+Inter Milan,Josep Martínez,GK,1,available,,,0.0,0.0,0.773,league+ucl,990,540,6,0,0,1,6.63,10.73,1,2026-12-13,0.635,https://www.fotmob.com/teams/8636/squad,2026-12-25
+Inter Milan,Yann Aurel Bisseck,DEF,1,available,,,0.0,0.0,0.668,league+ucl,842,481,5,2,0,1,7.35,54.84,1,2026-12-18,0.886,https://www.fotmob.com/teams/8636/squad,2026-12-25
+Inter Milan,Alessandro Bastoni,DEF,1,available,,,0.0,0.0,0.613,league+ucl,924,289,4,1,0,2,7.0,54.38,1,2026-12-22,0.841,https://www.fotmob.com/teams/8636/squad,2026-12-25
+Inter Milan,Manuel Akanji,DEF,1,suspended,Fourth yellow card,,1.0,0.0,0.833,league+ucl,1204,445,5,0,1,4,7.37,12.06,1,2026-12-22,0.717,https://www.fcinternews.it/focus/akanji-ammonito-dortmund-diffidato-liverpool-1025124,2026-12-25
+Inter Milan,Djed Spence,DEF,1,available,,,0.0,0.0,0.398,league+ucl,511,277,3,0,3,0,,39.36,1,2026-12-22,0.612,https://www.fotmob.com/teams/8636/squad,2026-12-25
+Inter Milan,Nicolò Barella,MID,1,available,,,0.0,0.0,0.859,league+ucl,1220,481,6,4,4,1,7.55,52.4,1,2026-12-22,0.943,https://www.fotmob.com/teams/8636/squad,2026-12-25
+Inter Milan,Federico Dimarco,MID,1,out,Thigh injury; Early January 2027,2027-01-07,0.16,0.06,0.71,league+ucl,1040,366,4,1,7,0,7.53,45.56,1,2026-12-22,0.821,https://www.fotmob.com/teams/8636/squad,2026-12-25
+Inter Milan,Petar Sučić,MID,1,available,,,0.0,0.0,0.577,league+ucl,824,318,3,4,1,1,7.3,46.17,1,2026-12-22,0.656,https://www.fotmob.com/teams/8636/squad,2026-12-25
+Inter Milan,Hakan Çalhanoğlu,MID,1,available,,,0.0,0.0,0.384,league+ucl,518,243,4,3,0,3,7.28,7.52,1,2026-12-22,0.648,https://www.fotmob.com/teams/8636/squad,2026-12-25
+Inter Milan,Lautaro Martínez,ATT,1,available,,,0.0,0.0,0.48,league+ucl,659,292,3,10,7,1,7.88,72.56,1,2026-12-22,0.917,https://www.fotmob.com/teams/8636/squad,2026-12-25
+Inter Milan,Marcus Thuram,ATT,1,available,,,0.0,0.0,0.711,league+ucl,1000,407,6,10,3,2,7.75,45.61,1,2026-12-22,0.778,https://www.fotmob.com/teams/8636/squad,2026-12-25
+Inter Milan,Ivan Provedel,GK,0,available,,,0.0,0.0,0.227,league+ucl,450,0,0,0,0,0,,2.24,1,2026-12-22,0.222,https://www.fotmob.com/teams/8636/squad,2026-12-25
+Inter Milan,Raffaele Di Gennaro,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,0.24,1,,0.014,https://www.fotmob.com/teams/8636/squad,2026-12-25
+Inter Milan,Carlos Augusto,DEF,0,out,Muscle injury; Early January 2027,2027-01-07,0.16,0.06,0.615,league+ucl,864,353,4,4,2,0,7.47,18.56,1,2026-12-05,0.679,https://www.fotmob.com/teams/8636/squad,2026-12-25
+Inter Milan,Benjamin Pavard,DEF,0,available,,,0.0,0.0,0.307,league+ucl,468,140,2,0,0,0,,9.44,1,2026-12-22,0.448,https://www.fotmob.com/teams/8636/squad,2026-12-25
+Inter Milan,John Stones,DEF,0,available,,,0.0,0.0,0.179,league+ucl,310,45,0,0,0,0,,9.18,1,2026-12-13,0.333,https://www.fotmob.com/teams/8636/squad,2026-12-25
+Inter Milan,Leonardo Bovio,DEF,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.003,league+ucl,5,0,0,0,0,,,1.55,0,2026-12-18,0.046,https://www.fotmob.com/teams/8636/squad,2026-12-25
+Inter Milan,Andy Diouf,MID,0,available,,,0.0,0.0,0.567,league+ucl,843,279,3,0,5,0,7.4,34.12,1,2026-12-22,0.522,https://www.fotmob.com/teams/8636/squad,2026-12-25
+Inter Milan,Piotr Zieliński,MID,0,available,,,0.0,0.0,0.486,league+ucl,711,251,3,3,2,0,7.04,7.41,1,2026-12-22,0.488,https://www.fotmob.com/teams/8636/squad,2026-12-25
+Inter Milan,Aleksandar Stanković,MID,0,available,,,0.0,0.0,0.174,league+ucl,261,84,0,0,1,0,,42.6,1,2026-12-18,0.408,https://www.fotmob.com/teams/8636/squad,2026-12-25
+Inter Milan,Curtis Jones,MID,0,available,,,0.0,0.0,0.234,league+ucl,352,112,1,0,1,0,6.76,39.45,1,2026-12-22,0.369,https://www.fotmob.com/teams/8636/squad,2026-12-25
+Inter Milan,Luis Henrique,MID,0,available,,,0.0,0.0,0.122,league+ucl,223,18,0,1,0,0,,22.91,1,2026-12-09,0.207,https://www.fotmob.com/teams/8636/squad,2026-12-25
+Inter Milan,Henrikh Mkhitaryan,MID,0,available,,,0.0,0.0,0.284,league+ucl,436,126,1,0,2,0,6.72,1.72,1,2026-12-18,0.194,https://www.fotmob.com/teams/8636/squad,2026-12-25
+Inter Milan,Mattia Mosconi,MID,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,1.79,0,,0.102,https://www.fotmob.com/teams/8636/squad,2026-12-25
+Inter Milan,Francesco Pio Esposito,ATT,0,available,,,0.0,0.0,0.562,league+ucl,887,225,2,10,2,0,7.45,56.31,1,2026-12-22,0.645,https://www.fotmob.com/teams/8636/squad,2026-12-25
+Inter Milan,Ange-Yoan Bonny,ATT,0,available,,,0.0,0.0,0.22,league+ucl,286,150,1,4,0,0,6.67,40.68,1,2026-12-22,0.342,https://www.fotmob.com/teams/8636/squad,2026-12-25
+Inter Milan,Matteo Lavelli,ATT,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.006,league+ucl,12,0,0,0,0,,,0.96,0,,0.046,https://www.fotmob.com/teams/8636/squad,2026-12-25
+LASK,Lukas Jungwirth,GK,1,doubtful,Rib injury; Doubtful,2027-01-01,0.06,0.02,0.884,league+ucl,1338,412,5,0,0,0,7.05,4.05,1,2026-12-05,0.966,https://www.fotmob.com/teams/9977/squad,2026-12-25
+LASK,Alemão,DEF,1,available,,,0.0,0.0,0.949,league+ucl,1339,540,6,1,2,1,7.54,3.58,1,2026-12-13,0.936,https://www.fotmob.com/teams/9977/squad,2026-12-25
+LASK,Xavier Mbuyamba,DEF,1,available,,,0.0,0.0,0.908,league+ucl,1285,513,6,3,0,0,7.27,2.51,1,2026-12-13,0.918,https://www.fotmob.com/teams/9977/squad,2026-12-25
+LASK,Andrés Andrade,DEF,1,out,Ankle injury; About 1-2 weeks,2027-01-05,0.12,0.04,0.659,league+ucl,945,360,4,2,1,1,7.46,1.84,1,2026-11-21,0.735,https://www.fotmob.com/teams/9977/squad,2026-12-25
+LASK,Yvan Dibango,DEF,1,available,,,0.0,0.0,0.529,league+ucl,642,405,5,0,3,1,6.93,1.1,1,2026-12-13,0.646,https://www.fotmob.com/teams/9977/squad,2026-12-25
+LASK,Melayro Bogarde,MID,1,available,,,0.0,0.0,0.645,league+ucl,938,340,4,1,3,2,7.19,4.42,1,2026-12-09,0.847,https://www.fotmob.com/teams/9977/squad,2026-12-25
+LASK,Kasper Jørgensen,MID,1,available,,,0.0,0.0,0.727,league+ucl,984,455,6,4,3,0,7.16,2.25,1,2026-12-13,0.831,https://www.fotmob.com/teams/9977/squad,2026-12-25
+LASK,Robert Ljubičić,MID,1,available,,,0.0,0.0,0.706,league+ucl,990,408,5,3,4,0,7.11,1.82,1,2026-12-09,0.774,https://www.fotmob.com/teams/9977/squad,2026-12-25
+LASK,Sascha Horvath,MID,1,available,,,0.0,0.0,0.813,league+ucl,1254,355,4,1,5,1,7.62,1.31,1,2026-12-13,0.742,https://www.fotmob.com/teams/9977/squad,2026-12-25
+LASK,Moses Usor,ATT,1,available,,,0.0,0.0,0.512,league+ucl,767,246,3,4,6,0,7.27,8.15,1,2026-12-13,0.688,https://www.fotmob.com/teams/9977/squad,2026-12-25
+LASK,Samuel Adeniran,ATT,1,available,,,0.0,0.0,0.464,league+ucl,596,322,4,8,4,0,7.1,3.71,1,2026-12-13,0.639,https://www.fotmob.com/teams/9977/squad,2026-12-25
+LASK,Tobias Schützenauer,GK,0,available,,,0.0,0.0,0.117,league+ucl,102,129,1,0,0,1,,0.06,1,2026-12-13,0.131,https://www.fotmob.com/teams/9977/squad,2026-12-25
+LASK,Miguel Freckleton,DEF,0,available,,,0.0,0.0,0.352,league+ucl,516,180,2,1,1,0,7.08,0.51,1,2026-12-13,0.44,https://www.fotmob.com/teams/9977/squad,2026-12-25
+LASK,Daniel Elfadli,DEF,0,available,,,0.0,0.0,0.252,league+ucl,435,63,0,0,0,1,,1.29,1,2026-12-13,0.351,https://www.fotmob.com/teams/9977/squad,2026-12-25
+LASK,George Bello,MID,0,available,,,0.0,0.0,0.431,league+ucl,718,135,1,0,1,0,7.12,2.02,1,2026-12-13,0.517,https://www.fotmob.com/teams/9977/squad,2026-12-25
+LASK,Kryštof Daněk,MID,0,available,,,0.0,0.0,0.426,league+ucl,546,298,3,3,2,2,7.11,1.71,1,2026-12-13,0.421,https://www.fotmob.com/teams/9977/squad,2026-12-25
+LASK,Alessandro Schöpf,MID,0,available,,,0.0,0.0,0.277,league+ucl,357,192,2,2,0,0,7.05,0.53,1,2026-11-24,0.237,https://www.fotmob.com/teams/9977/squad,2026-12-25
+LASK,Art Smakaj,MID,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,0.63,1,,0.143,https://www.fotmob.com/teams/9977/squad,2026-12-25
+LASK,Florian Flecker,MID,0,available,,,0.0,0.0,0.286,league+ucl,489,78,0,3,2,0,6.84,0.17,1,2026-12-13,0.119,https://www.fotmob.com/teams/9977/squad,2026-12-25
+LASK,Saša Kalajdžić,ATT,0,available,,,0.0,0.0,0.443,league+ucl,679,198,1,4,4,1,7.56,2.41,1,2026-12-13,0.616,https://www.fotmob.com/teams/9977/squad,2026-12-25
+LASK,Christoph Lang,ATT,0,available,,,0.0,0.0,0.557,league+ucl,797,306,4,10,0,1,7.4,0.69,1,2026-12-13,0.457,https://www.fotmob.com/teams/9977/squad,2026-12-25
+LASK,Ramiz Harakaté,ATT,0,out,Not in the UEFA Champions League squad list; Knee injury; Late December 2026,2026-12-25,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,1.25,0,,0.391,https://www.fotmob.com/teams/9977/squad,2026-12-25
+LASK,Naël Kane,ATT,0,available,,,0.0,0.0,0.021,league+ucl,33,8,0,0,0,0,,0.15,1,2026-10-14,0.035,https://www.fotmob.com/teams/9977/squad,2026-12-25
+Lens,Robin Risser,GK,1,available,,,0.0,0.0,1,league+ucl,1260,540,6,0,0,0,7.0,35.38,1,2026-12-12,0.987,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Samson Baidoo,DEF,1,available,,,0.0,0.0,0.544,league+ucl,607,372,5,1,0,1,7.0,26.26,1,2026-12-20,0.972,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Ismaëlo Ganiou,DEF,1,available,,,0.0,0.0,0.559,league+ucl,647,360,4,1,0,2,7.28,35.55,1,2026-12-20,0.85,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Jean-Clair Todibo,DEF,1,available,,,0.0,0.0,0.499,league+ucl,697,201,2,0,0,0,6.81,22.92,1,2026-12-12,0.711,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Matthieu Udol,MID,1,available,,,0.0,0.0,0.91,league+ucl,1098,540,6,3,2,2,7.26,5.92,1,2026-12-12,0.806,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Saud Abdulhamid,MID,1,available,,,0.0,0.0,0.536,league+ucl,612,353,4,1,1,0,7.01,10.29,1,2026-12-12,0.744,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Florian Thauvin,MID,1,available,,,0.0,0.0,0.943,league+ucl,1237,461,5,8,12,1,8.01,3.62,1,2026-12-12,0.705,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Yacine Titraoui,MID,1,available,,,0.0,0.0,0.555,league+ucl,788,211,2,0,0,0,6.84,11.27,1,2026-12-12,0.621,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Amadou Haidara,MID,1,available,,,0.0,0.0,0.609,league+ucl,692,404,5,0,0,0,6.62,4.33,1,2026-12-20,0.593,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Franjo Ivanović,ATT,1,available,,,0.0,0.0,0.37,league+ucl,378,288,5,3,0,0,6.8,18.23,1,2026-12-12,0.742,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Abdallah Sima,ATT,1,available,,,0.0,0.0,0.42,league+ucl,592,164,2,7,1,0,7.11,7.21,1,2026-12-20,0.592,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Régis Gurtner,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,0.33,1,,0.064,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Mathieu Gorgelin,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,0.27,1,2026-12-20,0.039,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Jhoanner Chávez,DEF,0,available,,,0.0,0.0,0.14,league+ucl,252,0,0,0,0,0,,1.61,1,2026-12-20,0.583,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Kyllian Antonio,DEF,0,available,,,0.0,0.0,0.449,league+ucl,507,302,3,0,0,0,6.76,13.14,1,2026-12-20,0.556,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Maik Nawrocki,DEF,0,out,Not in the UEFA Champions League squad list; Cruciate ligament injury; Mid May 2027,2027-05-15,1.0,1.0,0.084,league+ucl,152,0,0,0,0,0,,1.93,0,,0.345,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Nidal Čelik,DEF,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,7.48,1,,0.328,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Souleymane Sagnan,DEF,0,available,,,0.0,0.0,0.171,league+ucl,246,62,1,0,0,0,,4.69,1,2026-09-10,0.315,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Jonathan Gradit,DEF,0,available,,,0.0,0.0,0.134,league+ucl,238,3,0,0,0,0,,1.67,1,2026-12-20,0.115,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Michaël Cuisance,MID,0,available,,,0.0,0.0,0.542,league+ucl,705,270,3,1,0,2,6.65,5.98,1,2026-12-20,0.541,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Andrija Bulatović,MID,0,available,,,0.0,0.0,0.292,league+ucl,345,181,2,1,0,0,6.65,11.41,1,2026-12-20,0.498,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Michał Skóras,MID,0,available,,,0.0,0.0,0.349,league+ucl,393,236,3,0,1,2,6.85,6.57,1,2026-12-20,0.407,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Ruben Aguilar,MID,0,available,,,0.0,0.0,0.522,league+ucl,694,246,2,3,1,0,7.03,1.78,1,2026-12-20,0.349,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Florian Sotoca,MID,0,available,,,0.0,0.0,0.45,league+ucl,641,169,2,2,3,1,7.21,0.67,1,2026-12-20,0.315,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Mezian Mesloub,MID,0,available,,,0.0,0.0,0.245,league+ucl,347,94,0,0,0,0,6.77,,1,2026-12-20,0.213,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Odsonne Édouard,ATT,0,out,Groin injury; Early January 2027,2027-01-07,0.16,0.06,0.192,league+ucl,252,94,0,1,1,0,,11.56,1,2026-10-21,0.436,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Junior Kadile,ATT,0,available,,,0.0,0.0,0.201,league+ucl,141,220,2,0,0,0,,6.21,1,2026-12-20,0.35,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Thorgan Hazard,ATT,0,available,,,0.0,0.0,0.264,league+ucl,327,148,2,1,1,0,6.61,1.47,1,2026-12-20,0.253,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lens,Moussa Diarra,ATT,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,,0,,0.069,https://www.fotmob.com/teams/8588/squad,2026-12-25
+Lille,Berke Özer,GK,1,available,,,0.0,0.0,0.95,league+ucl,1170,540,6,0,0,0,7.35,13.81,1,2026-12-13,0.891,https://www.fotmob.com/teams/8639/squad,2026-12-25
+Lille,Nathan Ngoy,DEF,1,available,,,0.0,0.0,0.949,league+ucl,1169,540,6,1,2,2,7.27,26.11,1,2026-12-20,0.969,https://www.fotmob.com/teams/8639/squad,2026-12-25
+Lille,Alexsandro,DEF,1,available,,,0.0,0.0,0.85,league+ucl,1080,450,5,1,1,1,7.27,13.69,1,2026-12-13,0.75,https://www.fotmob.com/teams/8639/squad,2026-12-25
+Lille,Romain Perraud,DEF,1,available,,,0.0,0.0,0.627,league+ucl,877,252,3,0,0,1,6.74,5.72,1,2026-12-20,0.486,https://www.fotmob.com/teams/8639/squad,2026-12-25
+Lille,Maxima Goffi,DEF,1,available,,,0.0,0.0,0.406,league+ucl,487,243,3,0,0,1,6.8,1.81,1,2026-12-20,0.421,https://www.fotmob.com/teams/8639/squad,2026-12-25
+Lille,Hákon Arnar Haraldsson,MID,1,available,,,0.0,0.0,0.881,league+ucl,1060,526,6,1,1,0,7.05,33.32,1,2026-12-20,1.0,https://www.fotmob.com/teams/8639/squad,2026-12-25
+Lille,Ngal Ayel Mukau,MID,1,available,,,0.0,0.0,0.688,league+ucl,789,450,5,0,0,0,6.65,16.86,1,2026-12-13,0.797,https://www.fotmob.com/teams/8639/squad,2026-12-25
+Lille,Benjamin André,MID,1,available,,,0.0,0.0,0.766,league+ucl,883,495,6,0,0,1,6.94,2.26,1,2026-12-20,0.719,https://www.fotmob.com/teams/8639/squad,2026-12-25
+Lille,Nabil Bentaleb,MID,1,available,,,0.0,0.0,0.832,league+ucl,1125,372,5,0,1,1,7.12,1.25,1,2026-12-20,0.646,https://www.fotmob.com/teams/8639/squad,2026-12-25
+Lille,Ayase Ueda,ATT,1,available,,,0.0,0.0,0.468,league+ucl,525,317,4,7,0,0,6.89,21.71,1,2026-12-20,0.875,https://www.fotmob.com/teams/8639/squad,2026-12-25
+Lille,Ethan Mbappé,ATT,1,available,,,0.0,0.0,0.483,league+ucl,736,133,2,2,2,0,7.03,14.23,1,2026-12-20,0.703,https://www.fotmob.com/teams/8639/squad,2026-12-25
+Lille,Orlando Gill,GK,0,available,,,0.0,0.0,0.05,league+ucl,90,0,0,0,0,0,,8.65,1,2026-12-20,0.188,https://www.fotmob.com/teams/8639/squad,2026-12-25
+Lille,Tiago Santos,DEF,0,out,Not in the UEFA Champions League squad list; Cruciate ligament injury; Late June 2027,2027-06-25,1.0,1.0,0.312,league+ucl,472,90,1,2,0,0,,12.26,0,2026-09-08,0.688,https://www.fotmob.com/teams/8639/squad,2026-12-25
+Lille,Calvin Verdonk,DEF,0,available,,,0.0,0.0,0.378,league+ucl,393,287,3,0,0,0,6.63,1.67,1,2026-12-13,0.375,https://www.fotmob.com/teams/8639/squad,2026-12-25
+Lille,Isaac Cossier,DEF,0,available,,,0.0,0.0,0.228,league+ucl,228,183,2,0,0,0,,5.29,1,2026-12-20,0.375,https://www.fotmob.com/teams/8639/squad,2026-12-25
+Lille,Tanguy Nianzou,DEF,0,out,Muscle injury; About 1-2 weeks,2027-01-05,0.12,0.04,0.281,league+ucl,388,118,1,0,1,0,,1.39,1,2026-11-21,0.272,https://www.fotmob.com/teams/8639/squad,2026-12-25
+Lille,Soriba Diaoune,MID,0,available,,,0.0,0.0,0.428,league+ucl,504,266,3,3,2,0,6.99,5.73,1,2026-12-13,0.531,https://www.fotmob.com/teams/8639/squad,2026-12-25
+Lille,Başar Önal,MID,0,available,,,0.0,0.0,0.145,league+ucl,230,31,0,0,0,0,,12.98,1,2026-12-20,0.273,https://www.fotmob.com/teams/8639/squad,2026-12-25
+Lille,Maurits Kjærgaard,MID,0,available,,,0.0,0.0,0.199,league+ucl,216,143,1,0,2,0,6.67,9.97,1,2026-12-20,0.266,https://www.fotmob.com/teams/8639/squad,2026-12-25
+Lille,Hamza Igamane,ATT,0,out,Cruciate ligament injury; Late December 2026,2026-12-25,0.02,0.01,0.0,league+ucl,0,0,0,0,0,0,,20.93,1,,0.833,https://www.fotmob.com/teams/8639/squad,2026-12-25
+Lille,Dilane Bakwa,ATT,0,available,,,0.0,0.0,0.432,league+ucl,490,287,3,2,1,0,6.89,32.31,1,2026-12-20,0.609,https://www.fotmob.com/teams/8639/squad,2026-12-25
+Lille,Osame Sahraoui,ATT,0,available,,,0.0,0.0,0.086,league+ucl,128,27,0,0,0,0,,7.14,1,2026-12-20,0.191,https://www.fotmob.com/teams/8639/squad,2026-12-25
+Lille,Gaëtan Perrin,ATT,0,available,,,0.0,0.0,0.136,league+ucl,159,86,1,0,1,1,,3.45,1,2026-12-20,0.181,https://www.fotmob.com/teams/8639/squad,2026-12-25
+Lille,Olivier Giroud,ATT,0,available,,,0.0,0.0,0.299,league+ucl,461,77,0,3,2,1,6.81,0.71,1,2026-12-20,0.016,https://www.fotmob.com/teams/8639/squad,2026-12-25
+Liverpool,Alisson Becker,GK,1,available,,,0.0,0.0,1,league+ucl,1440,540,6,0,1,1,7.02,12.89,1,2026-12-19,0.742,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Jérémy Jacquet,DEF,1,available,,,0.0,0.0,0.96,league+ucl,1405,496,6,0,0,1,7.32,85.17,1,2026-12-19,0.961,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Ronald Araujo,DEF,1,available,,,0.0,0.0,0.753,league+ucl,1114,377,5,2,1,0,7.05,25.98,1,2026-12-19,0.713,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Miloš Kerkez,DEF,1,available,,,0.0,0.0,0.757,league+ucl,1302,197,2,0,0,0,7.14,48.27,1,2026-12-19,0.586,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Dominik Szoboszlai,MID,1,available,,,0.0,0.0,0.695,league+ucl,1101,276,3,4,2,0,7.42,101.85,1,2026-12-19,0.903,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Florian Wirtz,MID,1,available,,,0.0,0.0,0.886,league+ucl,1326,429,4,6,7,0,7.74,74.66,1,2026-12-19,0.812,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Alexis Mac Allister,MID,1,available,,,0.0,0.0,0.736,league+ucl,1101,356,4,4,0,2,7.26,61.19,1,2026-12-19,0.73,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Trey Nyoni,MID,1,available,,,0.0,0.0,0.483,league+ucl,542,414,5,1,0,0,6.73,26.6,1,2026-12-19,0.67,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Bradley Barcola,ATT,1,available,,,0.0,0.0,0.658,league+ucl,905,398,5,4,6,0,7.13,97.27,1,2026-12-19,0.898,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Alexander Isak,ATT,1,available,,,0.0,0.0,0.749,league+ucl,1236,247,2,10,1,0,7.15,101.92,1,2026-12-19,0.775,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Rio Ngumoha,ATT,1,available,,,0.0,0.0,0.423,league+ucl,439,399,5,1,4,1,6.53,71.26,1,2026-12-19,0.637,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Vítezslav Jaroš,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,6.45,1,,0.233,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Giorgi Mamardashvili,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,35.8,1,2026-12-16,0.219,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Freddie Woodman,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,2.3,1,,0.073,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Harvey Davies,GK,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,0.51,0,,0.033,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Virgil van Dijk,DEF,0,doubtful,Knee injury; Doubtful,2027-01-01,0.06,0.02,0.795,league+ucl,1260,315,3,0,0,0,7.41,13.04,1,2026-12-05,0.535,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Giovanni Leoni,DEF,0,out,Cruciate ligament injury; Early January 2027,2027-01-07,0.16,0.06,0.0,league+ucl,0,0,0,0,0,0,,30.45,1,,0.533,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Conor Bradley,DEF,0,doubtful,Knee injury; Back in training,2026-12-29,0.04,0.01,0.0,league+ucl,0,0,0,0,0,0,,26.39,1,,0.467,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Jeremie Frimpong,DEF,0,available,,,0.0,0.0,0.256,league+ucl,314,193,2,1,2,0,6.4,37.95,1,2026-12-19,0.45,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Konstantinos Tsimikas,DEF,0,available,,,0.0,0.0,0.243,league+ucl,138,343,4,0,3,0,,2.45,1,2026-12-16,0.35,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Joseph Gomez,DEF,0,available,,,0.0,0.0,0.156,league+ucl,108,200,2,0,0,0,,6.66,1,2026-12-19,0.332,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Wataru Endo,DEF,0,out,Not in the UEFA Champions League squad list; Muscle injury; Early January 2027,2027-01-07,1.0,1.0,0.0,league+ucl,0,0,0,0,0,0,,1.83,0,,0.133,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Ryan Gravenberch,MID,0,doubtful,Heel injury; Doubtful,2027-01-01,0.06,0.02,0.275,league+ucl,344,201,2,0,1,0,,72.37,1,2026-10-20,0.74,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,James McConnell,MID,0,available,,,0.0,0.0,0.006,league+ucl,2,9,0,0,0,0,,1.59,1,2026-12-19,0.039,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Luke Chambers,MID,0,available,,,0.0,0.0,0.005,league+ucl,0,9,0,0,0,0,,1.11,1,2026-12-16,0.027,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Hugo Ekitiké,ATT,0,out,Achilles tendon injury; Mid February 2027,2027-02-15,0.99,0.98,0.0,league+ucl,0,0,0,0,0,0,,70.88,1,,0.733,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Cody Gakpo,ATT,0,available,,,0.0,0.0,0.461,league+ucl,782,131,1,3,5,0,7.51,73.07,1,2026-12-19,0.708,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Víctor Muñoz,ATT,0,available,,,0.0,0.0,0.463,league+ucl,736,180,2,3,1,0,6.86,50.3,1,2026-12-19,0.567,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Lewis Koumas,ATT,0,available,,,0.0,0.0,0.21,league+ucl,185,230,3,1,1,0,,13.29,1,2026-12-16,0.359,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Liverpool,Federico Chiesa,ATT,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.001,league+ucl,2,0,0,0,0,0,,11.19,0,,0.165,https://www.fotmob.com/teams/8650/squad,2026-12-25
+Manchester City,Gianluigi Donnarumma,GK,1,available,,,0.0,0.0,1,league+ucl,1440,540,6,0,0,2,6.72,50.48,1,2026-12-19,0.79,https://www.fotmob.com/teams/8456/squad,2026-12-25
+Manchester City,Marc Guéhi,DEF,1,available,,,0.0,0.0,0.864,league+ucl,1260,450,5,1,1,1,7.2,75.27,1,2026-12-19,0.832,https://www.fotmob.com/teams/8456/squad,2026-12-25
+Manchester City,Joško Gvardiol,DEF,1,available,,,0.0,0.0,0.752,league+ucl,1098,390,5,1,5,2,7.05,73.57,1,2026-12-19,0.755,https://www.fotmob.com/teams/8456/squad,2026-12-25
+Manchester City,Abdukodir Khusanov,DEF,1,available,,,0.0,0.0,0.71,league+ucl,1003,402,4,0,0,1,7.25,61.88,1,2026-12-19,0.632,https://www.fotmob.com/teams/8456/squad,2026-12-25
+Manchester City,Matheus Nunes,DEF,1,available,,,0.0,0.0,0.587,league+ucl,791,371,4,0,0,0,7.07,44.07,1,2026-12-19,0.564,https://www.fotmob.com/teams/8456/squad,2026-12-25
+Manchester City,Enzo Fernández,MID,1,available,,,0.0,0.0,0.745,league+ucl,1013,463,6,4,3,1,7.16,116.45,1,2026-12-19,0.97,https://www.fotmob.com/teams/8456/squad,2026-12-25
+Manchester City,Elliot Anderson,MID,1,available,,,0.0,0.0,0.877,league+ucl,1306,431,5,2,3,1,7.62,101.02,1,2026-12-19,0.878,https://www.fotmob.com/teams/8456/squad,2026-12-25
+Manchester City,Rayan Cherki,MID,1,available,,,0.0,0.0,0.551,league+ucl,690,401,5,7,2,0,7.5,109.18,1,2026-12-19,0.749,https://www.fotmob.com/teams/8456/squad,2026-12-25
+Manchester City,Erling Haaland,ATT,1,available,,,0.0,0.0,0.949,league+ucl,1430,450,5,21,0,1,7.77,159.35,1,2026-12-19,0.938,https://www.fotmob.com/teams/8456/squad,2026-12-25
+Manchester City,Jérémy Doku,ATT,1,available,,,0.0,0.0,0.511,league+ucl,839,173,2,1,4,1,7.43,87.13,1,2026-12-19,0.65,https://www.fotmob.com/teams/8456/squad,2026-12-25
+Manchester City,Iliman Ndiaye,ATT,1,available,,,0.0,0.0,0.727,league+ucl,1166,273,2,1,7,0,7.39,71.24,1,2026-12-19,0.538,https://www.fotmob.com/teams/8456/squad,2026-12-25
+Manchester City,Gerónimo Rulli,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,4.33,1,2026-12-15,0.045,https://www.fotmob.com/teams/8456/squad,2026-12-25
+Manchester City,Marcus Bettinelli,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,0.64,1,,0.019,https://www.fotmob.com/teams/8456/squad,2026-12-25
+Manchester City,Rúben Dias,DEF,0,available,,,0.0,0.0,0.748,league+ucl,1253,228,3,0,0,0,6.94,59.09,1,2026-12-19,0.555,https://www.fotmob.com/teams/8456/squad,2026-12-25
+Manchester City,Nico O'Reilly,DEF,0,available,,,0.0,0.0,0.395,league+ucl,561,221,2,0,1,0,6.65,77.35,1,2026-12-19,0.529,https://www.fotmob.com/teams/8456/squad,2026-12-25
+Manchester City,Rico Lewis,DEF,0,available,,,0.0,0.0,0.109,league+ucl,102,114,1,0,2,0,,31.35,1,2026-12-15,0.161,https://www.fotmob.com/teams/8456/squad,2026-12-25
+Manchester City,Rayan Aït-Nouri,DEF,0,available,,,0.0,0.0,0.017,league+ucl,0,33,0,0,1,0,,42.99,1,2026-12-15,0.158,https://www.fotmob.com/teams/8456/squad,2026-12-25
+Manchester City,Vitor Reis,DEF,0,available,,,0.0,0.0,0.01,league+ucl,1,18,0,0,0,0,,42.25,1,2026-12-15,0.12,https://www.fotmob.com/teams/8456/squad,2026-12-25
+Manchester City,Josh Wilson-Esbrand,DEF,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,0.7,0,,0.08,https://www.fotmob.com/teams/8456/squad,2026-12-25
+Manchester City,Ayyoub Bouaddi,MID,0,available,,,0.0,0.0,0.441,league+ucl,566,308,3,1,2,0,6.8,126.0,1,2026-12-19,0.672,https://www.fotmob.com/teams/8456/squad,2026-12-25
+Manchester City,Mateo Kovačić,MID,0,out,Muscle injury; Late December 2026,2026-12-25,0.02,0.01,0.099,league+ucl,175,22,0,0,1,0,,6.02,1,2026-12-05,0.164,https://www.fotmob.com/teams/8456/squad,2026-12-25
+Manchester City,Antoine Semenyo,ATT,0,available,,,0.0,0.0,0.444,league+ucl,704,176,2,2,4,1,7.08,72.98,1,2026-12-19,0.655,https://www.fotmob.com/teams/8456/squad,2026-12-25
+Manchester City,Phil Foden,ATT,0,available,,,0.0,0.0,0.367,league+ucl,498,229,3,4,3,0,6.81,64.62,1,2026-12-19,0.398,https://www.fotmob.com/teams/8456/squad,2026-12-25
+Manchester City,Allan,ATT,0,available,,,0.0,0.0,0.098,league+ucl,41,153,2,0,0,0,,39.93,1,2026-12-15,0.23,https://www.fotmob.com/teams/8456/squad,2026-12-25
+Manchester City,Ryan McAidoo,ATT,0,available,,,0.0,0.0,0.03,league+ucl,32,28,0,0,0,0,,14.99,1,2026-12-15,0.11,https://www.fotmob.com/teams/8456/squad,2026-12-25
+Manchester United,Senne Lammens,GK,1,available,,,0.0,0.0,1,league+ucl,1440,540,6,0,0,1,6.53,45.13,1,2026-12-20,0.875,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Leny Yoro,DEF,1,out,Hamstring injury; Late December 2026,2026-12-25,0.02,0.01,0.493,league+ucl,633,344,4,0,0,0,6.65,57.56,1,2026-12-05,0.927,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Lisandro Martínez,DEF,1,doubtful,Knock; Doubtful,2027-01-01,0.06,0.02,0.544,league+ucl,793,285,3,1,0,0,6.08,30.8,1,2026-11-28,0.676,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Diogo Dalot,DEF,1,available,,,0.0,0.0,0.763,league+ucl,1177,333,3,0,1,0,6.84,31.75,1,2026-12-20,0.65,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Kobbie Mainoo,MID,1,available,,,0.0,0.0,0.599,league+ucl,942,244,3,0,1,0,7.19,92.28,1,2026-12-20,0.906,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Carlos Baleba,MID,1,out,Hamstring injury; Mid January 2027,2027-01-15,0.42,0.18,0.201,league+ucl,235,162,2,0,0,1,,67.95,1,2026-11-03,0.777,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Bruno Fernandes,MID,1,available,,,0.0,0.0,0.936,league+ucl,1350,504,6,11,5,1,7.8,23.76,1,2026-12-20,0.775,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Youri Tielemans,MID,1,available,,,0.0,0.0,0.701,league+ucl,1058,330,4,1,2,2,7.18,47.53,1,2026-12-20,0.761,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Benjamin Šeško,ATT,1,out,Leg injury; Early January 2027,2027-01-07,0.16,0.06,0.071,league+ucl,76,64,1,2,0,0,,73.3,1,2026-09-10,0.975,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Bryan Mbeumo,ATT,1,doubtful,Ankle or foot knock; possible return 27 December,2026-12-27,0.05,0.02,0.891,league+ucl,1249,516,6,5,2,0,7.05,72.9,1,2026-12-20,0.913,https://www.sportsmole.co.uk/football/injury-news/feature/de-ligt-mbeumo-update-man-united-injury-suspension-list-vs-forest_611781.html,2026-12-25
+Manchester United,Matheus Cunha,ATT,1,available,,,0.0,0.0,0.605,league+ucl,887,310,4,6,2,2,6.98,72.47,1,2026-12-20,0.735,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Dermot Mee,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,0.74,1,,0.042,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Karl Darlow,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,0.93,1,,0.038,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Tom Heaton,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,0.6,1,,0.017,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Ayden Heaven,DEF,0,available,,,0.0,0.0,0.296,league+ucl,342,245,3,0,0,1,,41.13,1,2026-12-13,0.553,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Harry Maguire,DEF,0,available,,,0.0,0.0,0.789,league+ucl,1269,293,3,0,0,1,6.93,5.24,1,2026-12-20,0.513,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Luke Shaw,DEF,0,available,,,0.0,0.0,0.423,league+ucl,785,53,1,1,1,1,6.86,5.51,1,2026-12-20,0.477,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Noussair Mazraoui,DEF,0,available,,,0.0,0.0,0.343,league+ucl,361,319,4,0,1,1,,16.52,1,2026-12-20,0.457,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Matthijs de Ligt,DEF,0,doubtful,Knock; Doubtful,2027-01-01,0.06,0.02,0.216,league+ucl,257,171,2,0,0,0,,27.11,1,2026-12-08,0.375,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Harry Amass,DEF,0,available,,,0.0,0.0,0.006,league+ucl,0,11,0,0,0,0,,6.54,1,2026-10-21,0.111,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Andrey Santos,MID,0,available,,,0.0,0.0,0.418,league+ucl,575,252,3,0,0,1,6.74,54.15,1,2026-12-20,0.675,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Manuel Ugarte,MID,0,out,Cruciate ligament injury; Early April 2027,2027-04-07,1.0,1.0,0.0,league+ucl,0,0,0,0,0,0,,24.58,1,,0.467,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Mason Mount,MID,0,available,,,0.0,0.0,0.338,league+ucl,421,249,2,1,0,0,6.74,22.29,1,2026-12-20,0.45,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Jack Fletcher,MID,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,1.78,1,,0.1,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Tyler Fletcher,MID,0,available,,,0.0,0.0,0.008,league+ucl,0,15,0,0,0,0,,2.09,1,2026-12-08,0.073,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Marcus Rashford,ATT,0,available,,,0.0,0.0,0.281,league+ucl,491,66,1,0,2,1,,36.42,1,2026-12-20,0.55,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Amad Diallo,ATT,0,available,,,0.0,0.0,0.354,league+ucl,479,221,2,0,2,0,,52.22,1,2026-12-13,0.501,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Patrick Dorgu,ATT,0,available,,,0.0,0.0,0.305,league+ucl,468,135,1,1,3,1,6.7,46.3,1,2026-12-20,0.458,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Joshua Zirkzee,ATT,0,available,,,0.0,0.0,0.272,league+ucl,347,191,2,2,1,0,6.32,24.55,1,2026-12-20,0.413,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Manchester United,Shea Lacey,ATT,0,available,,,0.0,0.0,0.067,league+ucl,96,37,0,0,1,1,,21.34,1,2026-12-20,0.125,https://www.fotmob.com/teams/10260/squad,2026-12-25
+Napoli,Vanja Milinković-Savić,GK,1,available,,,0.0,0.0,0.568,league+ucl,810,315,3,0,0,0,7.36,15.21,1,2026-12-20,0.632,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,Giovanni Di Lorenzo,DEF,1,out,Muscle injury; Early January 2027,2027-01-07,0.16,0.06,0.722,league+ucl,1070,360,4,0,3,2,6.98,6.34,1,2026-12-20,0.722,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,Mathías Olivera,DEF,1,available,,,0.0,0.0,0.531,league+ucl,860,192,2,0,1,0,6.91,16.25,1,2026-12-20,0.687,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,Sam Beukema,DEF,1,out,Muscle injury; Early January 2027,2027-01-07,0.16,0.06,0.391,league+ucl,493,281,3,0,0,0,6.91,18.7,1,2026-12-13,0.681,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,Amir Rrahmani,DEF,1,available,,,0.0,0.0,0.82,league+ucl,1170,453,5,1,1,1,7.15,5.62,1,2026-12-13,0.646,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,Scott McTominay,MID,1,available,,,0.0,0.0,0.755,league+ucl,1075,420,5,8,0,2,7.41,32.93,1,2026-12-20,0.986,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,Billy Gilmour,MID,1,available,,,0.0,0.0,0.646,league+ucl,848,432,5,1,1,1,7.07,22.35,1,2026-12-20,0.868,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,Kevin De Bruyne,MID,1,out,Ankle injury; Early January 2027,2027-01-07,0.16,0.06,0.649,league+ucl,761,524,6,5,3,1,7.27,3.71,1,2026-12-13,0.645,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,Matteo Politano,MID,1,available,,,0.0,0.0,0.667,league+ucl,880,441,6,3,5,0,7.09,3.73,1,2026-12-20,0.569,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,Rasmus Højlund,ATT,1,available,,,0.0,0.0,0.831,league+ucl,1137,509,6,6,1,1,6.95,57.3,1,2026-12-20,1.0,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,Noa Lang,ATT,1,available,,,0.0,0.0,0.614,league+ucl,930,285,3,2,3,1,6.97,22.3,1,2026-12-20,0.778,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,Alex Meret,GK,0,out,Back injury; Early January 2027,2027-01-07,0.16,0.06,0.432,league+ucl,630,225,3,0,0,0,,4.55,1,2026-11-04,0.486,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,Nikita Contini,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,0.45,1,,0.028,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,Claudio Pugliese,GK,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,,0,,0.017,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,Alessandro Buongiorno,DEF,0,out,Meniscus injury; Unknown / No confirmed date,,0.5,0.5,0.0,league+ucl,0,0,0,0,0,0,,25.48,1,,0.889,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,Rafa Marín,DEF,0,available,,,0.0,0.0,0.696,league+ucl,1039,340,4,1,0,0,6.94,17.67,1,2026-12-20,0.598,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,Benoît Badiashile,DEF,0,available,,,0.0,0.0,0.292,league+ucl,401,178,2,0,0,0,,16.79,1,2026-12-20,0.512,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,Luca Marianucci,DEF,0,available,,,0.0,0.0,0.067,league+ucl,132,0,0,0,0,0,,9.29,1,2026-12-16,0.185,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,Antonio Vergara,MID,0,out,Thigh injury; Early January 2027,2027-01-07,0.16,0.06,0.199,league+ucl,284,110,1,1,1,1,6.57,24.22,1,2026-11-04,0.72,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,Alisson Santos,MID,0,available,,,0.0,0.0,0.159,league+ucl,257,58,1,0,0,0,,32.63,1,2026-12-20,0.659,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,Frank Anguissa,MID,0,available,,,0.0,0.0,0.474,league+ucl,767,171,2,1,0,2,6.59,11.47,1,2026-12-20,0.478,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,Costantino Favasuli,MID,0,available,,,0.0,0.0,0.143,league+ucl,233,50,0,0,1,1,,10.24,1,2026-12-20,0.366,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,Leonardo Spinazzola,MID,0,available,,,0.0,0.0,0.485,league+ucl,670,290,3,0,2,0,6.68,2.47,1,2026-12-20,0.316,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,Stanislav Lobotka,MID,0,available,,,0.0,0.0,0.401,league+ucl,668,126,1,1,0,0,6.93,5.74,1,2026-12-20,0.245,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,David Neres,MID,0,available,,,0.0,0.0,0.119,league+ucl,191,44,0,0,0,0,,14.6,1,2026-12-20,0.211,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,Giovane Nascimento,ATT,0,out,Muscle injury; Early February 2027,2027-02-07,0.97,0.91,0.15,league+ucl,198,99,1,0,2,1,,15.32,1,2026-12-16,0.398,https://www.fotmob.com/teams/9875/squad,2026-12-25
+Napoli,Lorenzo Lucca,ATT,0,available,,,0.0,0.0,0.183,league+ucl,321,42,0,0,0,1,6.1,22.3,1,2026-12-16,0.286,https://www.fotmob.com/teams/9875/squad,2026-12-25
+PSV Eindhoven,Matěj Kovár,GK,1,available,,,0.0,0.0,1,league+ucl,1530,540,6,0,0,1,7.09,9.03,1,2026-12-20,0.799,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Sergiño Dest,DEF,1,available,,,0.0,0.0,0.918,league+ucl,1360,540,6,3,3,3,7.56,23.45,1,2026-12-20,0.973,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Lutsharel Geertruida,DEF,1,available,,,0.0,0.0,0.769,league+ucl,1064,527,6,1,2,1,7.51,22.45,1,2026-12-20,0.96,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Mauro Júnior,DEF,1,out,Groin injury; Late January 2027,2027-01-25,0.79,0.54,0.624,league+ucl,1030,261,3,2,2,1,7.65,19.39,1,2026-11-04,0.882,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Filip Kostić,DEF,1,available,,,0.0,0.0,0.542,league+ucl,710,411,5,2,1,1,7.26,1.41,1,2026-12-20,0.643,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Paul Wanner,MID,1,available,,,0.0,0.0,0.447,league+ucl,699,227,3,0,2,0,7.17,25.24,1,2026-12-20,0.985,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Kodai Sano,MID,1,available,,,0.0,0.0,0.906,league+ucl,1348,528,6,3,1,0,7.55,20.81,1,2026-12-20,0.946,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Sven Mijnans,MID,1,out,Calf injury; Early January 2027,2027-01-07,0.16,0.06,0.549,league+ucl,776,360,4,10,5,0,7.76,16.51,1,2026-12-05,0.798,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Guus Til,MID,1,available,,,0.0,0.0,0.876,league+ucl,1274,540,6,9,2,0,7.54,12.99,1,2026-12-20,0.777,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Ruben van Bommel,ATT,1,available,,,0.0,0.0,0.739,league+ucl,1126,404,5,7,4,2,7.66,20.73,1,2026-12-20,0.931,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Ricardo Pepi,ATT,1,available,,,0.0,0.0,0.5,league+ucl,840,195,2,9,1,0,7.16,33.44,1,2026-12-20,0.775,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Tijn Smolenaars,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,0.31,1,,0.027,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Jerdy Schouten,DEF,0,doubtful,Ligament injury; Day to day,2026-12-29,0.04,0.01,0.0,league+ucl,0,0,0,0,0,0,,15.58,1,,0.607,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Armando Obispo,DEF,0,available,,,0.0,0.0,0.859,league+ucl,1312,466,5,0,3,2,7.27,2.25,1,2026-12-20,0.571,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Yarek Gąsiorowski,DEF,0,available,,,0.0,0.0,0.23,league+ucl,303,173,2,0,0,0,,17.35,1,2026-12-16,0.562,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Adamo Nagalo,DEF,0,out,Unknown; Out for season,2027-07-01,1.0,1.0,0.0,league+ucl,0,0,0,0,0,0,,2.14,1,,0.321,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Ryan Flamingo,DEF,0,available,,,0.0,0.0,0.283,league+ucl,535,50,0,1,0,0,7.07,15.59,1,2026-12-16,0.248,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Kilian Sildillia,DEF,0,available,,,0.0,0.0,0.067,league+ucl,138,0,0,1,1,0,,7.4,1,2026-12-20,0.179,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Noah Fernandez,MID,0,available,,,0.0,0.0,0.243,league+ucl,449,53,0,1,0,0,7.11,16.33,1,2026-12-16,0.254,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Ayoni Santos,MID,0,available,,,0.0,0.0,0.216,league+ucl,435,13,0,1,1,0,6.87,4.93,1,2026-12-16,0.147,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Shuryjano Cornecion,MID,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.027,league+ucl,55,0,0,1,0,,,0.61,0,2026-12-16,0.054,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Ivan Perišić,ATT,0,out,Unknown; Early January 2027,2027-01-07,0.16,0.06,0.622,league+ucl,807,480,6,4,1,0,7.42,0.92,1,2026-12-09,0.658,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Esmir Bajraktarević,ATT,0,available,,,0.0,0.0,0.401,league+ucl,684,147,1,1,5,0,7.29,12.68,1,2026-12-20,0.438,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Alassane Pléa,ATT,0,out,Not in the UEFA Champions League squad list; Unknown; Early January 2027,2027-01-07,1.0,1.0,0.011,league+ucl,22,0,0,0,1,0,,1.72,0,,0.25,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Dennis Man,ATT,0,available,,,0.0,0.0,0.057,league+ucl,109,9,0,0,0,0,,12.86,1,2026-12-16,0.201,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Sam Lammers,ATT,0,available,,,0.0,0.0,0.056,league+ucl,103,13,0,0,1,0,,2.06,1,2026-12-20,0.125,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Amir Bouhamdi,ATT,0,available,,,0.0,0.0,0.097,league+ucl,198,2,0,0,2,0,,0.73,1,2026-10-20,0.079,https://www.fotmob.com/teams/8640/squad,2026-12-25
+PSV Eindhoven,Mikkel Bro,ATT,0,available,,,0.0,0.0,0.031,league+ucl,64,1,0,0,0,0,,,1,2026-11-04,0.017,https://www.fotmob.com/teams/8640/squad,2026-12-25
+Paris Saint-Germain,Matvey Safonov,GK,1,available,,,0.0,0.0,1,league+ucl,1260,540,6,0,0,0,7.3,33.1,1,2026-12-16,0.775,https://www.fotmob.com/teams/9847/squad,2026-12-25
+Paris Saint-Germain,Achraf Hakimi,DEF,1,available,,,0.0,0.0,0.743,league+ucl,839,498,6,3,4,0,7.55,80.83,1,2026-12-16,0.851,https://www.fotmob.com/teams/9847/squad,2026-12-25
+Paris Saint-Germain,Willian Pacho,DEF,1,available,,,0.0,0.0,0.757,league+ucl,848,514,6,1,1,1,7.08,72.04,1,2026-12-16,0.819,https://www.fotmob.com/teams/9847/squad,2026-12-25
+Paris Saint-Germain,Nuno Mendes,DEF,1,available,,,0.0,0.0,0.368,league+ucl,375,287,4,0,2,0,,71.54,1,2026-12-16,0.76,https://www.fotmob.com/teams/9847/squad,2026-12-25
+Paris Saint-Germain,Ilya Zabarnyi,DEF,1,available,,,0.0,0.0,0.567,league+ucl,630,391,4,3,0,0,7.64,43.44,1,2026-12-19,0.534,https://www.fotmob.com/teams/9847/squad,2026-12-25
+Paris Saint-Germain,Vítinha,MID,1,available,,,0.0,0.0,0.794,league+ucl,905,524,6,4,3,1,7.73,100.76,1,2026-12-16,0.984,https://www.fotmob.com/teams/9847/squad,2026-12-25
+Paris Saint-Germain,João Neves,MID,1,available,,,0.0,0.0,0.602,league+ucl,722,362,4,1,3,0,7.18,87.89,1,2026-12-16,0.663,https://www.fotmob.com/teams/9847/squad,2026-12-25
+Paris Saint-Germain,Désiré Doué,ATT,1,out,Cruciate ligament injury; Out for season,2027-07-01,1.0,1.0,0.438,league+ucl,570,218,3,5,3,0,7.32,97.05,1,2026-11-03,0.833,https://www.fotmob.com/teams/9847/squad,2026-12-25
+Paris Saint-Germain,Ousmane Dembélé,ATT,1,available,,,0.0,0.0,0.385,league+ucl,428,265,4,6,6,0,7.35,88.84,1,2026-12-16,0.8,https://www.fotmob.com/teams/9847/squad,2026-12-25
+Paris Saint-Germain,Khvicha Kvaratskhelia,ATT,1,out,Cruciate ligament injury; Out for season,2027-07-01,1.0,1.0,0.256,league+ucl,377,83,1,1,1,0,7.19,102.04,1,2026-10-20,0.7,https://www.fotmob.com/teams/9847/squad,2026-12-25
+Paris Saint-Germain,Maghnes Akliouche,ATT,1,available,,,0.0,0.0,0.592,league+ucl,685,380,5,2,3,0,6.98,56.22,1,2026-12-19,0.582,https://www.fotmob.com/teams/9847/squad,2026-12-25
+Paris Saint-Germain,Lucas Chevalier,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,24.16,1,2026-12-19,0.113,https://www.fotmob.com/teams/9847/squad,2026-12-25
+Paris Saint-Germain,Marquinhos,DEF,0,available,,,0.0,0.0,0.484,league+ucl,722,149,2,3,0,0,7.22,23.31,1,2026-12-16,0.475,https://www.fotmob.com/teams/9847/squad,2026-12-25
+Paris Saint-Germain,Lucas Hernández,DEF,0,available,,,0.0,0.0,0.536,league+ucl,735,229,2,1,0,0,7.01,13.61,1,2026-12-19,0.337,https://www.fotmob.com/teams/9847/squad,2026-12-25
+Paris Saint-Germain,Lucas Digne,DEF,0,available,,,0.0,0.0,0.162,league+ucl,266,26,0,0,0,0,,4.68,1,2026-12-19,0.048,https://www.fotmob.com/teams/9847/squad,2026-12-25
+Paris Saint-Germain,David Boly,DEF,0,available,,,0.0,0.0,0.019,league+ucl,19,16,0,1,0,0,,0.87,1,2026-12-19,0.042,https://www.fotmob.com/teams/9847/squad,2026-12-25
+Paris Saint-Germain,Senny Mayulu,MID,0,available,,,0.0,0.0,0.359,league+ucl,419,227,3,5,3,0,7.6,50.52,1,2026-12-19,0.642,https://www.fotmob.com/teams/9847/squad,2026-12-25
+Paris Saint-Germain,Warren Zaïre-Emery,MID,0,available,,,0.0,0.0,0.737,league+ucl,1108,218,2,0,2,1,7.26,78.38,1,2026-12-19,0.631,https://www.fotmob.com/teams/9847/squad,2026-12-25
+Paris Saint-Germain,Fabián Ruiz,MID,0,available,,,0.0,0.0,0.587,league+ucl,613,444,5,4,3,0,7.42,25.01,1,2026-12-16,0.556,https://www.fotmob.com/teams/9847/squad,2026-12-25
+Paris Saint-Germain,Dro Fernández,MID,0,available,,,0.0,0.0,0.267,league+ucl,391,90,1,0,2,0,6.97,19.39,1,2026-12-19,0.285,https://www.fotmob.com/teams/9847/squad,2026-12-25
+Paris Saint-Germain,Lucas Beraldo,MID,0,available,,,0.0,0.0,0.177,league+ucl,280,39,0,1,0,0,6.74,27.34,1,2026-12-19,0.15,https://www.fotmob.com/teams/9847/squad,2026-12-25
+Paris Saint-Germain,Ferrán Torres,ATT,0,available,,,0.0,0.0,0.645,league+ucl,869,292,2,9,2,0,7.21,54.17,1,2026-12-19,0.498,https://www.fotmob.com/teams/9847/squad,2026-12-25
+Paris Saint-Germain,Mika Godts,ATT,0,available,,,0.0,0.0,0.421,league+ucl,649,108,0,2,3,0,7.29,43.07,1,2026-12-19,0.382,https://www.fotmob.com/teams/9847/squad,2026-12-25
+Paris Saint-Germain,Quentin Ndjantou,ATT,0,available,,,0.0,0.0,0.092,league+ucl,121,45,0,1,1,0,,,1,2026-12-19,0.084,https://www.fotmob.com/teams/9847/squad,2026-12-25
+Porto,Diogo Costa,GK,1,available,,,0.0,0.0,1,league+ucl,1350,540,6,0,0,0,6.9,40.67,1,2026-12-21,0.964,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,Jakub Kiwior,DEF,1,available,,,0.0,0.0,1,league+ucl,1350,540,6,2,1,2,7.41,40.72,1,2026-12-21,0.976,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,Jan Bednarek,DEF,1,available,,,0.0,0.0,0.859,league+ucl,1263,360,4,2,0,0,7.46,8.11,1,2026-12-21,0.806,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,Alberto Costa,DEF,1,available,,,0.0,0.0,0.822,league+ucl,1082,471,5,0,3,2,7.34,21.01,1,2026-12-21,0.766,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,Martim Fernandes,DEF,1,available,,,0.0,0.0,0.359,league+ucl,454,224,3,1,0,0,6.55,16.09,1,2026-12-17,0.59,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,Victor Froholdt,MID,1,available,,,0.0,0.0,0.881,league+ucl,1259,406,5,5,2,1,7.4,64.19,1,2026-12-21,1.0,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,Gabriel Veiga,MID,1,available,,,0.0,0.0,0.769,league+ucl,1009,445,6,9,6,1,7.8,39.38,1,2026-12-21,0.952,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,Pablo Rosario,MID,1,available,,,0.0,0.0,0.871,league+ucl,1107,540,6,1,1,2,7.22,9.45,1,2026-12-21,0.768,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,Pepê,ATT,1,available,,,0.0,0.0,0.919,league+ucl,1218,518,6,1,9,0,7.53,13.19,1,2026-12-21,0.855,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,Samuel Aghehowa,ATT,1,available,,,0.0,0.0,0.35,league+ucl,433,229,2,6,1,0,6.91,41.47,1,2026-12-21,0.715,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,William Gomes,ATT,1,available,,,0.0,0.0,0.441,league+ucl,681,153,2,2,2,0,7.06,35.66,1,2026-12-21,0.683,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,João Afonso,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,1.62,1,,0.226,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,João Costa,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,0.58,1,,0.097,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,Cláudio Ramos,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,0.27,1,2026-12-17,0.048,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,Zaidu Sanusi,DEF,0,available,,,0.0,0.0,0.534,league+ucl,750,259,3,0,0,0,6.89,1.67,1,2026-12-21,0.509,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,Dominik Prpić,DEF,0,available,,,0.0,0.0,0.001,league+ucl,1,0,0,0,0,0,,4.02,1,,0.387,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,Nehuén Pérez,DEF,0,available,,,0.0,0.0,0.132,league+ucl,159,90,1,1,0,0,,11.59,1,2026-12-17,0.28,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,Francisco Moura,DEF,0,available,,,0.0,0.0,0.212,league+ucl,293,107,1,0,0,0,,6.41,1,2026-12-21,0.244,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,Chris Smalling,DEF,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,0.56,0,2026-12-17,0.101,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,Alan Varela,MID,0,available,,,0.0,0.0,0.246,league+ucl,307,158,2,0,0,1,6.64,31.46,1,2026-12-21,0.49,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,Vasco Sousa,MID,0,out,Not in the UEFA Champions League squad list; Broken leg; Day to day,2026-12-29,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,1.79,0,,0.323,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,Seko Fofana,MID,0,available,,,0.0,0.0,0.053,league+ucl,43,58,0,0,0,0,,5.0,1,2026-12-17,0.169,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,In-Beom Hwang,MID,0,available,,,0.0,0.0,0.256,league+ucl,368,115,0,1,2,0,6.71,4.94,1,2026-12-17,0.157,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,Gabriel Mec,MID,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.006,league+ucl,12,0,0,0,0,,,,0,,0.073,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,Souza,MID,0,available,,,0.0,0.0,0.035,league+ucl,45,21,0,0,0,0,,,1,2026-12-17,0.036,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,Oskar Pietuszewski,ATT,0,available,,,0.0,0.0,0.187,league+ucl,168,186,2,1,1,0,,27.36,1,2026-12-21,0.504,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,Borja Sainz,ATT,0,available,,,0.0,0.0,0.383,league+ucl,539,185,2,9,2,1,7.25,22.61,1,2026-12-21,0.466,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,André Silva,ATT,0,available,,,0.0,0.0,0.52,league+ucl,749,234,3,4,2,1,7.12,2.29,1,2026-12-21,0.383,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,Santiago Giménez,ATT,0,out,Ankle injury; Early January 2027,2027-01-07,0.16,0.06,0.11,league+ucl,102,105,1,1,1,1,,19.27,1,2026-12-05,0.366,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,Duarte Cunha,ATT,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,1.7,1,,0.218,https://www.fotmob.com/teams/9773/squad,2026-12-25
+Porto,Cardoso Varela,ATT,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,,0,,0.097,https://www.fotmob.com/teams/9773/squad,2026-12-25
+RB Leipzig,Maarten Vandevoordt,GK,1,available,,,0.0,0.0,0.9,league+ucl,1080,540,6,0,0,0,7.25,17.03,1,2026-12-19,0.721,https://www.fotmob.com/teams/178475/squad,2026-12-25
+RB Leipzig,Castello Lukeba,DEF,1,available,,,0.0,0.0,0.65,league+ucl,720,450,5,0,0,0,7.04,56.42,1,2026-12-19,0.917,https://www.fotmob.com/teams/178475/squad,2026-12-25
+RB Leipzig,David Raum,DEF,1,available,,,0.0,0.0,0.891,league+ucl,1080,523,6,2,1,2,7.56,15.69,1,2026-12-19,0.692,https://www.fotmob.com/teams/178475/squad,2026-12-25
+RB Leipzig,Willi Orbán,DEF,1,available,,,0.0,0.0,0.991,league+ucl,1243,540,6,1,0,1,7.08,2.38,1,2026-12-19,0.683,https://www.fotmob.com/teams/178475/squad,2026-12-25
+RB Leipzig,Ridle Baku,DEF,1,available,,,0.0,0.0,0.611,league+ucl,585,515,6,5,0,1,7.15,7.43,1,2026-12-12,0.581,https://www.fotmob.com/teams/178475/squad,2026-12-25
+RB Leipzig,Neil El Aynaoui,MID,1,available,,,0.0,0.0,0.839,league+ucl,1013,497,6,0,1,2,7.17,32.38,1,2026-12-19,0.865,https://www.fotmob.com/teams/178475/squad,2026-12-25
+RB Leipzig,Christoph Baumgartner,MID,1,available,,,0.0,0.0,0.304,league+ucl,334,214,3,4,2,2,7.19,35.79,1,2026-12-19,0.744,https://www.fotmob.com/teams/178475/squad,2026-12-25
+RB Leipzig,Ezechiel Banzuzi,MID,1,available,,,0.0,0.0,0.721,league+ucl,984,314,3,2,2,2,7.24,24.23,1,2026-12-19,0.62,https://www.fotmob.com/teams/178475/squad,2026-12-25
+RB Leipzig,Antonio Nusa,ATT,1,available,,,0.0,0.0,0.859,league+ucl,1041,506,6,8,8,1,7.87,47.72,1,2026-12-19,0.923,https://www.fotmob.com/teams/178475/squad,2026-12-25
+RB Leipzig,Brajan Gruda,ATT,1,available,,,0.0,0.0,0.675,league+ucl,813,402,5,2,7,1,7.62,34.2,1,2026-12-19,0.832,https://www.fotmob.com/teams/178475/squad,2026-12-25
+RB Leipzig,Rômulo,ATT,1,available,,,0.0,0.0,0.576,league+ucl,724,312,4,6,0,0,7.43,32.98,1,2026-12-19,0.755,https://www.fotmob.com/teams/178475/squad,2026-12-25
+RB Leipzig,Ørjan Håskjold Nyland,GK,0,available,,,0.0,0.0,0.1,league+ucl,180,0,0,0,0,0,,0.71,1,2026-12-05,0.091,https://www.fotmob.com/teams/178475/squad,2026-12-25
+RB Leipzig,Leopold Zingerle,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,0.46,1,,0.038,https://www.fotmob.com/teams/178475/squad,2026-12-25
+RB Leipzig,Maxime Estève,DEF,0,available,,,0.0,0.0,0.288,league+ucl,450,68,1,0,0,0,7.03,31.78,1,2026-12-19,0.533,https://www.fotmob.com/teams/178475/squad,2026-12-25
+RB Leipzig,Abdoul Koné,DEF,0,available,,,0.0,0.0,0.046,league+ucl,83,0,0,0,1,0,,18.31,1,2026-12-12,0.276,https://www.fotmob.com/teams/178475/squad,2026-12-25
+RB Leipzig,Benjamin Henrichs,DEF,0,available,,,0.0,0.0,0.355,league+ucl,616,23,0,0,1,0,6.98,5.46,1,2026-12-19,0.26,https://www.fotmob.com/teams/178475/squad,2026-12-25
+RB Leipzig,Max Finkgräfe,DEF,0,available,,,0.0,0.0,0.131,league+ucl,218,17,0,0,0,0,,6.42,1,2026-12-05,0.157,https://www.fotmob.com/teams/178475/squad,2026-12-25
+RB Leipzig,Lukas Klostermann,DEF,0,available,,,0.0,0.0,0.035,league+ucl,59,4,0,0,0,0,,1.98,1,2026-10-13,0.046,https://www.fotmob.com/teams/178475/squad,2026-12-25
+RB Leipzig,Assan Ouédraogo,MID,0,out,Shoulder injury; Late December 2026,2026-12-25,0.02,0.01,0.036,league+ucl,35,30,0,0,0,0,,30.14,1,2026-09-10,0.548,https://www.fotmob.com/teams/178475/squad,2026-12-25
+RB Leipzig,Nicolas Seiwald,MID,0,out,Calf injury; Late December 2026,2026-12-25,0.02,0.01,0.342,league+ucl,422,193,2,0,0,0,6.44,21.32,1,2026-12-05,0.474,https://www.fotmob.com/teams/178475/squad,2026-12-25
+RB Leipzig,Rocco Reitz,MID,0,available,,,0.0,0.0,0.331,league+ucl,463,132,1,3,0,1,6.87,23.1,1,2026-12-19,0.359,https://www.fotmob.com/teams/178475/squad,2026-12-25
+RB Leipzig,Christopher Nkunku,ATT,0,available,,,0.0,0.0,0.571,league+ucl,731,297,3,8,6,1,7.44,24.22,1,2026-12-19,0.606,https://www.fotmob.com/teams/178475/squad,2026-12-25
+RB Leipzig,Marc Guiu,ATT,0,out,Not in the UEFA Champions League squad list; Muscle injury; Early January 2027,2027-01-07,1.0,1.0,0.042,league+ucl,15,60,1,0,0,0,,16.1,0,2026-09-10,0.538,https://www.fotmob.com/teams/178475/squad,2026-12-25
+RB Leipzig,Tidiam Gomis,ATT,0,available,,,0.0,0.0,0.454,league+ucl,606,211,1,4,4,0,6.99,19.21,1,2026-12-19,0.312,https://www.fotmob.com/teams/178475/squad,2026-12-25
+RB Leipzig,Johan Bakayoko,ATT,0,available,,,0.0,0.0,0.047,league+ucl,85,0,0,0,0,0,,25.31,1,,0.277,https://www.fotmob.com/teams/178475/squad,2026-12-25
+RB Leipzig,Andrija Maksimović,ATT,0,available,,,0.0,0.0,0.196,league+ucl,254,98,1,2,2,0,,12.94,1,2026-12-05,0.255,https://www.fotmob.com/teams/178475/squad,2026-12-25
+Real Betis,Álvaro Vallés,GK,1,available,,,0.0,0.0,1,league+ucl,1530,540,6,0,0,0,7.4,10.94,1,2026-12-21,0.892,https://www.fotmob.com/teams/8603/squad,2026-12-25
+Real Betis,Natan,DEF,1,available,,,0.0,0.0,0.807,league+ucl,1260,410,5,1,0,2,7.08,32.78,1,2026-12-21,0.877,https://www.fotmob.com/teams/8603/squad,2026-12-25
+Real Betis,Fran García,DEF,1,available,,,0.0,0.0,0.751,league+ucl,1165,389,4,0,2,0,7.0,8.93,1,2026-12-21,0.656,https://www.fotmob.com/teams/8603/squad,2026-12-25
+Real Betis,Ángel Ortiz,DEF,1,available,,,0.0,0.0,0.304,league+ucl,306,323,3,0,1,2,,7.66,1,2026-12-12,0.505,https://www.fotmob.com/teams/8603/squad,2026-12-25
+Real Betis,Marc Bartra,DEF,1,available,,,0.0,0.0,0.606,league+ucl,985,270,3,5,0,0,7.24,0.69,1,2026-12-21,0.425,https://www.fotmob.com/teams/8603/squad,2026-12-25
+Real Betis,Nelson Deossa,MID,1,available,,,0.0,0.0,0.482,league+ucl,736,262,3,2,2,1,7.1,10.19,1,2026-12-21,0.672,https://www.fotmob.com/teams/8603/squad,2026-12-25
+Real Betis,Isco,MID,1,available,,,0.0,0.0,0.682,league+ucl,1003,408,5,6,4,1,7.48,2.24,1,2026-12-21,0.638,https://www.fotmob.com/teams/8603/squad,2026-12-25
+Real Betis,Marc Roca,MID,1,available,,,0.0,0.0,0.716,league+ucl,1226,257,2,0,1,1,7.36,2.68,1,2026-12-21,0.48,https://www.fotmob.com/teams/8603/squad,2026-12-25
+Real Betis,Abdessamad Ezzalzouli,ATT,1,available,,,0.0,0.0,0.744,league+ucl,1094,447,5,6,1,2,7.38,40.43,1,2026-12-21,0.984,https://www.fotmob.com/teams/8603/squad,2026-12-25
+Real Betis,Antony,ATT,1,out,Hamstring injury; Early January 2027,2027-01-07,0.16,0.06,0.623,league+ucl,861,429,6,1,2,0,7.21,40.71,1,2026-12-09,0.917,https://www.fotmob.com/teams/8603/squad,2026-12-25
+Real Betis,Troy Parrott,ATT,1,available,,,0.0,0.0,0.429,league+ucl,491,397,5,3,1,0,6.65,34.56,1,2026-12-21,0.696,https://www.fotmob.com/teams/8603/squad,2026-12-25
+Real Betis,Diego Conde,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,2.24,1,2026-12-01,0.077,https://www.fotmob.com/teams/8603/squad,2026-12-25
+Real Betis,Valentín Gómez,DEF,0,out,Back injury; Early January 2027,2027-01-07,0.16,0.06,0.309,league+ucl,438,201,2,1,0,1,,15.46,1,2026-12-09,0.5,https://www.fotmob.com/teams/8603/squad,2026-12-25
+Real Betis,Héctor Bellerín,DEF,0,doubtful,Knock; Doubtful,2027-01-01,0.06,0.02,0.647,league+ucl,1168,172,2,0,2,0,6.66,1.98,1,2026-12-21,0.364,https://www.fotmob.com/teams/8603/squad,2026-12-25
+Real Betis,Diego Llorente,DEF,0,available,,,0.0,0.0,0.356,league+ucl,467,270,3,0,0,0,,1.87,1,2026-12-15,0.348,https://www.fotmob.com/teams/8603/squad,2026-12-25
+Real Betis,Júnior Firpo,DEF,0,available,,,0.0,0.0,0.172,league+ucl,275,81,1,0,0,0,,2.29,1,2026-12-21,0.31,https://www.fotmob.com/teams/8603/squad,2026-12-25
+Real Betis,Aitor Ruibal,DEF,0,available,,,0.0,0.0,0.161,league+ucl,245,88,1,1,2,1,,2.36,1,2026-12-21,0.3,https://www.fotmob.com/teams/8603/squad,2026-12-25
+Real Betis,Facundo Bernal,MID,0,available,,,0.0,0.0,0.363,league+ucl,468,283,4,0,0,3,,12.64,1,2026-12-15,0.566,https://www.fotmob.com/teams/8603/squad,2026-12-25
+Real Betis,Pablo Fornals,MID,0,out,Muscle injury; Early January 2027,2027-01-07,0.16,0.06,0.586,league+ucl,1027,186,2,1,4,0,7.52,6.46,1,2026-12-09,0.483,https://www.fotmob.com/teams/8603/squad,2026-12-25
+Real Betis,Dani Ceballos,MID,0,out,Muscle injury; Early January 2027,2027-01-07,0.16,0.06,0.226,league+ucl,290,178,2,0,2,1,6.96,4.88,1,2026-12-09,0.397,https://www.fotmob.com/teams/8603/squad,2026-12-25
+Real Betis,Giovani Lo Celso,MID,0,out,Ligament injury; Early February 2027,2027-02-07,0.97,0.91,0.05,league+ucl,92,11,0,0,1,0,,5.25,1,2026-10-21,0.26,https://www.fotmob.com/teams/8603/squad,2026-12-25
+Real Betis,Álvaro Fidalgo,MID,0,available,,,0.0,0.0,0.079,league+ucl,106,57,0,0,0,0,,4.18,1,2026-12-21,0.176,https://www.fotmob.com/teams/8603/squad,2026-12-25
+Real Betis,Juan Hernández,ATT,0,available,,,0.0,0.0,0.48,league+ucl,873,120,1,6,2,1,6.92,18.8,1,2026-12-21,0.683,https://www.fotmob.com/teams/8603/squad,2026-12-25
+Real Betis,Rodrigo Riquelme,ATT,0,available,,,0.0,0.0,0.349,league+ucl,568,154,1,3,1,1,6.86,3.87,1,2026-12-21,0.291,https://www.fotmob.com/teams/8603/squad,2026-12-25
+Real Betis,Iker Losada,ATT,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,1.46,1,2026-12-15,0.05,https://www.fotmob.com/teams/8603/squad,2026-12-25
+Real Madrid,Thibaut Courtois,GK,1,available,,,0.0,0.0,0.958,league+ucl,1530,540,6,0,0,0,7.14,12.63,1,2026-12-20,0.67,https://www.fotmob.com/teams/8633/squad,2026-12-25
+Real Madrid,Marc Cucurella,DEF,1,available,,,0.0,0.0,0.773,league+ucl,1220,449,5,0,1,1,7.21,54.94,1,2026-12-20,0.71,https://www.fotmob.com/teams/8633/squad,2026-12-25
+Real Madrid,Dean Huijsen,DEF,1,out,Knee ligament sprain; reports range from 3 January to early March,,0.4,0.3,0.75,league+ucl,1304,315,3,1,1,1,7.41,67.24,1,2026-12-13,0.703,https://www.somosfutbol.es/huijsen-lesionado-que-tiene-cuando-vuelve-real-madrid,2026-12-25
+Real Madrid,Antonio Rüdiger,DEF,1,available,,,0.0,0.0,0.454,league+ucl,666,315,4,3,0,1,,2.12,1,2026-12-20,0.515,https://www.fotmob.com/teams/8633/squad,2026-12-25
+Real Madrid,Jude Bellingham,MID,1,available,,,0.0,0.0,0.87,league+ucl,1392,488,5,9,7,0,8.05,147.53,1,2026-12-20,0.932,https://www.fotmob.com/teams/8633/squad,2026-12-25
+Real Madrid,Federico Valverde,MID,1,available,,,0.0,0.0,0.853,league+ucl,1374,469,5,4,2,0,7.33,95.58,1,2026-12-20,0.878,https://www.fotmob.com/teams/8633/squad,2026-12-25
+Real Madrid,Arda Güler,MID,1,available,,,0.0,0.0,0.682,league+ucl,1205,269,3,6,13,0,8.09,95.02,1,2026-12-20,0.845,https://www.fotmob.com/teams/8633/squad,2026-12-25
+Real Madrid,Eduardo Camavinga,MID,1,available,,,0.0,0.0,0.453,league+ucl,688,290,3,1,2,1,6.95,58.91,1,2026-12-20,0.74,https://www.fotmob.com/teams/8633/squad,2026-12-25
+Real Madrid,Aurélien Tchouaméni,MID,1,available,,,0.0,0.0,0.51,league+ucl,886,216,3,0,1,2,7.15,65.7,1,2026-12-20,0.738,https://www.fotmob.com/teams/8633/squad,2026-12-25
+Real Madrid,Kylian Mbappé,ATT,1,available,,,0.0,0.0,0.953,league+ucl,1521,537,6,25,6,0,8.21,120.69,1,2026-12-20,0.922,https://www.fotmob.com/teams/8633/squad,2026-12-25
+Real Madrid,Vinícius Júnior,ATT,1,available,,,0.0,0.0,0.627,league+ucl,968,387,5,4,3,0,7.41,98.87,1,2026-12-20,0.83,https://www.fotmob.com/teams/8633/squad,2026-12-25
+Real Madrid,Andriy Lunin,GK,0,available,,,0.0,0.0,0.042,league+ucl,90,0,0,0,0,0,,13.06,1,2026-12-17,0.06,https://www.fotmob.com/teams/8633/squad,2026-12-25
+Real Madrid,Ibrahima Konaté,DEF,0,available,,,0.0,0.0,0.729,league+ucl,1260,315,3,0,0,0,7.1,43.98,1,2026-12-20,0.492,https://www.fotmob.com/teams/8633/squad,2026-12-25
+Real Madrid,Álvaro Carreras,DEF,0,available,,,0.0,0.0,0.225,league+ucl,393,94,1,1,0,2,,56.34,1,2026-12-17,0.365,https://www.fotmob.com/teams/8633/squad,2026-12-25
+Real Madrid,Denzel Dumfries,DEF,0,available,,,0.0,0.0,0.334,league+ucl,478,243,3,0,1,1,,23.16,1,2026-12-20,0.308,https://www.fotmob.com/teams/8633/squad,2026-12-25
+Real Madrid,Trent Alexander-Arnold,DEF,0,available,,,0.0,0.0,0.229,league+ucl,415,80,1,0,1,0,,55.0,1,2026-12-20,0.288,https://www.fotmob.com/teams/8633/squad,2026-12-25
+Real Madrid,Raúl Asencio,DEF,0,out,Leg injury; Early February 2027,2027-02-07,0.97,0.91,0.0,league+ucl,0,0,0,0,0,0,,21.14,1,,0.28,https://www.fotmob.com/teams/8633/squad,2026-12-25
+Real Madrid,Éder Militão,DEF,0,available,,,0.0,0.0,0.069,league+ucl,13,135,2,0,0,0,,15.47,1,2026-12-17,0.246,https://www.fotmob.com/teams/8633/squad,2026-12-25
+Real Madrid,Ferland Mendy,DEF,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.004,league+ucl,8,0,0,0,0,0,,2.51,0,2026-12-17,0.04,https://www.fotmob.com/teams/8633/squad,2026-12-25
+Real Madrid,Rodrygo,MID,0,out,Cruciate ligament injury; Early January 2027,2027-01-07,0.16,0.06,0.0,league+ucl,0,0,0,0,0,0,,40.95,1,,0.44,https://www.fotmob.com/teams/8633/squad,2026-12-25
+Real Madrid,Bernardo Silva,MID,0,available,,,0.0,0.0,0.485,league+ucl,781,267,3,2,1,0,6.91,15.34,1,2026-12-20,0.35,https://www.fotmob.com/teams/8633/squad,2026-12-25
+Real Madrid,Yan Diomande,ATT,0,available,,,0.0,0.0,0.663,league+ucl,1086,347,4,5,6,0,7.59,108.06,1,2026-12-20,0.782,https://www.fotmob.com/teams/8633/squad,2026-12-25
+Real Madrid,Endrick,ATT,0,available,,,0.0,0.0,0.08,league+ucl,116,57,0,1,1,0,,49.23,1,2026-12-20,0.208,https://www.fotmob.com/teams/8633/squad,2026-12-25
+Real Madrid,Brahim Díaz,ATT,0,available,,,0.0,0.0,0.147,league+ucl,206,111,1,0,4,0,,23.36,1,2026-12-17,0.198,https://www.fotmob.com/teams/8633/squad,2026-12-25
+Real Madrid,Carlos Espí,ATT,0,available,,,0.0,0.0,0.053,league+ucl,94,20,0,5,0,0,,28.24,1,2026-12-17,0.15,https://www.fotmob.com/teams/8633/squad,2026-12-25
+Roma,Mile Svilar,GK,1,available,,,0.0,0.0,0.591,league+ucl,900,270,3,0,0,0,7.14,39.35,1,2026-12-19,0.908,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Roma,Mario Hermoso,DEF,1,available,,,0.0,0.0,0.789,league+ucl,1058,504,6,4,0,1,7.37,3.75,1,2026-12-19,0.703,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Roma,Leonardo Balerdi,DEF,1,available,,,0.0,0.0,0.577,league+ucl,832,311,3,2,0,1,7.39,15.51,1,2026-12-19,0.672,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Roma,Evan N'Dicka,DEF,1,available,,,0.0,0.0,0.717,league+ucl,1046,374,4,1,0,0,7.06,34.62,1,2026-12-19,0.657,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Roma,Nahuel Molina,DEF,1,out,Muscle injury; Early January 2027,2027-01-07,0.16,0.06,0.561,league+ucl,765,346,4,1,2,0,7.22,15.4,1,2026-12-13,0.639,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Roma,Wesley,MID,1,out,Muscle injury; Early January 2027,2027-01-07,0.16,0.06,0.643,league+ucl,854,419,5,0,5,2,7.42,44.39,1,2026-12-04,0.879,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Roma,Manu Koné,MID,1,available,,,0.0,0.0,0.489,league+ucl,780,188,4,2,1,0,7.46,56.41,1,2026-12-19,0.864,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Roma,Matías Soulé,MID,1,available,,,0.0,0.0,0.765,league+ucl,1074,440,5,6,6,1,7.71,39.79,1,2026-12-19,0.757,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Roma,Rodrigo Mora,MID,1,available,,,0.0,0.0,0.444,league+ucl,638,241,3,5,3,0,7.36,46.73,1,2026-12-19,0.683,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Roma,Bryan Cristante,MID,1,available,,,0.0,0.0,0.757,league+ucl,1234,264,3,2,2,1,7.51,5.33,1,2026-12-19,0.659,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Roma,Donyell Malen,ATT,1,available,,,0.0,0.0,0.722,league+ucl,1002,427,5,19,6,2,7.78,52.49,1,2026-12-19,0.871,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Roma,Devis Vásquez,GK,0,available,,,0.0,0.0,0.091,league+ucl,90,90,1,0,0,0,,0.45,1,2026-11-03,0.202,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Roma,Pierluigi Gollini,GK,0,available,,,0.0,0.0,0.318,league+ucl,450,180,2,0,0,0,,0.41,1,2026-10-20,0.181,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Roma,Levente Kilvinger,GK,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,,0,,0.077,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Roma,Gianluca Mancini,DEF,0,out,Ankle injury; Early January 2027,2027-01-07,0.16,0.06,0.565,league+ucl,824,295,4,0,2,2,7.14,15.39,1,2026-12-08,0.602,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Roma,Konstantinos Koulierakis,DEF,0,available,,,0.0,0.0,0.173,league+ucl,319,23,0,0,0,0,,24.48,1,2026-12-04,0.297,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Roma,Daniele Ghilardi,DEF,0,available,,,0.0,0.0,0.24,league+ucl,341,135,1,1,3,0,,21.14,1,2026-12-19,0.283,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Roma,Devyne Rensch,MID,0,available,,,0.0,0.0,0.193,league+ucl,256,127,2,0,0,1,,12.47,1,2026-12-19,0.536,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Roma,Paulo Dybala,MID,0,available,,,0.0,0.0,0.531,league+ucl,842,209,2,0,4,0,7.6,2.19,1,2026-12-19,0.513,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Roma,Marten de Roon,MID,0,available,,,0.0,0.0,0.507,league+ucl,619,385,4,1,0,0,6.89,2.55,1,2026-12-19,0.459,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Roma,Lorenzo Pellegrini,MID,0,out,Thigh injury; Early January 2027,2027-01-07,0.16,0.06,0.076,league+ucl,72,79,1,0,0,1,,3.79,1,2026-10-20,0.428,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Roma,Niccolò Pisilli,MID,0,available,,,0.0,0.0,0.449,league+ucl,519,370,2,4,0,0,6.97,36.01,1,2026-12-19,0.382,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Roma,Emanuele Lulli,MID,0,available,,,0.0,0.0,0.51,league+ucl,844,166,1,2,2,2,7.49,1.55,1,2026-12-19,0.373,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Roma,Alessandro Di Nunzio,MID,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.001,league+ucl,2,0,0,0,0,,,1.29,0,,0.12,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Roma,Santiago Castro,ATT,0,available,,,0.0,0.0,0.271,league+ucl,431,106,1,2,2,0,6.68,41.25,1,2026-12-19,0.425,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Roma,Antonio Arena,ATT,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,,1,,0.077,https://www.fotmob.com/teams/8686/squad,2026-12-25
+Sabah,Stas Pokatilov,GK,1,available,,,0.0,0.0,1,ucl only,,540,6,0,0,0,,0.17,1,2026-12-08,0.672,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Tymoteusz Puchacz,DEF,1,available,,,0.0,0.0,1,ucl only,,540,6,1,1,0,,1.57,1,2026-12-08,1.0,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Steve Solvet,DEF,1,available,,,0.0,0.0,0.802,ucl only,,433,5,1,0,2,,0.54,1,2026-12-08,0.884,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Aden McCarthy,DEF,1,available,,,0.0,0.0,0.643,ucl only,,347,4,1,0,1,,0.53,1,2026-11-04,0.839,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Akim Zedadka,DEF,1,available,,,0.0,0.0,0.946,ucl only,,511,6,0,0,2,,0.33,1,2026-12-08,0.75,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Ivan Lepinjica,MID,1,available,,,0.0,0.0,1,ucl only,,540,6,1,2,3,,1.08,1,2026-12-08,0.969,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Umarali Rakhmonaliev,MID,1,available,,,0.0,0.0,0.924,ucl only,,499,6,1,1,1,,1.02,1,2026-12-08,0.953,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Du Queiroz,MID,1,available,,,0.0,0.0,0.483,ucl only,,261,3,2,0,0,,1.13,1,2026-12-08,0.703,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Veljko Simić,ATT,1,available,,,0.0,0.0,0.641,ucl only,,346,5,3,0,1,,0.58,1,2026-12-08,0.812,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Kaheem Parris,ATT,1,available,,,0.0,0.0,0.478,ucl only,,258,3,2,0,0,,0.89,1,2026-12-08,0.656,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Joy-Lance Mickels,ATT,1,available,,,0.0,0.0,0.839,ucl only,,453,4,14,1,1,,0.35,1,2026-12-08,0.594,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Amin Ramazanov,GK,0,available,,,0.0,0.0,0.0,ucl only,,0,0,0,0,0,,0.52,1,,0.281,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Rauf Ayyubov,GK,0,available,,,0.0,0.0,0.0,ucl only,,0,0,0,0,0,,,1,,0.179,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Rəvan Mirzəmmədov,GK,0,available,,,0.0,0.0,0.0,ucl only,,0,0,0,0,0,,,1,,0.078,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Almeida,DEF,0,suspended,Straight red on matchday 6; ban length not found,,1.0,0.4,0.335,ucl only,,181,2,0,0,0,,0.52,1,2026-12-08,0.453,https://www.calcionapoli24.it/notizie/sabah-napoli-gli-azeri-perdono-una-pedina-almeida-espulso-col-villarreal-salter-la-n706345.html,2026-12-25
+Sabah,Rəhman Daşdəmirov,DEF,0,available,,,0.0,0.0,0.246,ucl only,,133,1,0,0,0,,0.18,1,2026-11-25,0.219,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Aleksey Isaev,MID,0,available,,,0.0,0.0,0.15,ucl only,,81,0,3,0,0,,0.5,1,2026-11-25,0.25,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Abdulakh Khaybulaev,MID,0,available,,,0.0,0.0,0.193,ucl only,,104,1,2,0,0,,0.19,1,2026-11-04,0.25,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Rodrigo Fernandes,MID,0,available,,,0.0,0.0,0.0,ucl only,,0,0,0,0,0,,0.34,1,,0.203,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Younes Lachaab,MID,0,available,,,0.0,0.0,0.0,ucl only,,0,0,0,0,0,,,1,,0.179,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Shahin Ibrahimov,MID,0,available,,,0.0,0.0,0.0,ucl only,,0,0,0,0,0,,,1,,0.179,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Rauf Rüstamli,MID,0,available,,,0.0,0.0,0.0,ucl only,,0,0,0,0,0,,0.18,1,,0.161,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Cəfər Muxtarov,MID,0,available,,,0.0,0.0,0.0,ucl only,,0,0,0,0,0,,,1,,0.134,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Tellur Mütallimov,MID,0,available,,,0.0,0.0,0.028,ucl only,,15,0,0,0,0,,0.15,1,2026-11-25,0.094,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Christian Nwachukwu,ATT,0,available,,,0.0,0.0,0.581,ucl only,,314,4,3,1,0,,0.78,1,2026-12-08,0.734,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Xayal Əliyev,ATT,0,available,,,0.0,0.0,0.141,ucl only,,76,1,1,0,0,,0.54,1,2026-12-08,0.482,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Xander Severina,ATT,0,available,,,0.0,0.0,0.263,ucl only,,142,2,5,0,0,,0.44,1,2026-12-08,0.463,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Sabah,Orphé Mbina,ATT,0,available,,,0.0,0.0,0.298,ucl only,,161,1,5,1,0,,0.24,1,2026-12-08,0.266,https://www.fotmob.com/teams/951893/squad,2026-12-25
+Shakhtar Donetsk,Dmytro Riznyk,GK,1,available,,,0.0,0.0,1,ucl only,,540,6,0,0,0,,7.13,1,2026-12-09,0.852,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Pedro Henrique,DEF,1,available,,,0.0,0.0,1,ucl only,,540,6,1,3,2,,9.73,1,2026-12-09,0.805,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Vinícius Tobias,DEF,1,available,,,0.0,0.0,0.985,ucl only,,532,6,2,1,1,,7.46,1,2026-12-09,0.799,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Mykola Matviyenko,DEF,1,available,,,0.0,0.0,0.998,ucl only,,539,6,1,0,0,,8.62,1,2026-12-09,0.793,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Valeriy Bondar,DEF,1,available,,,0.0,0.0,0.833,ucl only,,450,5,1,2,2,,7.23,1,2026-12-04,0.69,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Oleg Ocheretko,MID,1,available,,,0.0,0.0,0.967,ucl only,,522,6,2,1,1,,7.73,1,2026-12-09,0.886,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Marlon Gomes,MID,1,available,,,0.0,0.0,0.904,ucl only,,488,6,1,1,3,,15.09,1,2026-12-09,0.85,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Isaque,MID,1,available,,,0.0,0.0,0.374,ucl only,,202,1,1,4,1,,15.18,1,2026-12-09,0.573,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Kauã Elias,ATT,1,doubtful,Flagged unfit by UEFA Fantasy; no return date found,,0.35,0.3,0.585,ucl only,,316,4,3,0,0,,19.5,1,2026-11-03,0.893,https://gaming.uefa.com/en/uclfantasy/,2026-12-25
+Shakhtar Donetsk,Alisson Santana,ATT,1,available,,,0.0,0.0,0.961,ucl only,,519,6,6,3,1,,17.72,1,2026-12-09,0.873,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Gleiker Mendoza,ATT,1,available,,,0.0,0.0,0.556,ucl only,,300,4,2,1,1,,2.14,1,2026-12-09,0.575,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Rostyslav Bahlai,GK,0,available,,,0.0,0.0,0.0,ucl only,,0,0,0,0,0,,,1,,0.25,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Kiril Fesyun,GK,0,available,,,0.0,0.0,0.0,ucl only,,0,0,0,0,0,,1.27,1,,0.15,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Alaa Ghram,DEF,0,available,,,0.0,0.0,0.167,ucl only,,90,1,0,0,0,,1.27,1,2026-12-09,0.379,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Irakli Azarovi,DEF,0,available,,,0.0,0.0,0.017,ucl only,,9,0,0,0,0,,1.96,1,2026-11-30,0.317,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Oleksandr Karavaev,DEF,0,available,,,0.0,0.0,0.0,ucl only,,0,0,0,0,0,,0.77,1,2026-11-30,0.287,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Marlon Santos,DEF,0,available,,,0.0,0.0,0.0,ucl only,,0,0,0,0,0,,1.56,1,,0.219,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Pedrinho,MID,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.176,ucl only,,95,2,3,2,0,,10.45,0,2026-10-21,0.902,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Yegor Nazaryna,MID,0,available,,,0.0,0.0,0.563,ucl only,,304,3,1,2,0,,1.54,1,2026-12-09,0.379,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Dmytro Kryskiv,MID,0,available,,,0.0,0.0,0.007,ucl only,,4,0,0,0,1,,2.54,1,2026-12-09,0.309,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Marian Shved,MID,0,available,,,0.0,0.0,0.0,ucl only,,0,0,0,0,0,,,1,,0.25,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Denys Smetana,MID,0,available,,,0.0,0.0,0.0,ucl only,,0,0,0,0,0,,,1,,0.25,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Ryan Roberto,MID,0,available,,,0.0,0.0,0.0,ucl only,,0,0,0,0,0,,,1,2026-11-30,0.188,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Gabriel Carvalho,MID,0,available,,,0.0,0.0,0.0,ucl only,,0,0,0,0,0,,,1,2026-12-04,0.156,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Viktor Tsukanov,MID,0,available,,,0.0,0.0,0.0,ucl only,,0,0,0,0,0,,0.51,1,,0.131,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Lassina Traoré,ATT,0,available,,,0.0,0.0,0.248,ucl only,,134,1,0,1,0,,8.34,1,2026-12-09,0.551,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Newerton,ATT,0,available,,,0.0,0.0,0.448,ucl only,,242,2,2,2,0,,,1,2026-12-09,0.438,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Luca Meirelles,ATT,0,available,,,0.0,0.0,0.185,ucl only,,100,1,4,0,0,,14.05,1,2026-12-09,0.435,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Lucas Ferreira,ATT,0,available,,,0.0,0.0,0.009,ucl only,,5,0,0,0,0,,10.08,1,2026-11-20,0.382,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Eguinaldo,ATT,0,available,,,0.0,0.0,0.0,ucl only,,0,0,0,0,0,,,1,,0.25,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Prosper Obah,ATT,0,available,,,0.0,0.0,0.022,ucl only,,12,0,0,0,0,,3.91,1,2026-12-09,0.246,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Shakhtar Donetsk,Bruninho,ATT,0,available,,,0.0,0.0,0.015,ucl only,,8,0,0,0,0,,,1,2026-10-30,0.188,https://www.fotmob.com/teams/9728/squad,2026-12-25
+Slavia Prague,Jakub Markovič,GK,1,available,,,0.0,0.0,0.875,league+ucl,1440,450,5,0,0,0,7.04,2.66,1,2026-12-13,0.726,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,David Zima,DEF,1,available,,,0.0,0.0,0.771,league+ucl,1171,495,6,1,0,0,7.4,6.5,1,2026-12-13,0.959,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,Ange N'Guessan,DEF,1,available,,,0.0,0.0,0.474,league+ucl,658,366,4,2,1,1,7.29,4.41,1,2026-12-08,0.774,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,Tomás Vlček,DEF,1,available,,,0.0,0.0,0.569,league+ucl,811,419,6,0,0,0,7.03,2.68,1,2026-12-13,0.682,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,Tomás Holeš,DEF,1,available,,,0.0,0.0,0.725,league+ucl,1235,332,4,1,1,0,7.49,0.91,1,2026-12-13,0.632,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,Michal Sadílek,MID,1,available,,,0.0,0.0,0.857,league+ucl,1425,427,5,1,7,1,7.6,7.17,1,2026-12-13,0.915,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,David Moses,MID,1,available,,,0.0,0.0,0.336,league+ucl,464,261,3,0,1,1,7.0,11.93,1,2026-12-13,0.89,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,Wiktor Nowak,MID,1,available,,,0.0,0.0,0.769,league+ucl,1190,472,5,6,2,1,7.27,6.13,1,2026-12-13,0.757,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,David Jurásek,MID,1,available,,,0.0,0.0,0.392,league+ucl,637,209,2,5,4,0,7.42,4.56,1,2026-12-13,0.721,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,Emmanuel Ayaosi,ATT,1,available,,,0.0,0.0,0.767,league+ucl,1144,513,6,6,5,1,7.55,6.09,1,2026-12-13,0.932,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,Danijel Šturm,ATT,1,out,Muscle injury; Late January 2027,2027-01-25,0.79,0.54,0.479,league+ucl,748,287,4,4,3,0,7.15,1.9,1,2026-11-08,0.673,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,Nazar Domchak,GK,0,available,,,0.0,0.0,0.125,league+ucl,180,90,1,0,0,0,,3.91,1,2026-11-04,0.247,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,Ondřej Kolár,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,0.06,1,,0.041,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,Igoh Ogbu,DEF,0,out,Achilles tendon injury; Late January 2027,2027-01-25,0.79,0.54,0.0,league+ucl,0,0,0,0,0,0,,5.16,1,,0.741,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,Stepán Chaloupek,DEF,0,out,Hamstring Injury; Mid January 2027,2027-01-15,0.42,0.18,0.332,league+ucl,619,99,1,2,1,0,7.3,12.2,1,2026-11-08,0.7,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,Mikulás Konečný,DEF,0,available,,,0.0,0.0,0.321,league+ucl,637,56,0,1,0,0,7.01,4.93,1,2026-12-13,0.389,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,Hamidou Kante,DEF,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,0.64,0,,0.111,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,Mubarak Suleiman,MID,0,available,,,0.0,0.0,0.609,league+ucl,977,338,4,5,6,0,7.86,2.01,1,2026-12-13,0.625,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,Lukás Provod,MID,0,out,Knee injury; Late January 2027,2027-01-25,0.79,0.54,0.387,league+ucl,660,175,2,2,1,0,7.09,4.79,1,2026-11-08,0.583,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,Oskar Kubiak,MID,0,available,,,0.0,0.0,0.396,league+ucl,508,348,4,2,1,1,6.79,1.89,1,2026-12-13,0.441,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,Samuel Isife,MID,0,available,,,0.0,0.0,0.366,league+ucl,656,134,1,0,2,0,7.06,5.95,1,2026-12-13,0.417,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,Pavel Kačor,MID,0,available,,,0.0,0.0,0.237,league+ucl,460,52,0,2,0,0,6.61,2.02,1,2026-12-13,0.264,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,Toumani Diakité,MID,0,out,Unknown; Late December 2026,2026-12-25,0.02,0.01,0.064,league+ucl,117,22,0,0,0,0,,4.24,1,2026-10-20,0.258,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,Ivan Schranz,MID,0,available,,,0.0,0.0,0.089,league+ucl,178,15,0,0,1,0,,0.22,1,2026-12-13,0.044,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,Mojmír Chytil,ATT,0,available,,,0.0,0.0,0.504,league+ucl,831,258,2,7,1,0,6.97,3.57,1,2026-12-13,0.431,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,Tomás Chorý,ATT,0,available,,,0.0,0.0,0.265,league+ucl,485,87,1,4,0,0,,1.2,1,2026-10-13,0.326,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slavia Prague,Adonija Ouanda,ATT,0,doubtful,Physical discomfort; Doubtful,2027-01-01,0.06,0.02,0.084,league+ucl,181,0,0,1,1,0,,,1,,0.037,https://www.fotmob.com/teams/7787/squad,2026-12-25
+Slovan Bratislava,Dominik Takác,GK,1,available,,,0.0,0.0,0.667,ucl only,,360,4,0,0,0,,1.53,1,2026-11-24,0.62,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Svetozar Marković,DEF,1,available,,,0.0,0.0,1,ucl only,,540,6,1,0,0,,1.64,1,2026-12-13,0.989,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Kenan Bajrič,DEF,1,available,,,0.0,0.0,0.707,ucl only,,382,5,3,0,0,,1.0,1,2026-12-13,0.805,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Sandro Cruz,DEF,1,available,,,0.0,0.0,0.874,ucl only,,472,5,0,2,0,,0.98,1,2026-12-13,0.782,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,César Blackman,DEF,1,available,,,0.0,0.0,0.889,ucl only,,480,5,1,4,1,,1.53,1,2026-12-13,0.781,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Peter Pokorný,MID,1,available,,,0.0,0.0,0.861,ucl only,,465,5,1,2,1,,1.33,1,2026-12-13,0.885,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Rahim Ibrahim,MID,1,available,,,0.0,0.0,0.48,ucl only,,259,4,5,1,1,,1.12,1,2026-12-13,0.793,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Artur Gajdoš,MID,1,available,,,0.0,0.0,0.309,ucl only,,167,2,1,2,0,,1.05,1,2026-12-13,0.695,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Andraž Šporar,ATT,1,out,Strain injury; Mid January 2027,2027-01-15,0.42,0.18,0.578,ucl only,,312,4,7,0,0,,1.09,1,2026-12-13,0.891,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Suleiman Camara,ATT,1,available,,,0.0,0.0,0.622,ucl only,,336,5,1,1,1,,1.22,1,2026-12-13,0.7,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Tigran Barseghyan,ATT,1,available,,,0.0,0.0,0.604,ucl only,,326,4,5,3,1,,0.57,1,2026-12-13,0.679,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Aleksandar Popović,GK,0,available,,,0.0,0.0,0.333,ucl only,,180,2,0,0,0,,1.02,1,2026-12-13,0.586,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Matús Macík,GK,0,available,,,0.0,0.0,0.0,ucl only,,0,0,0,0,0,,0.07,1,,0.098,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Daniel Gramblička,GK,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,ucl only,,0,0,0,0,,,,0,,0.094,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Sahmkou Camara,DEF,0,available,,,0.0,0.0,0.293,ucl only,,158,1,0,0,0,,0.67,1,2026-11-07,0.261,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Samuel Kozlovský,DEF,0,available,,,0.0,0.0,0.167,ucl only,,90,1,1,0,0,,0.37,1,2026-11-03,0.195,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Kevin Wimmer,DEF,0,available,,,0.0,0.0,0.126,ucl only,,68,1,0,0,1,,0.08,1,2026-11-03,0.176,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Matús Tomásko,DEF,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,ucl only,,0,0,0,0,,,,0,,0.125,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Róbert Tománek,DEF,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,ucl only,,0,0,0,0,,,0.1,0,,0.102,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Daiki Matsuoka,MID,0,available,,,0.0,0.0,0.333,ucl only,,180,2,2,1,0,,0.83,1,2026-12-13,0.425,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Cristian Martínez,MID,0,available,,,0.0,0.0,0.535,ucl only,,289,3,0,0,2,,1.0,1,2026-12-09,0.401,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Alen Mustafić,MID,0,out,Not in the UEFA Champions League squad list; Knee injury; Mid January 2027,2027-01-15,1.0,1.0,0.428,ucl only,,231,2,3,1,0,,0.12,0,2026-11-07,0.345,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Jurij Medveděv,MID,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,ucl only,,0,0,0,0,,,0.11,0,,0.25,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Danylo Ignatenko,MID,0,available,,,0.0,0.0,0.0,ucl only,,0,0,0,0,0,,0.5,1,,0.223,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Leo Hofstädter,MID,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.05,ucl only,,27,0,0,0,,,,0,2026-11-03,0.055,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Nino Marcelli,ATT,0,available,,,0.0,0.0,0.619,ucl only,,334,3,0,3,0,,6.99,1,2026-12-09,0.596,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Alasana Yirajang,ATT,0,out,Knock; Mid January 2027,2027-01-15,0.42,0.18,0.12,ucl only,,65,0,1,1,0,,1.54,1,2026-11-24,0.435,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Alexej Maroš,ATT,0,available,,,0.0,0.0,0.187,ucl only,,101,1,3,2,0,,0.32,1,2026-12-13,0.414,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Mykola Kukharevych,ATT,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,ucl only,,0,0,1,0,,,1.15,0,2026-12-05,0.391,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Adam Griger,ATT,0,available,,,0.0,0.0,0.137,ucl only,,74,1,2,0,0,,0.28,1,2026-12-09,0.252,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Roman Čerepkai,ATT,0,available,,,0.0,0.0,0.072,ucl only,,39,0,3,0,0,,0.63,1,2026-12-13,0.218,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Slovan Bratislava,Manasse Kianga,ATT,0,available,,,0.0,0.0,0.0,ucl only,,0,0,2,2,0,,,1,,0.125,https://www.fotmob.com/teams/6019/squad,2026-12-25
+Sporting CP,Kaique Pereira,GK,1,available,,,0.0,0.0,0.476,league+ucl,630,270,3,0,0,0,7.34,4.83,1,2026-12-22,0.59,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Maxi Araújo,DEF,1,available,,,0.0,0.0,0.86,league+ucl,1088,538,6,2,3,2,7.64,40.94,1,2026-12-16,1.0,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Gonçalo Inácio,DEF,1,available,,,0.0,0.0,0.952,league+ucl,1260,540,6,2,0,0,7.16,39.41,1,2026-12-22,0.988,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Iván Fresneda,DEF,1,available,,,0.0,0.0,0.824,league+ucl,1184,373,4,0,4,0,7.54,20.93,1,2026-12-22,0.781,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Eduardo Quaresma,DEF,1,available,,,0.0,0.0,0.515,league+ucl,543,430,5,0,0,1,6.77,17.01,1,2026-12-16,0.651,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Sergi Altimira,MID,1,available,,,0.0,0.0,0.996,league+ucl,1342,540,6,1,1,2,7.85,24.95,1,2026-12-22,0.93,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Issa Doumbia,MID,1,available,,,0.0,0.0,0.762,league+ucl,953,487,6,2,2,1,6.91,23.91,1,2026-12-22,0.73,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Silas Andersen,MID,1,available,,,0.0,0.0,0.505,league+ucl,652,303,3,0,2,0,6.95,9.03,1,2026-12-22,0.625,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Luis Suárez,ATT,1,available,,,0.0,0.0,0.838,league+ucl,1073,510,6,15,2,1,7.32,32.74,1,2026-12-22,0.953,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Geny Catamo,ATT,1,available,,,0.0,0.0,0.651,league+ucl,829,401,5,3,4,0,7.18,39.11,1,2026-12-22,0.789,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Rodrigo Zalazar,ATT,1,available,,,0.0,0.0,0.458,league+ucl,753,113,1,7,2,0,7.41,33.39,1,2026-12-22,0.588,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Rui Silva,GK,0,available,,,0.0,0.0,0.524,league+ucl,720,270,3,0,0,0,6.55,3.29,1,2026-12-08,0.328,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Diego Callai,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,1.54,1,2026-12-16,0.117,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Zeno Debast,DEF,0,available,,,0.0,0.0,0.222,league+ucl,399,21,0,0,0,0,,26.26,1,2026-12-16,0.369,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Ibrahima Ba,DEF,0,available,,,0.0,0.0,0.199,league+ucl,271,105,1,0,0,1,,16.75,1,2026-12-16,0.354,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Salvador Blopa,DEF,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.049,league+ucl,90,2,0,0,0,,,2.17,0,2026-12-22,0.344,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Eduardo Felicíssimo,DEF,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.183,league+ucl,180,165,2,0,1,,,2.07,0,2026-12-22,0.332,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Moncef Zekri,DEF,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,5.08,1,,0.328,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Georgios Vagiannidis,DEF,0,available,,,0.0,0.0,0.176,league+ucl,248,84,1,0,0,0,,6.07,1,2026-12-16,0.249,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Rodrigo Dias,DEF,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.048,league+ucl,90,0,0,0,0,,,1.29,0,,0.098,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,João Simões,MID,0,available,,,0.0,0.0,0.159,league+ucl,154,147,2,0,1,2,,19.36,1,2026-12-22,0.538,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Nestory Irankunda,MID,0,available,,,0.0,0.0,0.325,league+ucl,448,166,2,0,2,1,6.94,18.85,1,2026-12-16,0.371,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Pedro Lima,MID,0,available,,,0.0,0.0,0.07,league+ucl,127,5,0,1,0,0,,2.26,1,2026-12-22,0.117,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Sotiris Alexandropoulos,MID,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,0.76,1,,0.062,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Luís Guilherme,ATT,0,available,,,0.0,0.0,0.455,league+ucl,570,290,3,3,1,0,7.08,15.79,1,2026-12-22,0.512,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Flávio Gonçalves,ATT,0,available,,,0.0,0.0,0.432,league+ucl,769,47,0,3,1,0,7.09,19.39,1,2026-12-22,0.457,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Fotis Ioannidis,ATT,0,available,,,0.0,0.0,0.241,league+ucl,349,107,1,3,2,0,6.95,16.96,1,2026-12-22,0.331,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Rafael Nel,ATT,0,available,,,0.0,0.0,0.008,league+ucl,15,0,0,0,0,0,,2.78,1,2026-12-16,0.143,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Rodrigo Rodrigues,ATT,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,1.15,1,,0.125,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Jesse Derry,ATT,0,available,,,0.0,0.0,0.032,league+ucl,32,28,0,0,1,0,,2.22,1,2026-12-16,0.105,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Nuno Santos,ATT,0,doubtful,Knee injury; Day to day,2026-12-29,0.04,0.01,0.0,league+ucl,0,0,0,0,0,0,,1.12,1,,0.094,https://www.fotmob.com/teams/9768/squad,2026-12-25
+Sporting CP,Delcio Aurelio,ATT,0,out,Not in the UEFA Champions League squad list,,1.0,1.0,0.0,league+ucl,0,0,0,0,0,,,,0,,0.031,https://www.fotmob.com/teams/9768/squad,2026-12-25
+VfB Stuttgart,Dennis Seimen,GK,1,available,,,0.0,0.0,0.6,league+ucl,810,270,3,0,0,0,6.84,15.1,1,2026-12-20,0.674,https://www.fotmob.com/teams/10269/squad,2026-12-25
+VfB Stuttgart,Ramon Hendriks,DEF,1,out,Foot injury; A few weeks,,0.5,0.5,0.749,league+ucl,879,469,5,0,0,2,6.63,21.36,1,2026-12-09,0.845,https://www.fotmob.com/teams/10269/squad,2026-12-25
+VfB Stuttgart,Jeff Chabot,DEF,1,out,Thigh injury; Early January 2027,2027-01-07,0.16,0.06,0.732,league+ucl,867,450,5,1,0,0,7.25,13.41,1,2026-11-28,0.79,https://www.fotmob.com/teams/10269/squad,2026-12-25
+VfB Stuttgart,Maximilian Mittelstädt,DEF,1,available,,,0.0,0.0,0.724,league+ucl,947,356,4,3,1,1,7.96,15.16,1,2026-12-20,0.75,https://www.fotmob.com/teams/10269/squad,2026-12-25
+VfB Stuttgart,Finn Jeltsch,DEF,1,available,,,0.0,0.0,0.634,league+ucl,877,264,3,0,1,1,6.71,54.44,1,2026-12-20,0.727,https://www.fotmob.com/teams/10269/squad,2026-12-25
+VfB Stuttgart,Bilal El Khannouss,MID,1,available,,,0.0,0.0,0.719,league+ucl,788,506,6,3,1,1,7.11,41.45,1,2026-12-20,0.922,https://www.fotmob.com/teams/10269/squad,2026-12-25
+VfB Stuttgart,Angelo Stiller,MID,1,available,,,0.0,0.0,0.691,league+ucl,874,369,4,0,4,0,7.06,39.4,1,2026-12-20,0.817,https://www.fotmob.com/teams/10269/squad,2026-12-25
+VfB Stuttgart,Chris Führich,ATT,1,available,,,0.0,0.0,0.759,league+ucl,902,464,6,2,2,0,7.43,10.83,1,2026-12-20,0.712,https://www.fotmob.com/teams/10269/squad,2026-12-25
+VfB Stuttgart,Ermedin Demirović,ATT,1,available,,,0.0,0.0,0.629,league+ucl,834,299,4,9,1,0,6.83,17.27,1,2026-12-20,0.678,https://www.fotmob.com/teams/10269/squad,2026-12-25
+VfB Stuttgart,Deniz Undav,ATT,1,available,,,0.0,0.0,0.71,league+ucl,824,454,5,2,4,1,6.79,20.19,1,2026-12-20,0.66,https://www.fotmob.com/teams/10269/squad,2026-12-25
+VfB Stuttgart,Jamie Leweling,ATT,1,available,,,0.0,0.0,0.534,league+ucl,660,301,3,2,1,0,6.66,40.68,1,2026-12-20,0.658,https://www.fotmob.com/teams/10269/squad,2026-12-25
+VfB Stuttgart,Fabian Bredlow,GK,0,available,,,0.0,0.0,0.4,league+ucl,450,270,3,0,0,0,,0.75,1,2026-12-12,0.28,https://www.fotmob.com/teams/10269/squad,2026-12-25
+VfB Stuttgart,Stefan Drljača,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,0.28,1,,0.04,https://www.fotmob.com/teams/10269/squad,2026-12-25
+VfB Stuttgart,Luca Jaquez,DEF,0,available,,,0.0,0.0,0.278,league+ucl,390,110,1,1,0,0,,12.91,1,2026-12-20,0.458,https://www.fotmob.com/teams/10269/squad,2026-12-25
+VfB Stuttgart,Josha Vagnoman,DEF,0,available,,,0.0,0.0,0.453,league+ucl,541,274,4,2,2,2,7.1,12.21,1,2026-12-09,0.443,https://www.fotmob.com/teams/10269/squad,2026-12-25
+VfB Stuttgart,Lorenz Assignon,DEF,0,available,,,0.0,0.0,0.164,league+ucl,236,59,0,0,1,0,,10.69,1,2026-12-20,0.294,https://www.fotmob.com/teams/10269/squad,2026-12-25
+VfB Stuttgart,Ameen Al Dakhil,DEF,0,available,,,0.0,0.0,0.088,league+ucl,95,63,1,0,0,0,,2.07,1,2026-12-09,0.25,https://www.fotmob.com/teams/10269/squad,2026-12-25
+VfB Stuttgart,Dan-Axel Zagadou,DEF,0,available,,,0.0,0.0,0.05,league+ucl,90,0,0,0,0,0,,1.14,1,2026-12-20,0.238,https://www.fotmob.com/teams/10269/squad,2026-12-25
+VfB Stuttgart,Yanik Spalt,DEF,0,doubtful,Flagged unfit by UEFA Fantasy; no return date found,,0.35,0.3,0.207,league+ucl,210,162,1,0,0,1,,0.81,1,2026-11-25,0.185,https://gaming.uefa.com/en/uclfantasy/,2026-12-25
+VfB Stuttgart,Nikolas Nartey,MID,0,available,,,0.0,0.0,0.218,league+ucl,216,177,2,0,0,1,,10.51,1,2026-12-12,0.467,https://www.fotmob.com/teams/10269/squad,2026-12-25
+VfB Stuttgart,Grischa Prömel,MID,0,available,,,0.0,0.0,0.651,league+ucl,826,345,4,2,1,1,6.96,2.48,1,2026-12-20,0.465,https://www.fotmob.com/teams/10269/squad,2026-12-25
+VfB Stuttgart,Atakan Karazor,MID,0,available,,,0.0,0.0,0.367,league+ucl,633,28,1,0,0,1,6.98,3.7,1,2026-12-20,0.418,https://www.fotmob.com/teams/10269/squad,2026-12-25
+VfB Stuttgart,Tiago Tomás,ATT,0,available,,,0.0,0.0,0.166,league+ucl,264,34,0,0,0,0,,18.15,1,2026-12-20,0.45,https://www.fotmob.com/teams/10269/squad,2026-12-25
+VfB Stuttgart,Dženan Pejčinović,ATT,0,available,,,0.0,0.0,0.381,league+ucl,522,163,1,1,2,0,6.59,25.88,1,2026-12-20,0.44,https://www.fotmob.com/teams/10269/squad,2026-12-25
+VfB Stuttgart,Leo Sauer,ATT,0,available,,,0.0,0.0,0.093,league+ucl,106,61,0,0,0,0,,19.04,1,2026-12-09,0.3,https://www.fotmob.com/teams/10269/squad,2026-12-25
+Viking,Arild Østbø,GK,1,available,,,0.0,0.0,0.667,league+ucl,1710,450,5,0,0,0,7.05,0.2,1,2026-12-13,0.613,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Henrik Heggheim,DEF,1,available,,,0.0,0.0,0.811,league+ucl,2166,462,6,10,4,0,7.56,1.43,1,2026-12-13,0.878,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Henrik Falchener,DEF,1,available,,,0.0,0.0,0.666,league+ucl,1859,298,3,3,1,0,7.34,11.65,1,2026-12-13,0.875,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Gianni Stensness,DEF,1,available,,,0.0,0.0,0.917,league+ucl,2430,540,6,8,0,3,7.37,1.23,1,2026-12-13,0.866,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Kristoffer Haugen,DEF,1,available,,,0.0,0.0,0.602,league+ucl,1677,273,4,4,6,2,7.43,0.49,1,2026-12-13,0.625,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Kristoffer Askildsen,MID,1,available,,,0.0,0.0,0.802,league+ucl,2067,532,6,7,2,1,7.29,2.58,1,2026-12-13,0.938,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Tobias Moi,MID,1,available,,,0.0,0.0,0.535,league+ucl,1341,391,5,1,0,0,6.72,7.27,1,2026-12-13,0.815,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Henrik Rørvik Bjørdal,MID,1,available,,,0.0,0.0,0.804,league+ucl,2198,406,5,4,11,0,7.43,1.17,1,2026-12-13,0.784,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Erik Botheim,ATT,1,available,,,0.0,0.0,0.427,league+ucl,936,446,5,8,3,0,,3.42,1,2026-12-13,0.894,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Peter Christiansen,ATT,1,available,,,0.0,0.0,0.901,league+ucl,2490,428,4,24,8,1,7.67,5.8,1,2026-12-13,0.86,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Zlatko Tripić,ATT,1,available,,,0.0,0.0,0.87,league+ucl,2294,524,6,10,28,0,8.18,1.0,1,2026-12-13,0.812,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Lubomír Belko,GK,0,available,,,0.0,0.0,0.333,league+ucl,990,90,1,0,0,0,,1.14,1,2026-11-25,0.253,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Erlend Jacobsen,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,,1,,0.067,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Martin Roseth,DEF,0,out,Knee injury; Early January 2027,2027-01-07,0.16,0.06,0.0,league+ucl,0,0,0,0,0,0,,0.63,1,,0.4,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Jesper Daland,DEF,0,available,,,0.0,0.0,0.177,league+ucl,314,258,3,0,0,1,,1.22,1,2026-12-08,0.392,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Essien Bassey,DEF,0,available,,,0.0,0.0,0.001,league+ucl,0,4,0,0,0,0,,1.46,1,2026-10-21,0.35,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Anders Bærtelsen,DEF,0,available,,,0.0,0.0,0.158,league+ucl,513,0,0,0,0,0,,0.58,1,,0.275,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Vetle Auklend,DEF,0,available,,,0.0,0.0,0.329,league+ucl,961,106,0,0,4,0,7.14,0.36,1,2026-12-13,0.258,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Herman Haugen,DEF,0,available,,,0.0,0.0,0.277,league+ucl,674,223,2,1,1,0,6.47,0.51,1,2026-12-08,0.237,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Sondre Bjørshol,DEF,0,out,Knee injury; Early January 2027,2027-01-07,0.16,0.06,0.122,league+ucl,396,0,0,1,0,0,,0.31,1,,0.2,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Viljar Vevatne,DEF,0,available,,,0.0,0.0,0.035,league+ucl,106,6,0,0,0,0,,0.26,1,2026-12-08,0.053,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Joe Bell,MID,0,available,,,0.0,0.0,0.519,league+ucl,1435,245,3,0,3,1,6.96,2.18,1,2026-12-13,0.581,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Simen Kvia-Egeskog,MID,0,available,,,0.0,0.0,0.631,league+ucl,1833,213,2,9,3,0,7.1,3.87,1,2026-12-13,0.502,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Jakob Segadal Hansen,MID,0,available,,,0.0,0.0,0.069,league+ucl,218,4,0,0,0,0,,1.57,1,2026-11-08,0.306,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Amin Ćosić,MID,0,available,,,0.0,0.0,0.073,league+ucl,205,31,0,0,0,0,,0.82,1,2026-12-13,0.216,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Niklas Fuglestad,ATT,0,available,,,0.0,0.0,0.252,league+ucl,797,18,0,4,2,0,6.88,2.02,1,2026-12-13,0.28,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Nicholas D'Agostino,ATT,0,doubtful,Knee injury; Doubtful,2027-01-01,0.06,0.02,0.0,league+ucl,0,0,0,0,0,0,,0.44,1,,0.267,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Romano Postema,ATT,0,available,,,0.0,0.0,0.03,league+ucl,96,0,0,0,1,0,,0.9,1,2026-11-29,0.175,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Veton Berisha,ATT,0,available,,,0.0,0.0,0.005,league+ucl,16,0,0,2,0,0,,0.31,1,2026-12-04,0.077,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Viking,Kelvin Frimpong,ATT,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,,1,,0.067,https://www.fotmob.com/teams/8478/squad,2026-12-25
+Villarreal,Luíz Júnior,GK,1,available,,,0.0,0.0,0.391,league+ucl,540,270,3,0,0,0,,13.79,1,2026-12-19,0.55,https://www.fotmob.com/teams/10205/squad,2026-12-25
+Villarreal,Renato Veiga,DEF,1,out,Knee injury; Early January 2027,2027-01-07,0.16,0.06,0.764,league+ucl,1131,450,5,0,1,1,6.87,35.21,1,2026-11-25,0.961,https://www.fotmob.com/teams/10205/squad,2026-12-25
+Villarreal,Santiago Mouriño,DEF,1,available,,,0.0,0.0,0.651,league+ucl,894,453,5,2,0,3,6.99,22.57,1,2026-12-19,0.851,https://www.fotmob.com/teams/10205/squad,2026-12-25
+Villarreal,Carlos Romero,DEF,1,suspended,Sent off on matchday 6 (two yellows),,1.0,0.0,0.546,league+ucl,935,196,2,3,0,3,7.15,25.22,1,2026-12-19,0.764,https://www.futbolfantasy.com/champions/noticias/156829-carlos-romero-se-perdera-la-visita-al-fenerbahce-tras-su-expulsion,2026-12-25
+Villarreal,Alex Freeman,DEF,1,available,,,0.0,0.0,0.653,league+ucl,1066,286,2,1,1,0,7.39,18.41,1,2026-12-19,0.615,https://www.fotmob.com/teams/10205/squad,2026-12-25
+Villarreal,Sergi Cardona,DEF,1,suspended,Fourth yellow card,,1.0,0.0,0.504,league+ucl,722,321,4,1,2,4,7.03,6.26,1,2026-12-19,0.554,https://www.futbolfantasy.com/champions/noticias/156829-carlos-romero-se-perdera-la-visita-al-fenerbahce-tras-su-expulsion,2026-12-25
+Villarreal,Pape Gueye,MID,1,available,,,0.0,0.0,0.829,league+ucl,1184,533,6,5,1,0,7.31,34.37,1,2026-12-19,0.884,https://www.fotmob.com/teams/10205/squad,2026-12-25
+Villarreal,Alberto Moleiro,MID,1,available,,,0.0,0.0,0.613,league+ucl,1028,240,3,2,7,2,7.17,57.01,1,2026-12-19,0.795,https://www.fotmob.com/teams/10205/squad,2026-12-25
+Villarreal,Tajon Buchanan,MID,1,out,Hamstring Injury; Early January 2027,2027-01-07,0.16,0.06,0.588,league+ucl,886,332,5,3,0,1,7.0,12.8,1,2026-12-08,0.781,https://www.fotmob.com/teams/10205/squad,2026-12-25
+Villarreal,Santi Comesaña,MID,1,available,,,0.0,0.0,0.654,league+ucl,917,436,5,0,1,1,6.64,6.02,1,2026-12-19,0.606,https://www.fotmob.com/teams/10205/squad,2026-12-25
+Villarreal,Georges Mikautadze,ATT,1,available,,,0.0,0.0,0.656,league+ucl,1074,283,3,11,3,1,7.25,40.47,1,2026-12-19,0.779,https://www.fotmob.com/teams/10205/squad,2026-12-25
+Villarreal,Péter Gulácsi,GK,0,available,,,0.0,0.0,0.609,league+ucl,990,270,3,0,0,0,7.01,1.17,1,2026-12-05,0.333,https://www.fotmob.com/teams/10205/squad,2026-12-25
+Villarreal,Rubén Gómez,GK,0,available,,,0.0,0.0,0.0,league+ucl,0,0,0,0,0,0,,0.41,1,,0.017,https://www.fotmob.com/teams/10205/squad,2026-12-25
+Villarreal,Logan Costa,DEF,0,available,,,0.0,0.0,0.388,league+ucl,623,180,2,0,0,0,,16.79,1,2026-12-19,0.582,https://www.fotmob.com/teams/10205/squad,2026-12-25
+Villarreal,Pau Navarro,DEF,0,available,,,0.0,0.0,0.428,league+ucl,522,364,4,0,0,1,,21.2,1,2026-12-15,0.562,https://www.fotmob.com/teams/10205/squad,2026-12-25
+Villarreal,Juan Foyth,DEF,0,available,,,0.0,0.0,0.27,league+ucl,500,58,0,0,0,0,,7.18,1,2026-12-19,0.193,https://www.fotmob.com/teams/10205/squad,2026-12-25
+Villarreal,Nathan Saliba,MID,0,out,Not in the UEFA Champions League squad list; Ankle injury; Early January 2027,2027-01-07,1.0,1.0,0.268,league+ucl,360,194,3,0,1,1,,18.11,0,2026-10-20,0.817,https://www.fotmob.com/teams/10205/squad,2026-12-25
+Villarreal,Nicolas Pépé,MID,0,available,,,0.0,0.0,0.403,league+ucl,670,164,2,3,4,0,7.16,4.38,1,2026-12-19,0.438,https://www.fotmob.com/teams/10205/squad,2026-12-25
+Villarreal,Carlos Maciá,MID,0,available,,,0.0,0.0,0.414,league+ucl,664,192,2,0,0,0,6.8,5.82,1,2026-12-19,0.385,https://www.fotmob.com/teams/10205/squad,2026-12-25
+Villarreal,Alassane Diatta,MID,0,doubtful,Thigh injury; Doubtful,2027-01-01,0.06,0.02,0.007,league+ucl,0,15,0,0,0,0,,1.28,1,2026-09-08,0.069,https://www.fotmob.com/teams/10205/squad,2026-12-25
+Villarreal,Tani Oluwaseyi,ATT,0,available,,,0.0,0.0,0.382,league+ucl,468,322,2,3,0,1,,8.47,1,2026-12-08,0.408,https://www.fotmob.com/teams/10205/squad,2026-12-25
+Villarreal,Ayoze Pérez,ATT,0,available,,,0.0,0.0,0.462,league+ucl,719,238,3,4,6,0,6.67,4.17,1,2026-12-19,0.285,https://www.fotmob.com/teams/10205/squad,2026-12-25
+Villarreal,Ilias Akhomach,ATT,0,available,,,0.0,0.0,0.188,league+ucl,389,0,0,0,2,0,,14.9,1,2026-12-15,0.271,https://www.fotmob.com/teams/10205/squad,2026-12-25
+Villarreal,Gerard Moreno,ATT,0,available,,,0.0,0.0,0.314,league+ucl,503,146,2,2,2,0,6.7,1.67,1,2026-12-19,0.236,https://www.fotmob.com/teams/10205/squad,2026-12-25

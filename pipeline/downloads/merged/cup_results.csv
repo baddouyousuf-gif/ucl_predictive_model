@@ -1,0 +1,761 @@
+date,competition,home,away,home_goals,away_goals,home_shots,away_shots,home_sot,away_sot,home_corners,away_corners,home_possession,away_possession,neutral,decided_in,source
+2026-08-01,EFL Cup,Tranmere Rovers,Rochdale,2,2,15,10,6,2,4,3,28.4,71.6,0,penalties,ESPN
+2026-08-02,Johan Cruyff Shield,PSV Eindhoven,AZ Alkmaar,0,4,15,22,6,9,6,3,34.8,65.2,0,90 min,ESPN
+2026-08-03,EFL Cup,York City,Crawley Town,0,2,11,8,2,5,6,3,61.2,38.8,0,90 min,ESPN
+2026-08-06,EFL Cup,Bristol City,Walsall,0,1,33,9,9,5,13,4,71.9,28.1,0,90 min,ESPN
+2026-08-07,EFL Cup,Middlesbrough,Wrexham,1,0,13,11,3,2,7,3,48.6,51.4,0,90 min,ESPN
+2026-08-07,EFL Cup,Wolverhampton Wanderers,Port Vale,3,0,16,11,7,3,9,5,68.5,31.5,0,90 min,ESPN
+2026-08-07,EFL Cup,Wycombe Wanderers,Stevenage,1,2,13,13,3,5,4,3,59,41,0,90 min,ESPN
+2026-08-08,EFL Cup,AFC Wimbledon,Newport County,1,1,16,14,5,4,7,5,61.1,38.9,0,penalties,ESPN
+2026-08-08,EFL Cup,Barnsley,Wigan Athletic,1,1,11,13,4,8,9,6,60.2,39.8,0,penalties,ESPN
+2026-08-08,EFL Cup,Bradford City,Rochdale,2,0,23,9,11,2,10,2,52,48,0,90 min,ESPN
+2026-08-08,EFL Cup,Bristol Rovers,Peterborough United,0,1,19,9,4,3,2,5,46.1,53.9,0,90 min,ESPN
+2026-08-08,EFL Cup,Bromley,Reading,1,1,15,16,3,5,5,10,41.4,58.6,0,penalties,ESPN
+2026-08-08,EFL Cup,Burnley,Notts County,1,1,12,6,4,2,4,3,73.8,26.2,0,penalties,ESPN
+2026-08-08,EFL Cup,Burton Albion,Blackburn Rovers,1,2,17,27,7,7,6,9,36.4,63.6,0,90 min,ESPN
+2026-08-08,EFL Cup,Cambridge United,Barnet,2,1,13,16,7,6,5,4,51,49,0,90 min,ESPN
+2026-08-08,EFL Cup,Cardiff City,Swindon Town,3,2,15,12,4,1,6,3,61.3,38.7,0,90 min,ESPN
+2026-08-08,EFL Cup,Cheltenham Town,Charlton Athletic,1,3,7,17,2,9,2,3,45.6,54.4,0,90 min,ESPN
+2026-08-08,EFL Cup,Colchester United,Southampton,0,2,11,25,4,5,1,5,25.8,74.2,0,90 min,ESPN
+2026-08-08,EFL Cup,Crewe Alexandra,Accrington Stanley,2,1,15,16,3,3,1,6,49.9,50.1,0,90 min,ESPN
+2026-08-08,EFL Cup,Derby County,Lincoln City,1,2,8,14,4,4,3,6,71.1,28.9,0,90 min,ESPN
+2026-08-08,EFL Cup,Fleetwood Town,Chesterfield,1,0,5,15,2,1,7,9,29.4,70.6,0,90 min,ESPN
+2026-08-08,EFL Cup,Gillingham,Luton Town,0,3,7,17,2,11,2,9,33.7,66.3,0,90 min,ESPN
+2026-08-08,EFL Cup,Grimsby Town,Blackpool,1,3,13,10,8,4,13,4,50.5,49.5,0,90 min,ESPN
+2026-08-08,EFL Cup,Leicester City,Northampton Town,1,0,8,4,3,2,7,5,77.1,22.9,0,90 min,ESPN
+2026-08-08,EFL Cup,Leyton Orient,Oxford United,2,0,12,6,3,2,7,2,51.4,48.6,0,90 min,ESPN
+2026-08-08,EFL Cup,Norwich City,Milton Keynes Dons,4,1,25,8,7,5,7,3,64.9,35.1,0,90 min,ESPN
+2026-08-08,EFL Cup,Preston North End,Huddersfield Town,1,1,10,10,3,2,7,6,46,54,0,penalties,ESPN
+2026-08-08,EFL Cup,Queens Park Rangers,Millwall,1,1,11,5,3,2,6,1,56.4,43.6,0,penalties,ESPN
+2026-08-08,EFL Cup,Rotherham United,West Bromwich Albion,1,4,8,18,2,10,1,2,28.5,71.5,0,90 min,ESPN
+2026-08-08,EFL Cup,Salford City,Shrewsbury Town,1,1,21,11,5,3,8,2,71.7,28.3,0,penalties,ESPN
+2026-08-08,EFL Cup,Sheffield Wednesday,Bolton Wanderers,1,0,13,11,3,1,6,5,45.4,54.6,0,90 min,ESPN
+2026-08-08,EFL Cup,Stockport County,Doncaster Rovers,1,1,18,8,8,1,6,8,72.7,27.3,0,penalties,ESPN
+2026-08-08,EFL Cup,Stoke City,Oldham Athletic,2,0,11,9,3,4,3,3,59.4,40.6,0,90 min,ESPN
+2026-08-08,EFL Cup,Swansea City,Birmingham City,0,1,13,6,2,1,6,4,61,39,0,90 min,ESPN
+2026-08-08,EFL Cup,Watford,Crawley Town,1,0,36,9,11,3,12,1,60.9,39.1,0,90 min,ESPN
+2026-08-08,EFL Cup,West Ham United,Portsmouth,3,1,12,12,7,4,3,7,45,55,0,90 min,ESPN
+2026-08-08,Coppa Italia,Ascoli,Potenza,3,1,,,,,,,,,0,90 min,ESPN
+2026-08-08,Coppa Italia,Vicenza,Catania,1,1,,,,,,,,,0,penalties,ESPN
+2026-08-09,EFL Cup,Mansfield Town,Sheffield United,0,3,7,20,2,4,5,3,49.9,50.1,0,90 min,ESPN
+2026-08-09,Coppa Italia,Arezzo,Union Brescia,2,0,,,,,,,,,0,90 min,ESPN
+2026-08-09,Coppa Italia,Benevento,Ravenna,5,3,,,,,,,,,0,90 min,ESPN
+2026-08-10,EFL Cup,Plymouth Argyle,Exeter City,2,0,21,8,6,1,9,3,62.9,37.1,0,90 min,ESPN
+2026-08-14,Coppa Italia,Cagliari,Arezzo,1,0,15,18,3,3,3,4,42.2,57.8,0,90 min,ESPN
+2026-08-14,Coppa Italia,Fiorentina,Benevento,4,1,14,15,7,4,4,5,38.9,61.1,0,90 min,ESPN
+2026-08-14,Coppa Italia,Monza,US Avellino,3,0,22,6,5,2,5,1,56.3,43.7,0,90 min,ESPN
+2026-08-14,Coppa Italia,Parma,Catania,2,0,12,6,8,2,3,5,34.4,65.6,0,90 min,ESPN
+2026-08-15,Coppa Italia,Catanzaro,Sudtirol,2,2,13,11,4,3,0,4,54.7,45.3,0,penalties,ESPN
+2026-08-15,Coppa Italia,Torino,Carrarese,1,0,11,8,3,3,4,3,71.6,28.4,0,90 min,ESPN
+2026-08-15,Coppa Italia,Udinese,Padova,1,0,10,8,2,0,1,6,47.1,52.9,0,90 min,ESPN
+2026-08-15,Coppa Italia,Venezia,Modena,3,2,23,11,10,4,10,3,62.5,37.5,0,90 min,ESPN
+2026-08-16,Community Shield,Arsenal,Manchester City,3,0,9,12,5,5,2,4,41.3,58.7,0,90 min,ESPN
+2026-08-16,Trophee des Champions,Lens,Paris Saint-Germain,1,0,8,22,2,6,2,6,30.8,69.2,0,90 min,ESPN
+2026-08-16,Coppa Italia,Frosinone,Juve Stabia,4,1,22,17,7,7,4,2,53.6,46.4,0,90 min,ESPN
+2026-08-16,Coppa Italia,Genoa,Ascoli,4,1,24,9,10,2,8,2,38.7,61.3,0,90 min,ESPN
+2026-08-16,Coppa Italia,Hellas Verona,Virtus Entella,2,2,15,14,4,4,6,7,54.3,45.7,0,penalties,ESPN
+2026-08-16,Coppa Italia,Lazio,Mantova,0,2,21,12,3,7,7,3,70,30,0,90 min,ESPN
+2026-08-17,Coppa Italia,Cremonese,Sampdoria,2,0,7,6,3,3,2,4,51.3,48.7,0,90 min,ESPN
+2026-08-17,Coppa Italia,Palermo,Lecce,2,0,12,18,5,4,2,8,45.4,54.6,0,90 min,ESPN
+2026-08-17,Coppa Italia,Pisa,Empoli,1,1,13,8,5,3,4,4,59.2,40.8,0,penalties,ESPN
+2026-08-17,Coppa Italia,Sassuolo,Cesena,3,0,18,9,8,5,4,5,57.5,42.5,0,90 min,ESPN
+2026-08-21,DFB-Pokal,Hansa Rostock,VfB Stuttgart,0,4,9,21,6,8,4,8,24.7,75.3,0,90 min,ESPN
+2026-08-21,DFB-Pokal,Preußen Münster,Karlsruher SC,1,2,8,15,3,6,3,8,44.2,55.8,0,90 min,ESPN
+2026-08-21,DFB-Pokal,SC St. Tönis,Eintracht Frankfurt,0,11,3,29,0,19,2,8,25.4,74.6,0,90 min,ESPN
+2026-08-21,DFB-Pokal,SV Waldhof Mannheim,Kaiserslautern,0,1,18,22,5,5,5,15,46.8,53.2,0,extra time,ESPN
+2026-08-22,DFB-Pokal,Eintracht Trier,RB Leipzig,0,6,7,28,2,11,2,11,28.4,71.6,0,90 min,ESPN
+2026-08-22,DFB-Pokal,Energie Cottbus,FC Augsburg,0,2,21,20,6,7,8,6,60.3,39.7,0,90 min,ESPN
+2026-08-22,DFB-Pokal,FC Erzgebirge Aue,TSG Hoffenheim,0,4,5,28,1,12,2,15,34.8,65.2,0,90 min,ESPN
+2026-08-22,DFB-Pokal,Hemelingen,Hannover 96,1,9,7,48,1,24,0,14,28.3,71.7,0,90 min,ESPN
+2026-08-22,DFB-Pokal,Lüneburger SK Hansa,Werder Bremen,0,3,2,24,0,8,1,10,28.4,71.6,0,90 min,ESPN
+2026-08-22,DFB-Pokal,MSV Duisburg,SV Elversberg,1,3,13,15,3,6,3,3,39.1,60.9,0,90 min,ESPN
+2026-08-22,DFB-Pokal,SG Sonnenhof Großaspch,Arminia Bielefeld,2,2,21,13,7,5,8,7,52.9,47.1,0,penalties,ESPN
+2026-08-22,DFB-Pokal,SV Wehen Wiesbaden,Bayer Leverkusen,0,4,7,19,1,8,4,3,28.9,71.1,0,90 min,ESPN
+2026-08-22,DFB-Pokal,Saarbrücken,Hertha Berlin,1,1,7,33,2,9,5,11,37.4,62.6,0,penalties,ESPN
+2026-08-22,DFB-Pokal,TSV 1860 Munich,Holstein Kiel,0,2,10,15,3,4,6,5,39.4,60.6,0,90 min,ESPN
+2026-08-22,DFB-Pokal,Viktoria Köln,1. FC Nürnberg,1,1,21,11,6,5,8,7,45.8,54.2,0,penalties,ESPN
+2026-08-22,German Super Cup,Borussia Dortmund,Bayern Munich,1,2,8,21,3,10,7,6,38.8,61.2,0,90 min,ESPN
+2026-08-23,DFB-Pokal,1. FC Phönix Lübeck,SC Paderborn 07,2,4,15,24,8,10,8,9,36.4,63.6,0,90 min,ESPN
+2026-08-23,DFB-Pokal,Bahlinger SC 1929,1. FC Magdeburg,0,4,7,18,2,9,2,4,37.2,62.8,0,90 min,ESPN
+2026-08-23,DFB-Pokal,FC Carl Zeiss Jena,SV Darmstadt 98,1,2,10,13,5,5,5,5,47.3,52.7,0,90 min,ESPN
+2026-08-23,DFB-Pokal,Fortuna Düsseldorf,SC Freiburg,1,5,5,17,2,10,3,9,44.5,55.5,0,90 min,ESPN
+2026-08-23,DFB-Pokal,Rot-Weiss Essen,St. Pauli,2,0,19,7,7,2,7,1,39.2,60.8,0,90 min,ESPN
+2026-08-23,DFB-Pokal,SSV Jeddeloh II,1. FC Heidenheim 1846,5,2,9,26,5,8,2,11,28,72,0,90 min,ESPN
+2026-08-23,DFB-Pokal,Schott,Borussia Mönchengladbach,0,5,4,30,1,13,1,8,22.4,77.6,0,90 min,ESPN
+2026-08-23,DFB-Pokal,SpVgg Greuther Fürth,VfL Bochum,1,2,22,6,4,3,11,1,64.7,35.3,0,90 min,ESPN
+2026-08-23,DFB-Pokal,TSV Eintracht Braunschweig,1. FC Union Berlin,2,4,16,17,6,10,7,9,63,37,0,90 min,ESPN
+2026-08-23,DFB-Pokal,VFB Krieschow,Mainz,0,9,10,30,2,12,3,9,29,71,0,90 min,ESPN
+2026-08-23,DFB-Pokal,Westfalia Rhynern,Dynamo Dresden,0,6,3,19,1,8,1,11,27.3,72.7,0,90 min,ESPN
+2026-08-24,DFB-Pokal,Hallescher FC,Schalke 04,2,5,10,26,5,12,3,9,25.8,74.2,0,extra time,ESPN
+2026-08-24,DFB-Pokal,SC Verl 1924,Hamburg SV,0,3,13,10,4,6,2,1,57,43,0,90 min,ESPN
+2026-08-24,DFB-Pokal,VSG Altglienicke,VfL Wolfsburg,3,3,9,32,5,16,3,13,24,76,0,penalties,ESPN
+2026-08-24,DFB-Pokal,Würzburger Kickers,FC Cologne,1,2,10,14,2,6,5,5,35.3,64.7,0,90 min,ESPN
+2026-08-25,EFL Cup,Barnsley,Crewe Alexandra,3,2,30,16,8,9,20,7,66.3,33.7,0,90 min,ESPN
+2026-08-25,EFL Cup,Birmingham City,Brentford,1,6,8,18,2,8,4,7,31.5,68.5,0,90 min,ESPN
+2026-08-25,EFL Cup,Blackburn Rovers,Sheffield United,1,2,9,16,5,5,6,4,49.1,50.9,0,90 min,ESPN
+2026-08-25,EFL Cup,Blackpool,Lincoln City,1,4,8,14,3,9,1,1,38.2,61.8,0,90 min,ESPN
+2026-08-25,EFL Cup,Cambridge United,Millwall,0,1,9,10,1,4,4,1,43.6,56.4,0,90 min,ESPN
+2026-08-25,EFL Cup,Cardiff City,Norwich City,1,2,11,12,3,3,5,3,65.5,34.5,0,90 min,ESPN
+2026-08-25,EFL Cup,Doncaster Rovers,Middlesbrough,1,3,12,24,5,8,1,7,34,66,0,90 min,ESPN
+2026-08-25,EFL Cup,Fleetwood Town,Shrewsbury Town,4,0,8,11,3,4,3,7,44.6,55.4,0,90 min,ESPN
+2026-08-25,EFL Cup,Ipswich Town,Leicester City,3,1,15,22,9,9,5,3,42.7,57.3,0,90 min,ESPN
+2026-08-25,EFL Cup,Nottingham Forest,Leeds United,0,2,8,13,3,5,3,2,50.3,49.7,0,90 min,ESPN
+2026-08-25,EFL Cup,Plymouth Argyle,Coventry City,2,4,11,12,5,5,3,3,34.3,65.7,0,90 min,ESPN
+2026-08-25,EFL Cup,Sheffield Wednesday,Wolverhampton Wanderers,0,2,11,13,3,3,2,6,48.2,51.8,0,90 min,ESPN
+2026-08-25,EFL Cup,Southampton,West Ham United,1,4,12,18,5,8,2,5,57.7,42.3,0,90 min,ESPN
+2026-08-25,EFL Cup,Stevenage,Reading,0,3,13,10,3,5,5,5,57.1,42.9,0,90 min,ESPN
+2026-08-25,EFL Cup,Stoke City,Hull City,1,1,10,18,4,6,1,4,44.4,55.6,0,penalties,ESPN
+2026-08-25,EFL Cup,Walsall,Leyton Orient,0,0,13,20,4,5,2,8,39.6,60.4,0,penalties,ESPN
+2026-08-25,EFL Cup,Watford,Peterborough United,1,5,17,19,5,10,2,2,63.3,36.7,0,90 min,ESPN
+2026-08-26,EFL Cup,Bradford City,Burnley,0,0,16,23,4,6,5,15,32.2,67.8,0,penalties,ESPN
+2026-08-26,EFL Cup,Newcastle United,West Bromwich Albion,3,2,16,12,7,3,6,2,56.7,43.3,0,90 min,ESPN
+2026-08-26,EFL Cup,Preston North End,Everton,0,4,5,29,1,10,3,5,32.4,67.6,0,90 min,ESPN
+2026-08-26,EFL Cup,Tottenham Hotspur,Charlton Athletic,5,1,20,6,11,4,11,6,72.6,27.4,0,90 min,ESPN
+2026-08-27,EFL Cup,Chelsea,Luton Town,2,0,26,7,7,1,9,3,65.7,34.3,0,90 min,ESPN
+2026-08-27,EFL Cup,Fulham,AFC Wimbledon,3,0,29,5,8,2,10,4,79.3,20.7,0,90 min,ESPN
+2026-08-28,Taca de Portugal,Beira Mar,União Lamas,3,3,,,,,,,,,0,90 min,ESPN
+2026-08-29,Taca de Portugal,Clube Olimpico do Montijo,Atlético CP,0,4,,,,,,,,,0,90 min,ESPN
+2026-08-29,Taca de Portugal,Fatima,Benfica e Castelo Branco,3,1,,,,,,,,,0,90 min,ESPN
+2026-08-29,Taca de Portugal,Malveira,Mafra,2,3,,,,,,,,,0,extra time,ESPN
+2026-08-29,Taca de Portugal,Oliveirense,Penalva Castelo,4,0,,,,,,,,,0,90 min,ESPN
+2026-08-29,Taca de Portugal,Paços de Ferreira,Fafe,0,1,,,,,,,,,0,90 min,ESPN
+2026-08-29,Taca de Portugal,Serpa,Clube Recreativo O Grandolense,2,0,,,,,,,,,0,90 min,ESPN
+2026-08-29,Taca de Portugal,Varzim,Trofense,5,1,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,AC Fundao,Guarda,0,6,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,AD Cultura Correlha,Limianos,1,4,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,AD Fazendense,CCRD Mocarriense,1,0,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,AD Fornos Algodres,Os Marialvas,0,4,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,AD Macao,CF OS Gavionesnses,5,0,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,AD Nogueirense,Associacao Naval 1893,1,3,,,,,,,,,0,extra time,ESPN
+2026-08-30,Taca de Portugal,Alcains,Sertanense,1,0,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,Barreiro SC,Madalena,2,5,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,CD Cinfães,Espinho,1,0,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,CD Portalegrense 1925,Santo Antonio,0,3,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,CF Benfica,Viana Alentejo,3,0,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,Castrense,Louletano,0,1,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,Celoricense,Pevidém,1,0,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,Ermesinde,Paredes,1,3,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,FC Caldas,Sintrense,1,3,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,FC Maia Lidador,Vila Meã,0,0,,,,,,,,,0,penalties,ESPN
+2026-08-30,Taca de Portugal,Ferreiras,Aljustrelense,0,3,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,Florgrade,São João de Ver,0,0,,,,,,,,,0,penalties,ESPN
+2026-08-30,Taca de Portugal,Lusitano Évora 1911,Os Belenenses,1,2,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,Machico,Camacha,2,2,,,,,,,,,0,penalties,ESPN
+2026-08-30,Taca de Portugal,Merelinense,Atlético dos Arcos,2,0,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,Messejanense,Portel,0,8,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,Montalegre,Ponte Barca,0,0,,,,,,,,,0,penalties,ESPN
+2026-08-30,Taca de Portugal,Nazarenos,Vitoria Sernache,0,3,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,Oliveira Hospital,Sourense,1,0,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,Rebordelo,Bragança,0,4,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,Rebordosa,Alpendorada,2,2,,,,,,,,,0,penalties,ESPN
+2026-08-30,Taca de Portugal,Regua,AD Marco 09,0,1,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,SC Maria da Fonte,União Nogueirense,1,0,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,Sacavenense,Angrense,5,0,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,Salgueiros,Sousense,2,1,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,Sanjoanense,CD de Pacos de Brandao,3,0,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,Sociedade União 1º Dezembr,Real Sport Clube,0,1,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,Sporting da Covilhã,Mortágua,0,0,,,,,,,,,0,penalties,ESPN
+2026-08-30,Taca de Portugal,Uniao Montemor,Juventude de Evora,1,4,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,Uniao da Serra,Pombal,5,0,,,,,,,,,0,90 min,ESPN
+2026-08-30,Taca de Portugal,Vianense,Minas de Argozelo,8,0,,,,,,,,,0,90 min,ESPN
+2026-09-01,DFB-Pokal,HEBC Hamburg,Borussia Dortmund,0,5,2,36,1,12,2,17,22.9,77.1,0,90 min,ESPN
+2026-09-01,Coppa Italia,Parma,Cremonese,0,2,9,13,2,6,10,10,49.1,50.9,0,90 min,ESPN
+2026-09-01,Coppa Italia,Torino,Monza,0,1,16,19,0,8,8,8,54.1,45.9,0,90 min,ESPN
+2026-09-01,KNVB Beker,ADO '20,Excelsior Maassluis,1,1,,,,,,,,,0,penalties,ESPN
+2026-09-01,KNVB Beker,AFC '34,VV Scherpenzeel,4,1,,,,,,,,,0,90 min,ESPN
+2026-09-01,KNVB Beker,Achilles Veen,SV Poortugaal,4,2,,,,,,,,,0,90 min,ESPN
+2026-09-01,KNVB Beker,Be Quick 1887,AFC,0,2,,,,,,,,,0,90 min,ESPN
+2026-09-01,KNVB Beker,Elinkwijk,Eemdijk,0,3,,,,,,,,,0,90 min,ESPN
+2026-09-01,KNVB Beker,HZVV,LAC Frisia 1883,0,4,,,,,,,,,0,90 min,ESPN
+2026-09-01,KNVB Beker,Harkemase Boys,Excelsior '31,0,1,,,,,,,,,0,90 min,ESPN
+2026-09-01,KNVB Beker,Longa '30,Koninklijke HFC,0,4,,,,,,,,,0,90 min,ESPN
+2026-09-01,KNVB Beker,NSVV Numansdorp,Kloetinge,2,4,,,,,,,,,0,90 min,ESPN
+2026-09-01,KNVB Beker,SC Genemuiden,FC Lisse,2,1,,,,,,,,,0,90 min,ESPN
+2026-09-01,KNVB Beker,Sportlust '46,SV Blauw Geel '38,3,1,,,,,,,,,0,90 min,ESPN
+2026-09-01,KNVB Beker,TEC VV,VV Almkerk,4,2,,,,,,,,,0,90 min,ESPN
+2026-09-02,DFB-Pokal,VfL Osnabruck,Bayern Munich,1,4,5,22,2,9,0,8,32.8,67.2,0,90 min,ESPN
+2026-09-02,Coppa Italia,Sassuolo,Frosinone,1,1,7,15,3,7,6,5,47.5,52.5,0,penalties,ESPN
+2026-09-02,Coppa Italia,Udinese,Venezia,2,1,16,11,8,4,8,2,35.2,64.8,0,90 min,ESPN
+2026-09-02,KNVB Beker,ACV,RKVV Westlandia,6,1,,,,,,,,,0,90 min,ESPN
+2026-09-02,KNVB Beker,ATC '65,DVS '33 Ermelo,1,2,,,,,,,,,0,90 min,ESPN
+2026-09-02,KNVB Beker,Dongen,JOS Watergraafsmeer,2,4,,,,,,,,,0,90 min,ESPN
+2026-09-02,KNVB Beker,FC 's-Gravenzande,Gemert,0,2,,,,,,,,,0,90 min,ESPN
+2026-09-02,KNVB Beker,FC Rijnvogels,Bennekom,5,0,,,,,,,,,0,90 min,ESPN
+2026-09-02,KNVB Beker,FC Surhústerf,DOVO,1,2,,,,,,,,,0,90 min,ESPN
+2026-09-02,KNVB Beker,GSV '28,RBC Roosendaal,0,4,,,,,,,,,0,90 min,ESPN
+2026-09-02,KNVB Beker,HVV Hollandia,RKSV Halsteren,2,2,,,,,,,,,0,penalties,ESPN
+2026-09-02,KNVB Beker,Hoogeveen,Sport Vereniging Zwaluwen Wierden,2,2,,,,,,,,,0,penalties,ESPN
+2026-09-02,KNVB Beker,Purmersteijn,RKVV Zwalu VFC,4,3,,,,,,,,,0,90 min,ESPN
+2026-09-02,KNVB Beker,RKSV Groene Ster,Heerjansdam,2,1,,,,,,,,,0,90 min,ESPN
+2026-09-02,KNVB Beker,RKSV Mierlo-Hout,Germania,2,2,,,,,,,,,0,penalties,ESPN
+2026-09-02,KNVB Beker,RKSV Spartaan'20,UDI 19,0,5,,,,,,,,,0,90 min,ESPN
+2026-09-02,KNVB Beker,SV Lierop,Zwaluwen '30,0,7,,,,,,,,,0,90 min,ESPN
+2026-09-02,KNVB Beker,Sparta Nijkerk,SV Venray,2,0,,,,,,,,,0,90 min,ESPN
+2026-09-02,KNVB Beker,Tot Ons Genoegen Berkel,VV Katwijk,3,2,,,,,,,,,0,extra time,ESPN
+2026-09-02,KNVB Beker,USV Hercules,EVV Echt,1,3,,,,,,,,,0,90 min,ESPN
+2026-09-02,KNVB Beker,VV Goes,Noordwijk,0,1,,,,,,,,,0,90 min,ESPN
+2026-09-02,KNVB Beker,VV Staphorst,UNA,2,2,,,,,,,,,0,penalties,ESPN
+2026-09-02,KNVB Beker,VVSB,Ajax Amateurs,2,0,,,,,,,,,0,90 min,ESPN
+2026-09-03,Coppa Italia,Cagliari,Hellas Verona,1,2,14,9,4,5,6,2,60.7,39.3,0,90 min,ESPN
+2026-09-03,Coppa Italia,Palermo,Mantova,5,2,13,13,9,8,3,2,43.3,56.7,0,90 min,ESPN
+2026-09-06,Taca de Portugal,Alcochetense,Fayal Sport Club,8,0,,,,,,,,,0,90 min,ESPN
+2026-09-06,Taca de Portugal,O Elvas,Sao Roque,9,0,,,,,,,,,0,90 min,ESPN
+2026-09-08,EFL Cup,AFC Bournemouth,Lincoln City,4,0,36,2,8,1,10,0,67.9,32.1,0,90 min,ESPN
+2026-09-08,EFL Cup,Crystal Palace,Middlesbrough,3,0,8,16,5,4,1,6,40.7,59.3,0,90 min,ESPN
+2026-09-08,EFL Cup,Leyton Orient,Bradford City,1,3,16,17,4,9,8,12,52.2,47.8,0,90 min,ESPN
+2026-09-08,EFL Cup,Millwall,Newcastle United,0,1,9,25,2,6,1,15,37.3,62.7,0,90 min,ESPN
+2026-09-08,EFL Cup,Sunderland,Hull City,1,0,14,7,4,1,7,12,50.9,49.1,0,90 min,ESPN
+2026-09-09,EFL Cup,Chelsea,Leeds United,6,3,16,18,8,6,3,5,49.3,50.7,0,90 min,ESPN
+2026-09-15,EFL Cup,Ipswich Town,Arsenal,2,4,8,12,3,6,3,2,40.9,59.1,0,90 min,ESPN
+2026-09-15,EFL Cup,Liverpool,Tottenham Hotspur,3,1,12,17,5,6,5,9,43.6,56.4,0,90 min,ESPN
+2026-09-15,EFL Cup,Peterborough United,Barnsley,3,3,17,28,9,15,7,1,52.7,47.3,0,penalties,ESPN
+2026-09-15,EFL Cup,Reading,Brentford,1,2,17,24,3,8,5,7,29.1,70.9,0,90 min,ESPN
+2026-09-15,EFL Cup,West Ham United,Fulham,2,3,11,12,3,6,5,4,38.3,61.7,0,90 min,ESPN
+2026-09-15,Coppa Italia,Fiorentina,Pisa,3,0,13,6,7,0,3,0,53.2,46.8,0,90 min,ESPN
+2026-09-15,Coppa Italia,Genoa,Sudtirol,1,0,27,5,6,2,10,3,53,47,0,90 min,ESPN
+2026-09-16,EFL Cup,Coventry City,Aston Villa,1,3,15,18,5,9,2,9,42.8,57.2,0,90 min,ESPN
+2026-09-16,EFL Cup,Everton,Wolverhampton Wanderers,1,0,16,6,6,2,6,2,62.4,37.6,0,90 min,ESPN
+2026-09-16,EFL Cup,Fleetwood Town,Sheffield United,1,0,11,10,5,4,4,5,34.2,65.8,0,90 min,ESPN
+2026-09-16,EFL Cup,Manchester United,Brighton & Hove Albion,2,3,12,18,4,5,4,3,49.6,50.4,0,90 min,ESPN
+2026-09-17,EFL Cup,Manchester City,Norwich City,5,0,14,4,6,0,2,3,65.9,34.1,0,90 min,ESPN
+2026-09-18,Taca de Portugal,Real Sport Clube,Académica de Coimbra,1,4,,,,,,,,,0,90 min,ESPN
+2026-09-19,Taca de Portugal,ACDR Lamelas,Santo Antonio,4,1,,,,,,,,,0,90 min,ESPN
+2026-09-19,Taca de Portugal,Associacao Naval 1893,Felgueiras 1932,0,2,,,,,,,,,0,90 min,ESPN
+2026-09-19,Taca de Portugal,Atlético CP,Lagoa,4,1,,,,,,,,,0,90 min,ESPN
+2026-09-19,Taca de Portugal,Beira Mar,Os Belenenses,0,2,,,,,,,,,0,90 min,ESPN
+2026-09-19,Taca de Portugal,Castro Daire,Portimonense,0,1,,,,,,,,,0,90 min,ESPN
+2026-09-19,Taca de Portugal,Imortal,Tondela,1,5,,,,,,,,,0,90 min,ESPN
+2026-09-19,Taca de Portugal,Mafra,Tirsense,2,2,,,,,,,,,0,penalties,ESPN
+2026-09-19,Taca de Portugal,O Elvas,Uniao Leiria,0,2,,,,,,,,,0,90 min,ESPN
+2026-09-19,Taca de Portugal,Oliveirense,FC Penafiel,1,2,,,,,,,,,0,90 min,ESPN
+2026-09-19,Taca de Portugal,Salgueiros,Feirense,1,0,,,,,,,,,0,90 min,ESPN
+2026-09-19,Taca de Portugal,Vitoria Sernache,Varzim,2,1,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,AD Fazendense,Ginásio Figueirense,6,1,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,AD Marco 09,FC Maia Lidador,1,0,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,AD Ovarense,Os Marialvas,0,1,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,Académica Calheta,Vianense,1,3,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,Alcains,Vitoria Setubal,0,2,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,Alcochetense,CF Benfica,2,0,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,Alpendorada,AD Macao,3,0,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,Amora,Uniao da Serra,3,4,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,Ançã,Sanjoanense,1,4,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,Bombarralense,Vizela,0,1,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,Bragança,Celoricense,6,1,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,CD Cinfães,Leixoes,0,4,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,Fafe,Juventude Lajense,4,0,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,Fatima,Vinhais,4,1,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,Guarda,GD Chaves,2,3,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,Limianos,Aljustrelense,3,0,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,Madalena,Lusitania,1,3,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,Mortágua,Leca,0,2,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,Olhanense,Portel,1,0,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,Oliveira Hospital,Juventude de Evora,3,2,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,Paredes,SC Maria da Fonte,5,1,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,Ponte Barca,Amarante,0,2,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,Sacavenense,SC Farense,0,1,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,Serpa,Louletano,1,2,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,Sintrense,AVS,0,2,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,União Santarém,Merelinense,5,0,,,,,,,,,0,90 min,ESPN
+2026-09-20,Taca de Portugal,Vila Pouca,Brito,0,5,,,,,,,,,0,90 min,ESPN
+2026-09-22,KNVB Beker,ACV,Hoogeveen,2,1,,,,,,,,,0,90 min,ESPN
+2026-09-22,KNVB Beker,EVV Echt,RKSV Halsteren,3,1,,,,,,,,,0,90 min,ESPN
+2026-09-22,KNVB Beker,Eemdijk,RBC Roosendaal,2,1,,,,,,,,,0,90 min,ESPN
+2026-09-22,KNVB Beker,Excelsior '31,AFC '34,4,3,,,,,,,,,0,90 min,ESPN
+2026-09-22,KNVB Beker,FC Rijnvogels,VVSB,0,1,,,,,,,,,0,90 min,ESPN
+2026-09-22,KNVB Beker,GVVV,DVS '33 Ermelo,4,0,,,,,,,,,0,90 min,ESPN
+2026-09-22,KNVB Beker,HHC Hardenberg,BVV Barendrecht,0,1,,,,,,,,,0,90 min,ESPN
+2026-09-22,KNVB Beker,Kloetinge,Achilles Veen,8,0,,,,,,,,,0,90 min,ESPN
+2026-09-22,KNVB Beker,Koninklijke HFC,DOVO,3,1,,,,,,,,,0,extra time,ESPN
+2026-09-22,KNVB Beker,Noordwijk,LAC Frisia 1883,1,0,,,,,,,,,0,90 min,ESPN
+2026-09-22,KNVB Beker,RKAV Volendam,Spakenburg,2,2,,,,,,,,,0,penalties,ESPN
+2026-09-22,KNVB Beker,RKSV Groene Ster,AFC,1,6,,,,,,,,,0,90 min,ESPN
+2026-09-22,KNVB Beker,Sportlust '46,Excelsior Maassluis,0,2,,,,,,,,,0,90 min,ESPN
+2026-09-22,KNVB Beker,VV Staphorst,SC Genemuiden,2,3,,,,,,,,,0,90 min,ESPN
+2026-09-23,KNVB Beker,Germania,Kozakken Boys,1,5,,,,,,,,,0,90 min,ESPN
+2026-09-23,KNVB Beker,IJsselmeervogels,Gemert,0,3,,,,,,,,,0,90 min,ESPN
+2026-09-23,KNVB Beker,JOS Watergraafsmeer,TEC VV,4,4,,,,,,,,,0,penalties,ESPN
+2026-09-23,KNVB Beker,Sparta Nijkerk,UDI 19,3,1,,,,,,,,,0,90 min,ESPN
+2026-09-23,KNVB Beker,Tot Ons Genoegen Berkel,ROHDA Raalte,4,6,,,,,,,,,0,90 min,ESPN
+2026-09-23,KNVB Beker,Zwaluwen '30,Purmersteijn,0,1,,,,,,,,,0,90 min,ESPN
+2026-09-26,Copa del Rey,Anaitasuna,CD Tedeón,5,0,,,,,,,,,0,90 min,ESPN
+2026-09-26,Copa del Rey,Atlético Calatayud,CD Baztán,2,0,,,,,,,,,0,90 min,ESPN
+2026-09-26,Copa del Rey,Atlético Pinatarense,Atlético Melilla,8,0,,,,,,,,,0,90 min,ESPN
+2026-09-26,Copa del Rey,Ribadesella,SD Noja,1,0,,,,,,,,,0,90 min,ESPN
+2026-09-26,Copa del Rey,UB Lebrijana,Ceuta 6 de Junio,5,0,,,,,,,,,0,90 min,ESPN
+2026-09-27,Copa del Rey,Auriense Cented Academy,CD San José,2,0,,,,,,,,,0,90 min,ESPN
+2026-09-27,Copa del Rey,CF San Rafael,AE Prat,1,5,,,,,,,,,0,90 min,ESPN
+2026-09-27,Copa del Rey,CP Talayuela,Sporting de Alcázar,1,2,,,,,,,,,0,90 min,ESPN
+2026-09-27,Copa del Rey,Maracena,Tavernes de la Valldigna,1,1,,,,,,,,,0,90 min,ESPN
+2026-09-27,Copa del Rey,Sporting Hortaleza,Atlético Unión Güímar,1,0,,,,,,,,,0,90 min,ESPN
+2026-09-27,Taca de Portugal,Camacha,Florgrade,0,1,,,,,,,,,0,90 min,ESPN
+2026-10-03,Copa del Rey,CD Baztán,Atlético Calatayud,1,2,,,,,,,,,0,90 min,ESPN
+2026-10-03,Copa del Rey,CD Tedeón,Anaitasuna,2,5,,,,,,,,,0,90 min,ESPN
+2026-10-03,Copa del Rey,Ceuta 6 de Junio,UB Lebrijana,1,2,,,,,,,,,0,90 min,ESPN
+2026-10-04,Copa del Rey,Atlético Melilla,Atlético Pinatarense,0,3,,,,,,,,,0,90 min,ESPN
+2026-10-04,Copa del Rey,CD San José,Auriense Cented Academy,1,0,,,,,,,,,0,90 min,ESPN
+2026-10-04,Copa del Rey,SD Noja,Ribadesella,1,1,,,,,,,,,0,90 min,ESPN
+2026-10-04,Copa del Rey,Sporting de Alcázar,CP Talayuela,1,0,,,,,,,,,0,90 min,ESPN
+2026-10-04,Copa del Rey,Tavernes de la Valldigna,Maracena,0,0,,,,,,,,,0,penalties,ESPN
+2026-10-11,Copa del Rey,AE Prat,CF San Rafael,5,0,,,,,,,,,0,90 min,ESPN
+2026-10-11,Copa del Rey,Atlético Unión Güímar,Sporting Hortaleza,3,3,,,,,,,,,0,extra time,ESPN
+2026-10-14,Taca de Portugal,União Santarém,Gil Vicente,2,3,,,,,,,,,0,extra time,ESPN
+2026-10-16,Taca de Portugal,GD Chaves,Os Marialvas,2,1,,,,,,,,,0,90 min,ESPN
+2026-10-17,Taca de Portugal,ACDR Lamelas,Vitória de Guimaraes,0,1,,,,,,,,,0,90 min,ESPN
+2026-10-17,Taca de Portugal,AD Fazendense,Estrela,1,2,,,,,,,,,0,90 min,ESPN
+2026-10-17,Taca de Portugal,AVS,Moreirense,1,0,,,,,,,,,0,90 min,ESPN
+2026-10-17,Taca de Portugal,Académica de Coimbra,Amarante,3,2,,,,,,,,,0,90 min,ESPN
+2026-10-17,Taca de Portugal,Atlético CP,Vizela,1,0,,,,,,,,,0,90 min,ESPN
+2026-10-17,Taca de Portugal,FC Penafiel,Leca,0,1,,,,,,,,,0,90 min,ESPN
+2026-10-17,Taca de Portugal,Florgrade,Portimonense,1,2,,,,,,,,,0,90 min,ESPN
+2026-10-17,Taca de Portugal,Louletano,Rio Ave,0,1,,,,,,,,,0,90 min,ESPN
+2026-10-17,Taca de Portugal,SC Farense,AD Marco 09,3,0,,,,,,,,,0,90 min,ESPN
+2026-10-17,Taca de Portugal,Sanjoanense,C.D. Nacional,1,0,,,,,,,,,0,90 min,ESPN
+2026-10-17,Taca de Portugal,Uniao Leiria,Bragança,2,1,,,,,,,,,0,90 min,ESPN
+2026-10-17,Taca de Portugal,Vianense,Leixoes,1,0,,,,,,,,,0,90 min,ESPN
+2026-10-18,Taca de Portugal,Alcochetense,Maritimo,1,2,,,,,,,,,0,90 min,ESPN
+2026-10-18,Taca de Portugal,Alpendorada,Casa Pia,0,1,,,,,,,,,0,90 min,ESPN
+2026-10-18,Taca de Portugal,Brito,Vitoria Sernache,0,1,,,,,,,,,0,90 min,ESPN
+2026-10-18,Taca de Portugal,Fatima,Académico de Viseu,1,0,,,,,,,,,0,90 min,ESPN
+2026-10-18,Taca de Portugal,Felgueiras 1932,Fafe,1,0,,,,,,,,,0,90 min,ESPN
+2026-10-18,Taca de Portugal,Lusitania,Limianos,2,1,,,,,,,,,0,90 min,ESPN
+2026-10-18,Taca de Portugal,Mafra,Santa Clara,3,2,,,,,,,,,0,extra time,ESPN
+2026-10-18,Taca de Portugal,Olhanense,Oliveira Hospital,1,1,,,,,,,,,0,penalties,ESPN
+2026-10-18,Taca de Portugal,Os Belenenses,Arouca,3,4,,,,,,,,,0,extra time,ESPN
+2026-10-18,Taca de Portugal,Paredes,FC Famalicao,1,0,,,,,,,,,0,90 min,ESPN
+2026-10-18,Taca de Portugal,Salgueiros,Estoril,1,1,,,,,,,,,0,penalties,ESPN
+2026-10-18,Taca de Portugal,Tondela,Alverca,2,0,,,,,,,,,0,extra time,ESPN
+2026-10-18,Taca de Portugal,Vitoria Setubal,Uniao da Serra,1,1,,,,,,,,,0,penalties,ESPN
+2026-10-27,EFL Cup,Bradford City,Peterborough United,2,0,15,16,8,3,8,6,50,50,0,90 min,ESPN
+2026-10-27,EFL Cup,Fleetwood Town,Arsenal,1,1,3,26,2,7,2,5,21.7,78.3,0,penalties,ESPN
+2026-10-27,Copa del Rey,Alcalá,Las Palmas,1,3,,,,,,,,,0,extra time,ESPN
+2026-10-27,Copa del Rey,Arosa,Pontevedra,2,0,,,,,,,,,0,90 min,ESPN
+2026-10-27,Copa del Rey,Atlético Paso,Córdoba,3,1,,,,,,,,,0,90 min,ESPN
+2026-10-27,Copa del Rey,Atlético Pinatarense,Elche,1,3,2,28,1,7,0,10,18.5,81.5,0,90 min,ESPN
+2026-10-27,Copa del Rey,Atlético Tordesillas,Mirandés,3,3,,,,,,,,,0,penalties,ESPN
+2026-10-27,Copa del Rey,CD Cuarte,Girona,0,2,,,,,,,,,0,90 min,ESPN
+2026-10-27,Copa del Rey,CD Tudelano,Real Zaragoza,0,4,,,,,,,,,0,90 min,ESPN
+2026-10-27,Copa del Rey,CF Calamocha,CE Europa,0,3,,,,,,,,,0,90 min,ESPN
+2026-10-27,Copa del Rey,Ciudad De Lucena,Rayo Majadahonda,0,1,,,,,,,,,0,90 min,ESPN
+2026-10-27,Copa del Rey,Don Benito,CD Extremadura,2,4,,,,,,,,,0,extra time,ESPN
+2026-10-27,Copa del Rey,Gimnastica Segoviana,Cultural Leonesa,0,1,,,,,,,,,0,90 min,ESPN
+2026-10-27,Copa del Rey,Llanera,Ponferradina,1,1,,,,,,,,,0,penalties,ESPN
+2026-10-27,Copa del Rey,Manacor,Villarreal,0,5,6,18,1,12,5,5,25.2,74.8,0,90 min,ESPN
+2026-10-27,Copa del Rey,Manresa,Sant Andreu,2,2,,,,,,,,,0,penalties,ESPN
+2026-10-27,Copa del Rey,Recreativo Huelva,Rayo Vallecano,2,3,13,35,6,8,0,15,33.4,66.6,0,extra time,ESPN
+2026-10-27,Copa del Rey,Sestao,Espanyol,4,3,17,16,9,6,7,12,38.7,61.3,0,extra time,ESPN
+2026-10-27,Copa del Rey,Sporting de Alcázar,Málaga,0,3,1,24,0,3,0,7,25.1,74.9,0,90 min,ESPN
+2026-10-27,Copa del Rey,UD Castellonense,Almería,1,2,,,,,,,,,0,extra time,ESPN
+2026-10-27,DFB-Pokal,Borussia Dortmund,Werder Bremen,3,2,12,12,4,6,4,3,56.6,43.4,0,90 min,ESPN
+2026-10-27,DFB-Pokal,Borussia Mönchengladbach,Karlsruher SC,2,0,4,15,3,4,1,6,35.9,64.1,0,90 min,ESPN
+2026-10-27,DFB-Pokal,FC Cologne,1. FC Union Berlin,5,0,14,17,8,4,3,4,54.7,45.3,0,90 min,ESPN
+2026-10-27,DFB-Pokal,Hamburg SV,Eintracht Frankfurt,1,3,15,12,6,5,5,3,47.9,52.1,0,90 min,ESPN
+2026-10-27,DFB-Pokal,Rot-Weiss Essen,RB Leipzig,1,2,9,11,1,2,5,7,37,63,0,90 min,ESPN
+2026-10-27,DFB-Pokal,SG Sonnenhof Großaspch,FC Augsburg,2,4,11,19,4,9,2,5,40,60,0,90 min,ESPN
+2026-10-27,DFB-Pokal,SV Elversberg,SV Darmstadt 98,0,2,26,7,6,2,18,2,73.8,26.2,0,90 min,ESPN
+2026-10-27,DFB-Pokal,VfL Bochum,Mainz,2,0,8,9,3,5,5,6,48.2,51.8,0,90 min,ESPN
+2026-10-27,KNVB Beker,BVV Barendrecht,RKC Waalwijk,2,2,17,20,5,7,10,7,52.3,47.7,0,penalties,ESPN
+2026-10-27,KNVB Beker,Excelsior '31,ADO Den Haag,1,1,12,38,4,7,4,18,26.8,73.2,0,penalties,ESPN
+2026-10-27,KNVB Beker,FC Eindhoven,FC Volendam,5,3,17,17,11,6,3,7,40.8,59.2,0,90 min,ESPN
+2026-10-27,KNVB Beker,Helmond Sport,Willem II,3,4,18,13,5,4,2,1,42.2,57.8,0,90 min,ESPN
+2026-10-27,KNVB Beker,Kloetinge,SC Cambuur,0,2,4,22,1,8,4,7,36,64,0,90 min,ESPN
+2026-10-27,KNVB Beker,Koninklijke HFC,Go Ahead Eagles,0,5,6,36,1,17,1,7,29.5,70.5,0,90 min,ESPN
+2026-10-27,KNVB Beker,Rijnsburgse Boys,FC Den Bosch,3,5,9,18,4,11,4,6,48.9,51.1,0,90 min,ESPN
+2026-10-27,KNVB Beker,Roda JC Kerkrade,De Graafschap,1,0,12,20,3,8,8,4,49.6,50.4,0,90 min,ESPN
+2026-10-27,KNVB Beker,Telstar,Almere City,0,2,15,11,1,4,7,5,66.7,33.3,0,90 min,ESPN
+2026-10-28,EFL Cup,AFC Bournemouth,Aston Villa,3,0,19,17,7,5,6,2,49.1,50.9,0,90 min,ESPN
+2026-10-28,EFL Cup,Fulham,Crystal Palace,0,1,14,4,4,3,9,0,74.4,25.6,0,90 min,ESPN
+2026-10-28,EFL Cup,Liverpool,Chelsea,1,1,10,11,4,4,7,5,51.7,48.3,0,penalties,ESPN
+2026-10-28,EFL Cup,Manchester City,Brighton & Hove Albion,2,2,13,17,3,6,3,7,56.6,43.4,0,penalties,ESPN
+2026-10-28,EFL Cup,Sunderland,Brentford,3,2,7,16,4,7,0,5,33.4,66.6,0,90 min,ESPN
+2026-10-28,DFB-Pokal,Bayer Leverkusen,1. FC Nürnberg,5,2,25,5,10,3,13,3,59.8,40.2,0,90 min,ESPN
+2026-10-28,DFB-Pokal,Bayern Munich,1. FC Magdeburg,6,1,19,9,8,2,6,0,63.3,36.7,0,90 min,ESPN
+2026-10-28,DFB-Pokal,Dynamo Dresden,Schalke 04,2,0,10,8,2,4,2,4,52.5,47.5,0,90 min,ESPN
+2026-10-28,DFB-Pokal,Hannover 96,Kaiserslautern,0,2,24,5,8,3,15,3,51.7,48.3,0,90 min,ESPN
+2026-10-28,DFB-Pokal,Holstein Kiel,TSG Hoffenheim,1,1,16,13,5,4,6,10,44.3,55.7,0,penalties,ESPN
+2026-10-28,DFB-Pokal,SC Freiburg,VfL Wolfsburg,3,2,17,6,3,2,7,2,60.8,39.2,0,90 min,ESPN
+2026-10-28,DFB-Pokal,SC Paderborn 07,VfB Stuttgart,0,1,17,19,5,5,4,6,36.7,63.3,0,90 min,ESPN
+2026-10-28,DFB-Pokal,SSV Jeddeloh II,Hertha Berlin,0,2,6,33,0,4,1,14,30.3,69.7,0,90 min,ESPN
+2026-10-28,KNVB Beker,Excelsior Maassluis,Heerenveen,0,2,8,13,2,7,4,3,26.6,73.4,0,90 min,ESPN
+2026-10-28,KNVB Beker,JOS Watergraafsmeer,NAC Breda,1,3,6,20,3,11,6,5,37.9,62.1,0,90 min,ESPN
+2026-10-28,KNVB Beker,MVV Maastricht,Excelsior,0,3,16,9,6,6,6,1,59.3,40.7,0,90 min,ESPN
+2026-10-28,KNVB Beker,PEC Zwolle,TOP Oss,1,2,14,7,6,4,8,6,72.3,27.7,0,90 min,ESPN
+2026-10-28,KNVB Beker,Quick Boys,Eemdijk,4,0,24,10,13,0,9,2,70,30,0,90 min,ESPN
+2026-10-28,KNVB Beker,SC Genemuiden,FC Dordrecht,3,2,13,19,9,5,2,9,31.6,68.4,0,90 min,ESPN
+2026-10-28,KNVB Beker,Sparta Rotterdam,Fortuna Sittard,2,2,19,14,5,5,5,9,59.5,40.5,0,penalties,ESPN
+2026-10-28,KNVB Beker,VVSB,EVV Echt,4,0,20,8,7,3,8,3,55.5,44.5,0,90 min,ESPN
+2026-10-28,KNVB Beker,VVV-Venlo,Vitesse,0,2,11,14,4,4,8,4,51,49,0,90 min,ESPN
+2026-10-29,EFL Cup,Everton,Newcastle United,3,1,11,28,5,9,4,10,43.2,56.8,0,90 min,ESPN
+2026-10-29,Copa del Rey,AE Prat,Athletic Club,1,6,6,25,2,12,1,7,32.1,67.9,0,90 min,ESPN
+2026-10-29,Copa del Rey,Antequera CF,Aguilas,2,0,,,,,,,,,0,90 min,ESPN
+2026-10-29,Copa del Rey,Atlético Baleares,Eldense,0,1,,,,,,,,,0,90 min,ESPN
+2026-10-29,Copa del Rey,Atlético Calatayud,Osasuna,0,6,4,26,0,12,1,7,37.2,62.8,0,90 min,ESPN
+2026-10-29,Copa del Rey,Auriense Cented Academy,Deportivo,0,3,3,28,1,7,1,13,27.3,72.7,0,90 min,ESPN
+2026-10-29,Copa del Rey,CD Laredo,Burgos,2,4,,,,,,,,,0,90 min,ESPN
+2026-10-29,Copa del Rey,CD Varea,FC Andorra,0,3,,,,,,,,,0,90 min,ESPN
+2026-10-29,Copa del Rey,Cieza,Granada,0,3,,,,,,,,,0,90 min,ESPN
+2026-10-29,Copa del Rey,Conquense,Castellón,0,3,,,,,,,,,0,90 min,ESPN
+2026-10-29,Copa del Rey,Coruxo,Zamora CF,0,2,,,,,,,,,0,90 min,ESPN
+2026-10-29,Copa del Rey,Covadonga,Real Valladolid,0,1,,,,,,,,,0,90 min,ESPN
+2026-10-29,Copa del Rey,Gimnástica Torrelavega,UD Ourense,3,1,,,,,,,,,0,extra time,ESPN
+2026-10-29,Copa del Rey,Guijuelo,Sporting Gijón,1,3,,,,,,,,,0,90 min,ESPN
+2026-10-29,Copa del Rey,Numancia,Real Oviedo,3,3,,,,,,,,,0,penalties,ESPN
+2026-10-29,Copa del Rey,Peña Sport,Huesca,1,5,,,,,,,,,0,90 min,ESPN
+2026-10-29,Copa del Rey,Poblense,Ceuta,1,2,,,,,,,,,0,90 min,ESPN
+2026-10-29,Copa del Rey,Real Ávila,Unionistas de Salamanca,1,0,,,,,,,,,0,extra time,ESPN
+2026-10-29,Copa del Rey,Ribadesella,Racing Santander,0,2,3,29,0,7,0,9,21.1,78.9,0,90 min,ESPN
+2026-10-29,Copa del Rey,San Sebastián de los Reyes,Coria,1,2,,,,,,,,,0,extra time,ESPN
+2026-10-29,Copa del Rey,Sporting Hortaleza,Sevilla,0,3,6,30,2,8,3,9,34.9,65.1,0,90 min,ESPN
+2026-10-29,Copa del Rey,UB Lebrijana,Getafe,2,3,13,19,7,10,2,8,35.1,64.9,0,90 min,ESPN
+2026-10-29,Copa del Rey,Xerez,Cádiz,1,3,,,,,,,,,0,90 min,ESPN
+2026-10-29,KNVB Beker,ACV,AFC,1,2,12,16,4,9,5,9,43.9,56.1,0,extra time,ESPN
+2026-10-29,KNVB Beker,De Treffers,Heracles Almelo,1,0,17,18,10,3,6,10,35.6,64.4,0,90 min,ESPN
+2026-10-29,KNVB Beker,FC Groningen,FC Emmen,0,2,20,3,7,2,9,2,72.6,27.4,0,90 min,ESPN
+2026-10-29,KNVB Beker,GVVV,Noordwijk,3,0,15,8,6,1,5,4,43.1,56.9,0,90 min,ESPN
+2026-10-29,KNVB Beker,HSV Hoek,Sparta Nijkerk,4,2,25,8,9,4,8,0,58.2,41.8,0,90 min,ESPN
+2026-10-29,KNVB Beker,Kozakken Boys,FC Utrecht,0,1,18,8,3,3,7,8,48.5,51.5,0,90 min,ESPN
+2026-10-29,KNVB Beker,Purmersteijn,Gemert,2,0,16,24,8,9,4,8,43.1,56.9,0,extra time,ESPN
+2026-10-29,KNVB Beker,RKAV Volendam,ROHDA Raalte,3,0,20,6,7,1,10,3,45.1,54.9,0,90 min,ESPN
+2026-11-04,Coupe de France,Sporting Club Baie-Mahault,Siroco Les Abymes,0,1,,,,,,,,,0,90 min,ESPN
+2026-11-06,FA Cup,Bristol Rovers,Cambridge United,2,0,12,6,0,0,3,5,59,41,0,90 min,ESPN
+2026-11-06,FA Cup,Oxford City,Leicester City,2,4,11,16,5,9,3,8,26.1,73.9,0,90 min,ESPN
+2026-11-06,Coupe de France,Olympique De Cayenne,AS Etoile Matoury,1,3,,,,,,,,,0,90 min,ESPN
+2026-11-07,FA Cup,AFC Hornchurch,Blackpool,1,2,1,3,0,0,2,8,41,59,0,extra time,ESPN
+2026-11-07,FA Cup,Accrington Stanley,Wycombe Wanderers,0,2,4,5,0,0,4,7,37,63,0,90 min,ESPN
+2026-11-07,FA Cup,Altrincham,Notts County,2,2,14,26,8,10,8,11,48.3,51.7,0,penalties,ESPN
+2026-11-07,FA Cup,Barnet,Tranmere Rovers,3,0,13,10,0,0,8,4,36,64,0,90 min,ESPN
+2026-11-07,FA Cup,Barnsley,Aldershot Town,7,2,20,9,0,0,4,1,60,40,0,90 min,ESPN
+2026-11-07,FA Cup,Boreham Wood,Wigan Athletic,0,3,6,13,0,0,3,7,88,12,0,90 min,ESPN
+2026-11-07,FA Cup,Bradford City,Marine,7,0,25,3,0,0,8,3,0,0,0,90 min,ESPN
+2026-11-07,FA Cup,Bromley,Rotherham United,0,2,13,11,0,0,6,2,62,38,0,90 min,ESPN
+2026-11-07,FA Cup,Burton Albion,AFC Rushden & Diamonds,4,0,14,6,0,0,11,3,62,38,0,90 min,ESPN
+2026-11-07,FA Cup,Carlisle United,Salford City,1,0,11,11,0,0,6,4,53,47,0,90 min,ESPN
+2026-11-07,FA Cup,Cheltenham Town,FC Halifax Town,2,0,5,8,0,0,2,2,53,47,0,90 min,ESPN
+2026-11-07,FA Cup,Chesterfield,Yeovil Town,4,3,20,6,0,0,12,2,48,52,0,90 min,ESPN
+2026-11-07,FA Cup,Colchester United,Worcester City,1,0,17,9,0,0,4,0,57,43,0,90 min,ESPN
+2026-11-07,FA Cup,Crewe Alexandra,AFC Wimbledon,2,1,7,12,0,0,3,10,58,42,0,90 min,ESPN
+2026-11-07,FA Cup,Dover Athletic,Wealdstone,2,0,11,10,0,0,1,5,33,67,0,90 min,ESPN
+2026-11-07,FA Cup,Eastleigh,Shrewsbury Town,1,2,2,9,0,0,1,3,51,49,0,90 min,ESPN
+2026-11-07,FA Cup,Fleetwood Town,Rochdale,1,2,17,9,0,0,10,2,53,47,0,extra time,ESPN
+2026-11-07,FA Cup,Gillingham,Barrow,0,1,10,10,0,0,5,7,0,0,0,90 min,ESPN
+2026-11-07,FA Cup,Guiseley,Sutton United,1,0,11,7,0,0,7,7,46,54,0,90 min,ESPN
+2026-11-07,FA Cup,Harrogate Town,AFC Fylde,1,4,,,,,,,,,0,90 min,ESPN
+2026-11-07,FA Cup,Huddersfield Town,Exeter City,1,2,17,7,0,0,11,4,47,53,0,90 min,ESPN
+2026-11-07,FA Cup,Kidderminster Harriers,Doncaster Rovers,3,0,12,11,0,0,2,4,40,60,0,90 min,ESPN
+2026-11-07,FA Cup,Leyton Orient,Harborough Town,5,1,20,7,0,0,4,8,47,53,0,90 min,ESPN
+2026-11-07,FA Cup,Luton Town,Forest Green Rovers,2,0,8,17,0,0,4,12,47,53,0,90 min,ESPN
+2026-11-07,FA Cup,Mansfield Town,Macclesfield FC,3,0,22,10,0,0,8,5,45,55,0,90 min,ESPN
+2026-11-07,FA Cup,Milton Keynes Dons,Swindon Town,2,1,10,5,0,0,3,4,54,46,0,90 min,ESPN
+2026-11-07,FA Cup,Newport County,Walsall,3,1,17,9,0,0,3,4,43,57,0,90 min,ESPN
+2026-11-07,FA Cup,Oxford United,Stevenage,0,1,8,13,0,0,9,7,61,39,0,90 min,ESPN
+2026-11-07,FA Cup,Peterborough United,Reading,0,5,11,19,3,8,1,5,42.6,57.4,0,90 min,ESPN
+2026-11-07,FA Cup,Plymouth Argyle,Alvechurch,4,0,23,,0,,6,,0,,0,90 min,ESPN
+2026-11-07,FA Cup,Port Vale,Scunthorpe United,4,2,13,8,0,0,4,3,66,34,0,90 min,ESPN
+2026-11-07,FA Cup,Salisbury FC,Sholing,6,0,,,,,,,,,0,90 min,ESPN
+2026-11-07,FA Cup,York City,Northampton Town,4,0,11,11,0,0,4,1,67,33,0,90 min,ESPN
+2026-11-08,FA Cup,Cray Wanderers,Stockport County,2,3,15,16,3,6,4,7,33.6,66.4,0,extra time,ESPN
+2026-11-08,FA Cup,Oldham Athletic,Sheffield Wednesday,2,1,13,14,5,6,2,8,29.3,70.7,0,extra time,ESPN
+2026-11-08,FA Cup,Stafford Rangers,Grimsby Town,3,3,12,29,6,10,8,9,34.4,65.6,0,penalties,ESPN
+2026-11-08,FA Cup,Wimborne Town,Crawley Town,2,0,8,12,5,2,4,4,37.8,62.2,0,90 min,ESPN
+2026-11-09,FA Cup,Plymouth Parkway,Berkhamsted,2,1,18,14,2,1,4,5,57.7,42.3,0,extra time,ESPN
+2026-11-10,Copa del Rey,Amorebieta,UD Logroñés,1,0,,,,,,,,,0,90 min,ESPN
+2026-11-10,Copa del Rey,Anaitasuna,Alavés,1,6,8,23,3,11,2,5,36.4,63.6,0,90 min,ESPN
+2026-11-10,Copa del Rey,CD Pamplona,Eibar,0,3,,,,,,,,,0,90 min,ESPN
+2026-11-10,Copa del Rey,Mijas Las Lagunas,Real Jaen CF,1,2,,,,,,,,,0,90 min,ESPN
+2026-11-10,Copa del Rey,Tavernes de la Valldigna,Valencia,0,6,4,22,1,11,3,7,31.4,68.6,0,90 min,ESPN
+2026-11-10,Copa del Rey,Trival Valderas,Leganés,0,1,,,,,,,,,0,90 min,ESPN
+2026-11-12,Copa del Rey,CD Artistico Navalcarnero,Real Betis,2,3,12,29,4,11,3,13,26.6,73.4,0,extra time,ESPN
+2026-11-12,Copa del Rey,CD Tarancon,Levante,1,2,10,27,2,6,3,14,28.1,71.9,0,extra time,ESPN
+2026-11-12,Copa del Rey,CS Puertollano,Albacete,0,3,,,,,,,,,0,90 min,ESPN
+2026-11-12,Coupe de France,Chambéry Savoie,Grenoble,0,2,,,,,,,,,0,90 min,ESPN
+2026-11-13,Copa del Rey,Salamanca UDS,Celta Vigo,0,5,3,18,1,8,2,4,45.3,54.7,0,90 min,ESPN
+2026-11-13,Coupe de France,Dijon FCO,Orléans,1,2,,,,,,,,,0,90 min,ESPN
+2026-11-13,Coupe de France,Neuvillette-Jamin,Valenciennes,2,2,,,,,,,,,0,penalties,ESPN
+2026-11-13,Coupe de France,US Saint-Philbert-de-Grand-Lieu,La Roche-sur-Yon,1,3,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Amneville,Sundhoffen,0,1,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Asptt Dijon,Selongey,0,2,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Avenir Foot Lozere,Entente Crest-Aouste,1,0,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Balagne,Montpellier,0,5,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Balma,Castanet,1,1,,,,,,,,,0,penalties,ESPN
+2026-11-14,Coupe de France,Boulazac,Anglet Genets,3,3,,,,,,,,,0,penalties,ESPN
+2026-11-14,Coupe de France,Bressuire,FC Challans,3,1,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Brive,Angouleme,0,3,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,CA Boulay,Sochaux,2,2,,,,,,,,,0,penalties,ESPN
+2026-11-14,Coupe de France,Caen,FC Chambly,2,3,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Cercle Paul Bert Brequigny Football,Montlucon Football,0,1,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Chalon-sur-Saone,Hauts Lyonnais,0,3,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Chateaubriant,Horizon Patho,5,0,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Chauny,Le Pays Du Valois,0,2,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Choisy Au Bac,Caen,0,2,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Claira / St Laurent,Puissalicon Magalas,2,2,,,,,,,,,0,penalties,ESPN
+2026-11-14,Coupe de France,Contres,ESA Linas-Montlhery,0,4,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Cournon,Chassieu Declines FC,2,2,,,,,,,,,0,penalties,ESPN
+2026-11-14,Coupe de France,Dunkerque,US Quevilly,0,3,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,ES Buxerolles,Sablé FC,0,7,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,FC Lourdes,Pau,0,4,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Firminy,Annecy,1,1,,,,,,,,,0,penalties,ESPN
+2026-11-14,Coupe de France,Fontenay Foot,Clermont Foot,0,5,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,GSI Pontivy,Rennes TA,2,2,,,,,,,,,0,penalties,ESPN
+2026-11-14,Coupe de France,Grau-Du-Roi,Riviera,2,4,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,IC Croix,ES Thaon,1,2,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Koetzingue,Biesheim,1,3,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Lannion,Guingamp,0,0,,,,,,,,,0,penalties,ESPN
+2026-11-14,Coupe de France,Le Poire SV,Vertou,2,1,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Le Puy,Diables Noirs,4,0,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Le Touquet,Avranches,2,3,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Lyon-la-Duchere,US Feurs,1,4,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Olympique des Membres de Cambrai Amerique,SC Amiens,0,3,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Pays de Saint-Omer,AF Virois,2,2,,,,,,,,,0,penalties,ESPN
+2026-11-14,Coupe de France,Pont-de-Cheruy,Bourg-Peronnas,1,5,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Racing Besancon,Am. du Personnel Municipal Metz,4,1,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Rhone Crussol Foot,Frejus,0,3,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Sag Cestas,Bayonne,0,1,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Saint Sebastien,La Baule-Le Pouliguen,0,2,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Saint-Brieuc,Rouen,0,0,,,,,,,,,0,penalties,ESPN
+2026-11-14,Coupe de France,St Andre St Macaire,Nueillaubiers,0,2,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,St-Ouen L'Aumone,Boulogne,1,0,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Stade Bordelais,Mazeres Uzos Rontignon,1,1,,,,,,,,,0,penalties,ESPN
+2026-11-14,Coupe de France,Stade Béthunois,AS Nancy Lorraine,3,3,,,,,,,,,0,penalties,ESPN
+2026-11-14,Coupe de France,Strasbourg Koenigshoffen,Oberlauterbach,1,2,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Tinteniac St Domineuc,Concarneau,1,4,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Tourcoing,Stade de Reims,0,1,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,US Cheminots Paray-Foot,Villefranche,0,3,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Versailles 78,Rodez Aveyron,3,2,,,,,,,,,0,90 min,ESPN
+2026-11-14,Coupe de France,Vesoul,FC Fleury 91,2,2,,,,,,,,,0,penalties,ESPN
+2026-11-14,Coupe de France,Vitre,Saint-Pierre Milizac,1,2,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,AS Tefana,Thionville,0,0,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,Atlas Paillade,AS Cannes,0,2,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,Chatou,Les Ulis,0,0,,,,,,,,,0,penalties,ESPN
+2026-11-15,Coupe de France,ESAP Metz,Reipertswiller,0,1,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,Massay,Montlouis,2,2,,,,,,,,,0,penalties,ESPN
+2026-11-15,Coupe de France,Montigny-Les-Metz,Pontarlier,0,5,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,Montreuil FC,Loon Plage FC,0,3,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,Neslois,Furiani-Agliani,1,4,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,Olympique Charleville Prix AM,Olympique Marcquois,2,0,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,Paris 13 Atletico,Red Star FC 93,0,2,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,Perros-Louannec,Vannes OC,0,7,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,Racing Chambery,Chamois Niortais FC,2,2,,,,,,,,,0,penalties,ESPN
+2026-11-15,Coupe de France,Riom,FC Limonest,0,4,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,Rives 82,Trelissac FC,2,1,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,Rochefort FC,Juventus Papus,2,2,,,,,,,,,0,penalties,ESPN
+2026-11-15,Coupe de France,Rumilly Vallières,Saint-Étienne,1,2,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,Saint-Die Kellermann,Metz,1,0,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,Saint-Pauloise FC,La Tamponnaise,1,2,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,Saint-Renan,Stade Laval,1,2,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,Sedan,Bourges Foot,2,0,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,Senlis,Saint-Pryvé Saint Hilaire,0,2,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,Seyssinet,Nimes,0,2,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,St Martin Tatinghem,Racing Club de France,1,2,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,Stade Castelbourgeois,Nantes,1,9,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,Stade Pontivy,Plabennec,0,0,,,,,,,,,0,penalties,ESPN
+2026-11-15,Coupe de France,Stade Sotteville,USF Fecamp,0,0,,,,,,,,,0,penalties,ESPN
+2026-11-15,Coupe de France,Talange,Baume-Les-Dames,2,0,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,Tremblay,Maisons-Alfort,2,0,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,US Marseille Endoume,SC Toulon,2,1,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,Val Yerres Crosne,Union Cosnoise,2,2,,,,,,,,,0,penalties,ESPN
+2026-11-15,Coupe de France,Vandruvre,Epinal,0,3,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,Veauche,St Paul en Jarez,1,3,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,Verson,Calais,1,5,,,,,,,,,0,90 min,ESPN
+2026-11-15,Coupe de France,Violaines,Vermelles,0,1,,,,,,,,,0,90 min,ESPN
+2026-11-18,Copa del Rey,Alcoyano,Mallorca,1,3,,,,,,,,,0,extra time,ESPN
+2026-11-18,Copa del Rey,Badajoz,Tenerife,2,5,,,,,,,,,0,90 min,ESPN
+2026-11-18,Copa del Rey,CD Minera,FC Cartagena,1,2,,,,,,,,,0,extra time,ESPN
+2026-11-18,Copa del Rey,Portugalete,Real Unión Irun,0,0,,,,,,,,,0,penalties,ESPN
+2026-11-18,Copa del Rey,Reus FC Reddis,Barakaldo,1,1,,,,,,,,,0,penalties,ESPN
+2026-11-18,Copa del Rey,Utebo,CD Sabadell,0,3,,,,,,,,,0,90 min,ESPN
+2026-11-20,Taca de Portugal,Porto,Paredes,1,1,,,,,,,,,0,penalties,ESPN
+2026-11-21,Taca de Portugal,AVS,Tondela,1,5,,,,,,,,,0,90 min,ESPN
+2026-11-21,Taca de Portugal,Atlético CP,Casa Pia,1,0,,,,,,,,,0,90 min,ESPN
+2026-11-21,Taca de Portugal,Estoril,Felgueiras 1932,2,3,,,,,,,,,0,90 min,ESPN
+2026-11-21,Taca de Portugal,Mafra,Arouca,2,1,,,,,,,,,0,90 min,ESPN
+2026-11-21,Taca de Portugal,Maritimo,GD Chaves,0,0,,,,,,,,,0,penalties,ESPN
+2026-11-21,Taca de Portugal,Sporting CP,Uniao da Serra,4,0,,,,,,,,,0,90 min,ESPN
+2026-11-21,Taca de Portugal,Vitória de Guimaraes,Braga,0,2,,,,,,,,,0,90 min,ESPN
+2026-11-22,Taca de Portugal,Estrela,Portimonense,1,0,,,,,,,,,0,90 min,ESPN
+2026-11-22,Taca de Portugal,Gil Vicente,Olhanense,3,1,,,,,,,,,0,90 min,ESPN
+2026-11-22,Taca de Portugal,SC Farense,Fatima,1,0,,,,,,,,,0,90 min,ESPN
+2026-11-22,Taca de Portugal,Sanjoanense,Académica de Coimbra,1,2,,,,,,,,,0,90 min,ESPN
+2026-11-22,Taca de Portugal,Torreense,Benfica,1,3,,,,,,,,,0,90 min,ESPN
+2026-11-22,Taca de Portugal,Uniao Leiria,Leca,4,2,,,,,,,,,0,extra time,ESPN
+2026-11-22,Taca de Portugal,Vianense,Rio Ave,1,0,,,,,,,,,0,90 min,ESPN
+2026-11-22,Taca de Portugal,Vitoria Sernache,Lusitania,0,1,,,,,,,,,0,90 min,ESPN
+2026-11-27,Coupe de France,AS Cannes,Le Puy,1,1,,,,,,,,,0,penalties,ESPN
+2026-11-27,Coupe de France,Le Pays Du Valois,Valenciennes,1,2,,,,,,,,,0,90 min,ESPN
+2026-11-27,Coupe de France,Pays de Saint-Omer,Caen,1,0,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,AS Etoile Matoury,FC Fleury 91,2,6,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,Avenir Foot Lozere,Montpellier,1,2,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,Bayonne,Club Franciscain,2,0,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,Bourg-Peronnas,Thionville,3,0,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,Bressuire,La Baule-Le Pouliguen,1,0,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,Castanet,Pau,0,0,,,,,,,,,0,penalties,ESPN
+2026-11-28,Coupe de France,Epinal,SC Amiens,2,0,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,FC Chambly,Avranches,1,0,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,Furiani-Agliani,AS Nancy Lorraine,0,2,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,La Roche-sur-Yon,Chateaubriant,0,0,,,,,,,,,0,penalties,ESPN
+2026-11-28,Coupe de France,Lannion,Stade Laval,1,1,,,,,,,,,0,penalties,ESPN
+2026-11-28,Coupe de France,Le Poire SV,Sablé FC,3,5,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,Loon Plage FC,Racing Club de France,1,4,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,Massay,Orléans,0,4,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,Montlucon Football,Clermont Foot,0,2,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,Nimes,Grenoble,1,0,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,Olympique Charleville Prix AM,Stade de Reims,0,2,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,Pontarlier,Siroco Les Abymes,6,1,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,Puissalicon Magalas,Riviera,1,4,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,Reipertswiller,Sundhoffen,5,1,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,Rennes TA,Rouen,1,2,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,Rives 82,Versailles 78,0,1,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,Saint-Pierre Milizac,Stade Pontivy,3,2,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,Saint-Pryvé Saint Hilaire,Selongey,3,0,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,Saint-Étienne,Villefranche,5,0,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,St-Ouen L'Aumone,Calais,2,1,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,Stade Sotteville,US Quevilly,1,3,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,Tremblay,Red Star FC 93,0,1,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,US Feurs,Annecy,2,3,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,Union Cosnoise,Sedan,3,1,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,Vannes OC,Concarneau,1,4,,,,,,,,,0,90 min,ESPN
+2026-11-28,Coupe de France,Vermelles,ES Thaon,0,2,,,,,,,,,0,90 min,ESPN
+2026-11-29,Coupe de France,Biesheim,Racing Besancon,0,0,,,,,,,,,0,penalties,ESPN
+2026-11-29,Coupe de France,FC Limonest,Hauts Lyonnais,2,1,,,,,,,,,0,90 min,ESPN
+2026-11-29,Coupe de France,La Tamponnaise,Angouleme,2,1,,,,,,,,,0,90 min,ESPN
+2026-11-29,Coupe de France,Les Ulis,ESA Linas-Montlhery,1,0,,,,,,,,,0,90 min,ESPN
+2026-11-29,Coupe de France,Nantes,Nueillaubiers,3,1,,,,,,,,,0,90 min,ESPN
+2026-11-29,Coupe de France,Racing Chambery,Anglet Genets,0,3,,,,,,,,,0,90 min,ESPN
+2026-11-29,Coupe de France,Rochefort FC,Stade Bordelais,1,4,,,,,,,,,0,90 min,ESPN
+2026-11-29,Coupe de France,Saint-Die Kellermann,Sochaux,0,0,,,,,,,,,0,penalties,ESPN
+2026-11-29,Coupe de France,St Paul en Jarez,Chassieu Declines FC,1,0,,,,,,,,,0,90 min,ESPN
+2026-11-29,Coupe de France,Talange,Oberlauterbach,0,4,,,,,,,,,0,90 min,ESPN
+2026-11-29,Coupe de France,US Marseille Endoume,Frejus,2,1,,,,,,,,,0,90 min,ESPN
+2026-12-01,Copa del Rey,Albacete,Las Palmas,2,1,,,,,,,,,0,90 min,ESPN
+2026-12-01,Copa del Rey,Antequera CF,Levante,2,0,9,8,2,4,4,2,48.9,51.1,0,90 min,ESPN
+2026-12-01,Copa del Rey,CD Extremadura,Real Betis,1,3,13,25,3,7,3,4,31.1,68.9,0,90 min,ESPN
+2026-12-01,Copa del Rey,CE Europa,Rayo Vallecano,4,4,7,7,6,5,1,2,49.8,50.2,0,penalties,ESPN
+2026-12-01,Copa del Rey,FC Cartagena,Elche,4,3,18,29,5,14,5,8,35.4,64.6,0,extra time,ESPN
+2026-12-01,Copa del Rey,Gimnástica Torrelavega,Alavés,0,2,15,23,2,10,4,4,51.5,48.5,0,90 min,ESPN
+2026-12-01,Copa del Rey,Huesca,Girona,2,3,,,,,,,,,0,90 min,ESPN
+2026-12-01,Copa del Rey,Numancia,Athletic Club,0,2,7,21,0,6,2,6,32.8,67.2,0,90 min,ESPN
+2026-12-01,Copa del Rey,Ponferradina,FC Andorra,1,2,,,,,,,,,0,extra time,ESPN
+2026-12-01,Copa del Rey,Reus FC Reddis,Racing Santander,3,1,18,20,9,9,8,7,50.4,49.6,0,90 min,ESPN
+2026-12-01,DFB-Pokal,Bayern Munich,Hertha Berlin,6,1,33,12,20,5,5,3,58.3,41.7,0,90 min,ESPN
+2026-12-01,DFB-Pokal,Borussia Mönchengladbach,SV Darmstadt 98,1,2,20,7,2,5,6,3,66.7,33.3,0,90 min,ESPN
+2026-12-01,DFB-Pokal,Holstein Kiel,FC Cologne,5,2,13,13,8,2,4,9,53.8,46.2,0,90 min,ESPN
+2026-12-01,DFB-Pokal,VfB Stuttgart,Dynamo Dresden,2,1,26,15,8,4,9,7,64,36,0,90 min,ESPN
+2026-12-01,Coppa Italia,Inter Milan,Genoa,1,0,14,10,2,3,5,4,57.6,42.4,0,90 min,ESPN
+2026-12-01,KNVB Beker,AFC,Purmersteijn,2,2,27,12,7,6,14,6,61.2,38.8,0,penalties,ESPN
+2026-12-01,KNVB Beker,Almere City,VVSB,3,0,32,6,10,2,9,3,72.9,27.1,0,90 min,ESPN
+2026-12-01,KNVB Beker,Go Ahead Eagles,TOP Oss,3,0,14,7,4,2,5,6,71.8,28.2,0,90 min,ESPN
+2026-12-01,KNVB Beker,NAC Breda,SC Genemuiden,5,1,23,14,10,4,5,3,66.7,33.3,0,90 min,ESPN
+2026-12-01,KNVB Beker,RKC Waalwijk,SC Cambuur,1,2,8,13,2,4,3,6,49.4,50.6,0,90 min,ESPN
+2026-12-01,KNVB Beker,Willem II,Excelsior,1,1,16,22,5,5,3,7,51.6,48.4,0,penalties,ESPN
+2026-12-02,Copa del Rey,Almería,Granada,0,2,,,,,,,,,0,90 min,ESPN
+2026-12-02,Copa del Rey,Arosa,Celta Vigo,1,0,5,21,4,6,1,9,33.5,66.5,0,90 min,ESPN
+2026-12-02,Copa del Rey,CD Sabadell,Sporting Gijón,0,3,,,,,,,,,0,90 min,ESPN
+2026-12-02,Copa del Rey,Ceuta,Cádiz,1,2,,,,,,,,,0,extra time,ESPN
+2026-12-02,Copa del Rey,Cultural Leonesa,Castellón,0,4,,,,,,,,,0,90 min,ESPN
+2026-12-02,Copa del Rey,Eldense,Tenerife,1,2,,,,,,,,,0,90 min,ESPN
+2026-12-02,Copa del Rey,Mirandés,Leganés,5,4,,,,,,,,,0,extra time,ESPN
+2026-12-02,Copa del Rey,Portugalete,Deportivo,2,3,16,10,5,4,8,2,45.4,54.6,0,90 min,ESPN
+2026-12-02,Copa del Rey,Rayo Majadahonda,Mallorca,1,1,,,,,,,,,0,penalties,ESPN
+2026-12-02,Copa del Rey,Sant Andreu,Eibar,3,0,,,,,,,,,0,90 min,ESPN
+2026-12-02,Copa del Rey,Sestao,Villarreal,1,2,6,12,2,5,3,8,33.9,66.1,0,90 min,ESPN
+2026-12-02,Copa del Rey,Zamora CF,Real Valladolid,1,0,,,,,,,,,0,extra time,ESPN
+2026-12-02,DFB-Pokal,Bayer Leverkusen,RB Leipzig,4,5,21,18,4,7,11,10,61.4,38.6,0,extra time,ESPN
+2026-12-02,DFB-Pokal,Eintracht Frankfurt,Borussia Dortmund,5,2,16,17,9,6,4,9,42.1,57.9,0,90 min,ESPN
+2026-12-02,DFB-Pokal,Kaiserslautern,SC Freiburg,1,2,8,17,3,6,6,4,46,54,0,90 min,ESPN
+2026-12-02,DFB-Pokal,VfL Bochum,FC Augsburg,1,2,7,15,1,5,2,4,44,56,0,90 min,ESPN
+2026-12-02,Coppa Italia,Como,Cremonese,0,2,21,10,3,5,11,4,73.7,26.3,0,90 min,ESPN
+2026-12-02,KNVB Beker,FC Eindhoven,Quick Boys,2,0,16,17,7,3,7,8,47.1,52.9,0,90 min,ESPN
+2026-12-02,KNVB Beker,Fortuna Sittard,FC Twente,1,0,7,12,2,3,3,8,36.2,63.8,0,90 min,ESPN
+2026-12-02,KNVB Beker,Heerenveen,De Treffers,3,0,35,5,15,1,13,0,73.5,26.5,0,90 min,ESPN
+2026-12-03,Copa del Rey,Amorebieta,Osasuna,0,3,6,21,1,6,1,5,40.8,59.2,0,90 min,ESPN
+2026-12-03,Copa del Rey,Atlético Paso,Sevilla,1,8,7,24,4,14,3,6,47.4,52.6,0,90 min,ESPN
+2026-12-03,Copa del Rey,Coria,Málaga,0,2,8,17,2,5,4,3,34.8,65.2,0,90 min,ESPN
+2026-12-03,Copa del Rey,Real Jaen CF,Valencia,0,2,16,6,5,1,6,3,36.8,63.2,0,90 min,ESPN
+2026-12-03,Copa del Rey,Real Zaragoza,Burgos,5,0,,,,,,,,,0,90 min,ESPN
+2026-12-03,Copa del Rey,Real Ávila,Getafe,1,0,9,12,5,4,3,11,35.1,64.9,0,90 min,ESPN
+2026-12-03,Coppa Italia,Juventus,Sassuolo,2,1,12,16,5,3,4,5,58.8,41.2,0,90 min,ESPN
+2026-12-03,KNVB Beker,Ajax Amsterdam,FC Den Bosch,5,2,28,9,11,4,12,1,69.9,30.1,0,90 min,ESPN
+2026-12-03,KNVB Beker,FC Emmen,FC Utrecht,2,5,17,17,7,9,1,8,50.5,49.5,0,90 min,ESPN
+2026-12-03,KNVB Beker,Roda JC Kerkrade,RKAV Volendam,2,2,27,17,6,2,14,6,73.1,26.9,0,penalties,ESPN
+2026-12-04,FA Cup,Wimborne Town,Bradford City,0,2,3,21,1,6,3,10,34.7,65.3,0,90 min,ESPN
+2026-12-04,FA Cup,Wycombe Wanderers,Milton Keynes Dons,0,2,15,12,0,0,9,2,54,46,0,90 min,ESPN
+2026-12-05,FA Cup,Barrow,Kidderminster Harriers,3,3,34,12,10,6,15,5,52.9,47.1,0,penalties,ESPN
+2026-12-05,FA Cup,Chesterfield,Cheltenham Town,3,1,14,7,0,0,7,2,0,0,0,90 min,ESPN
+2026-12-05,FA Cup,Colchester United,Mansfield Town,0,1,14,21,0,0,5,10,0,0,0,90 min,ESPN
+2026-12-05,FA Cup,Dover Athletic,Leicester City,0,5,7,16,4,5,2,6,26.6,73.4,0,90 min,ESPN
+2026-12-05,FA Cup,Exeter City,Stevenage,3,1,17,12,0,0,7,4,0,0,0,90 min,ESPN
+2026-12-05,FA Cup,Grimsby Town,Oldham Athletic,3,2,6,9,0,0,12,5,0,0,0,90 min,ESPN
+2026-12-05,FA Cup,Port Vale,Leyton Orient,2,2,21,16,0,0,10,9,47,53,0,penalties,ESPN
+2026-12-05,FA Cup,Reading,Stockport County,2,1,12,7,0,0,5,6,52,48,0,90 min,ESPN
+2026-12-05,FA Cup,Rochdale,Newport County,2,3,12,17,0,0,2,12,63,37,0,extra time,ESPN
+2026-12-05,FA Cup,Rotherham United,Bristol Rovers,3,0,10,10,0,0,3,3,43,57,0,90 min,ESPN
+2026-12-05,FA Cup,Shrewsbury Town,Burton Albion,3,2,13,8,0,0,5,3,47,53,0,90 min,ESPN
+2026-12-05,FA Cup,Wigan Athletic,Barnsley,2,1,8,17,0,0,2,10,44,56,0,90 min,ESPN
+2026-12-05,FA Cup,York City,Carlisle United,6,2,20,10,0,0,5,3,62,38,0,90 min,ESPN
+2026-12-06,FA Cup,AFC Fylde,Luton Town,2,4,14,16,4,7,5,5,55.9,44.1,0,90 min,ESPN
+2026-12-06,FA Cup,Crewe Alexandra,Plymouth Argyle,3,2,11,35,5,7,5,17,43.4,56.6,0,extra time,ESPN
+2026-12-06,FA Cup,Plymouth Parkway,Barnet,0,1,6,30,0,6,2,20,25.4,74.6,0,extra time,ESPN
+2026-12-06,FA Cup,Salisbury FC,Blackpool,0,3,17,13,5,6,11,2,37.3,62.7,0,90 min,ESPN
+2026-12-07,FA Cup,Guiseley,Notts County,2,4,11,17,4,6,1,8,39.3,60.7,0,90 min,ESPN
+2026-12-15,EFL Cup,Manchester City,Bradford City,5,0,19,3,6,0,7,1,87.1,12.9,0,90 min,ESPN
+2026-12-15,Copa del Rey,Antequera CF,Villarreal,1,1,16,22,5,6,6,5,37.7,62.3,0,penalties,ESPN
+2026-12-15,Copa del Rey,CE Europa,Málaga,1,0,20,14,5,3,6,5,47.1,52.9,0,90 min,ESPN
+2026-12-15,Copa del Rey,FC Cartagena,Sevilla,1,1,17,31,5,12,4,7,41.4,58.6,0,penalties,ESPN
+2026-12-15,Copa del Rey,Real Zaragoza,Barcelona,0,3,14,9,3,6,7,5,34.3,65.7,0,90 min,ESPN
+2026-12-15,Copa del Rey,Zamora CF,Real Betis,0,3,16,13,3,5,8,5,42.1,57.9,0,90 min,ESPN
+2026-12-15,Coppa Italia,Bologna,Palermo,1,1,15,15,5,6,1,3,47.4,52.6,0,penalties,ESPN
+2026-12-16,EFL Cup,Crystal Palace,Sunderland,1,0,10,7,5,3,8,5,53.6,46.4,0,90 min,ESPN
+2026-12-16,EFL Cup,Liverpool,AFC Bournemouth,4,2,17,22,5,7,3,6,41.5,58.5,0,90 min,ESPN
+2026-12-16,Copa del Rey,Arosa,Atletico Madrid,0,5,7,20,1,10,3,4,36.4,63.6,0,90 min,ESPN
+2026-12-16,Copa del Rey,Castellón,Albacete,3,1,10,14,6,2,6,8,45.4,54.6,0,90 min,ESPN
+2026-12-16,Copa del Rey,Girona,Alavés,0,3,5,13,3,5,3,0,49.4,50.6,0,90 min,ESPN
+2026-12-16,Copa del Rey,Mirandés,Deportivo,1,2,11,19,6,8,6,6,48.9,51.1,0,90 min,ESPN
+2026-12-16,Copa del Rey,Rayo Majadahonda,Osasuna,2,1,6,21,2,4,3,6,33.3,66.7,0,90 min,ESPN
+2026-12-16,Copa del Rey,Reus FC Reddis,Real Sociedad,1,2,7,21,2,6,3,5,44.1,55.9,0,90 min,ESPN
+2026-12-16,Copa del Rey,Sant Andreu,Valencia,1,2,19,16,6,6,5,7,40,60,0,90 min,ESPN
+2026-12-16,Coppa Italia,Napoli,Fiorentina,1,1,22,18,7,6,10,4,59.8,40.2,0,penalties,ESPN
+2026-12-16,KNVB Beker,GVVV,Feyenoord,0,3,7,22,2,9,1,7,32.7,67.3,0,90 min,ESPN
+2026-12-16,KNVB Beker,HSV Hoek,AZ Alkmaar,1,3,5,14,2,7,1,7,33.6,66.4,0,90 min,ESPN
+2026-12-16,KNVB Beker,PSV Eindhoven,Vitesse,3,0,28,2,7,1,9,0,75.6,24.4,0,90 min,ESPN
+2026-12-16,Taca de Portugal,Maritimo,Lusitania,4,1,,,,,,,,,0,90 min,ESPN
+2026-12-16,Taca de Portugal,Sporting CP,Atlético CP,7,1,,,,,,,,,0,90 min,ESPN
+2026-12-16,Taca de Portugal,Vianense,Mafra,0,0,,,,,,,,,0,penalties,ESPN
+2026-12-17,EFL Cup,Fleetwood Town,Everton,0,4,6,17,1,6,2,5,29.8,70.2,0,90 min,ESPN
+2026-12-17,Copa del Rey,Cádiz,Sporting Gijón,2,4,15,26,5,10,8,7,37.4,62.6,0,extra time,ESPN
+2026-12-17,Copa del Rey,FC Andorra,Tenerife,1,1,26,9,8,2,10,4,63.2,36.8,0,penalties,ESPN
+2026-12-17,Copa del Rey,Granada,Athletic Club,0,6,4,26,2,15,5,8,40.6,59.4,0,90 min,ESPN
+2026-12-17,Copa del Rey,Real Ávila,Real Madrid,1,3,15,26,6,9,4,11,31.2,68.8,0,90 min,ESPN
+2026-12-17,KNVB Beker,Excelsior '31,NEC Nijmegen,3,4,14,20,6,10,4,5,30.9,69.1,0,90 min,ESPN
+2026-12-17,Taca de Portugal,Benfica,Tondela,3,1,23,3,10,2,9,1,66,34,0,90 min,ESPN
+2026-12-17,Taca de Portugal,Uniao Leiria,Porto,0,2,,,,,,,,,0,90 min,ESPN
+2026-12-18,Coupe de France,Bayonne,Angers,3,0,19,10,9,4,8,1,45.4,54.6,0,90 min,ESPN
+2026-12-18,Coupe de France,Clermont Foot,Red Star FC 93,6,1,17,13,9,4,6,3,40.3,59.7,0,90 min,ESPN
+2026-12-18,Coupe de France,Nice,Toulouse,3,1,13,9,6,7,5,5,54.6,45.4,0,90 min,ESPN
+2026-12-18,Coupe de France,Nimes,AS Cannes,1,1,13,10,1,4,7,4,52,48,0,penalties,ESPN
+2026-12-18,Coupe de France,Oberlauterbach,Strasbourg,0,8,4,32,1,14,1,12,27.9,72.1,0,90 min,ESPN
+2026-12-18,Coupe de France,Pontarlier,Saint-Étienne,1,2,6,19,1,6,2,8,25.5,74.5,0,90 min,ESPN
+2026-12-18,Coupe de France,Stade Bordelais,Lorient,1,5,13,13,5,7,3,8,33.9,66.1,0,90 min,ESPN
+2026-12-18,Coupe de France,Stade de Reims,Rouen,2,2,17,17,6,8,5,6,57.4,42.6,0,penalties,ESPN
+2026-12-18,Coupe de France,Versailles 78,Nantes,3,0,14,10,6,4,2,3,38.4,61.6,0,90 min,ESPN
+2026-12-19,Coupe de France,Chateaubriant,Brest,0,1,6,19,3,4,5,9,30.7,69.3,0,90 min,ESPN
+2026-12-19,Coupe de France,ES Thaon,US Quevilly,2,1,10,11,4,2,5,3,50.1,49.9,0,90 min,ESPN
+2026-12-19,Coupe de France,FC Chambly,Epinal,4,0,13,5,7,1,6,5,46,54,0,90 min,ESPN
+2026-12-19,Coupe de France,FC Limonest,Annecy,1,1,13,13,7,6,5,7,37.9,62.1,0,penalties,ESPN
+2026-12-19,Coupe de France,Lannion,Le Mans,0,2,2,19,0,8,1,8,28.5,71.5,0,90 min,ESPN
+2026-12-19,Coupe de France,Les Ulis,St-Ouen L'Aumone,1,0,7,11,2,1,4,7,36.9,63.1,0,90 min,ESPN
+2026-12-19,Coupe de France,Montpellier,La Tamponnaise,4,2,10,10,6,3,4,2,74.3,25.7,0,90 min,ESPN
+2026-12-19,Coupe de France,Racing Club de France,Le Havre AC,1,2,13,16,5,9,6,4,35,65,0,90 min,ESPN
+2026-12-19,Coupe de France,Saint-Pierre Milizac,Paris Saint-Germain,0,6,4,31,0,16,1,7,28.9,71.1,0,90 min,ESPN
+2026-12-19,Coupe de France,Saint-Pryvé Saint Hilaire,Orléans,1,1,12,17,4,5,7,0,34.2,65.8,0,penalties,ESPN
+2026-12-19,Coupe de France,St Paul en Jarez,Troyes,0,7,5,34,1,15,0,11,27.4,72.6,0,90 min,ESPN
+2026-12-19,Coupe de France,Union Cosnoise,AJ Auxerre,0,0,6,10,2,2,4,5,23.7,76.3,0,penalties,ESPN
+2026-12-20,Coupe de France,Bressuire,Anglet Genets,2,3,9,14,4,8,0,8,41.9,58.1,0,90 min,ESPN
+2026-12-20,Coupe de France,Castanet,Marseille,0,5,9,14,3,8,1,5,32.3,67.7,0,90 min,ESPN
+2026-12-20,Coupe de France,FC Fleury 91,Concarneau,1,2,13,7,5,4,4,5,67.2,32.8,0,90 min,ESPN
+2026-12-20,Coupe de France,Lens,Reipertswiller,2,0,34,3,8,1,1,2,69.2,30.8,0,90 min,ESPN
+2026-12-20,Coupe de France,Lyon,AS Nancy Lorraine,2,2,11,23,4,7,5,6,57.9,42.1,0,penalties,ESPN
+2026-12-20,Coupe de France,Paris FC,Sochaux,2,3,21,5,6,3,8,0,71.6,28.4,0,90 min,ESPN
+2026-12-20,Coupe de France,Pays de Saint-Omer,Racing Besancon,1,3,9,9,3,4,7,0,50.1,49.9,0,90 min,ESPN
+2026-12-20,Coupe de France,Riviera,AS Monaco,0,6,12,16,5,11,6,4,29.5,70.5,0,90 min,ESPN
+2026-12-20,Coupe de France,Sablé FC,Stade Rennais,0,6,3,24,0,12,0,5,38.5,61.5,0,90 min,ESPN
+2026-12-20,Coupe de France,US Marseille Endoume,Bourg-Peronnas,1,0,10,14,3,2,6,3,39.3,60.7,0,90 min,ESPN
+2026-12-20,Coupe de France,Valenciennes,Lille,1,3,11,15,2,7,4,3,38,62,0,90 min,ESPN
+2026-12-22,Supercoppa Italiana,Inter Milan,Lazio,1,2,20,17,5,8,7,4,62.1,37.9,0,90 min,ESPN

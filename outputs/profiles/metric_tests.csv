@@ -1,0 +1,36 @@
+key,metric,team_games,link,miss,miss_plain
+possession,Possession,643,0.7529,7.4852,12.4034
+territory,Share of final-third touches in the game,643,0.7359,12.5475,19.4127
+touch_height,Average touch position up the pitch,643,0.7138,4.0814,5.8896
+long_spells,Spells of 10 or more passes,643,0.7011,5.0849,6.4796
+long_balls,Passes that are long balls,643,0.6923,3.0312,3.5
+pass_accuracy,Pass accuracy,643,0.6854,3.8601,4.4052
+passes_per_spell,Passes per spell of possession,643,0.6846,0.9867,1.1335
+def_height,Where they make tackles and challenges (substitute for line height),643,0.6722,5.0123,6.7076
+box_touches,Touches in the opponent's box,643,0.6695,9.2674,13.3972
+shots,Shots,643,0.6178,4.76,6.5503
+ball_win_height,Where they win the ball (substitute for line height),643,0.6043,5.5962,6.7412
+pressing,Pressing actions per 100 opponent passes,643,0.5782,2.2222,2.9825
+npxg,"Expected goals, no penalties",643,0.5717,0.8037,1.007
+take_ons,Dribbles tried,643,0.5251,5.4907,6.3006
+crosses,Crosses per 100 final-third touches,643,0.5109,2.5152,2.6443
+press_resistance,Passes completed per ball lost in own 40%,641,0.4863,32.8814,39.252
+speed,Speed up the pitch,643,0.4686,0.3059,0.3246
+high_wins,Balls won high up the pitch,643,0.4666,4.0806,4.6461
+passes_before_shot,Passes before a shot,643,0.4657,1.9655,2.1282
+long_goal_kicks,Goal kicks hit long,641,0.4601,25.2197,27.5389
+big_chances,Big chances,643,0.4601,1.8386,2.1982
+goals,Goals,644,0.3993,1.4287,1.6447
+offsides_won,Opponents caught offside (substitute for line height),643,0.3864,1.5137,1.6316
+centre,Attacks through the middle,643,0.3607,5.2198,5.7834
+left,Attacks down the left,643,0.3501,7.7823,8.2044
+fouls,Fouls,643,0.3415,3.568,3.9461
+right,Attacks down the right,643,0.3396,7.8962,8.523
+high_win_shots,Shots after winning the ball high,643,0.302,1.672,1.8027
+aerials,Headers won,643,0.2812,11.9267,13.4181
+passes_before_goal,Passes before an open-play goal,404,0.2613,4.7318,5.0141
+fast_attacks,Fast attacks,643,0.2561,1.6331,1.8639
+duels,Duels won,643,0.2169,5.5399,6.0254
+shot_quality,Expected goals per shot,643,0.2116,0.0451,0.0486
+set_piece_xg,Expected goals from set pieces,643,0.1909,0.3104,0.3492
+counter_xg,Expected goals from counter-attacks,643,0.1328,0.2794,0.2969

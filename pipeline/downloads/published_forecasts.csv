@@ -1,0 +1,61 @@
+team,forecaster,proj_points,top24_pct,top8_pct,as_of,source
+Real Madrid,StatsUltra,23,100,100,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Barcelona,StatsUltra,20,100,>99,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Paris Saint-Germain,StatsUltra,18,100,98,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Borussia Dortmund,StatsUltra,16,100,78,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Liverpool,StatsUltra,16,100,79,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Arsenal,StatsUltra,16,100,75,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Real Betis,StatsUltra,15,100,41,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Como,StatsUltra,15,100,54,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Manchester City,StatsUltra,14,100,52,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Aston Villa,StatsUltra,14,100,31,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Inter Milan,StatsUltra,13,99,30,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Porto,StatsUltra,13,95,19,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Galatasaray,StatsUltra,13,99,6,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Sporting CP,StatsUltra,12,100,6,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Club Brugge,StatsUltra,12,89,10,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Villarreal,StatsUltra,12,84,7,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Atletico Madrid,StatsUltra,12,89,3,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Bayern Munich,StatsUltra,12,88,8,2026-12-25,https://statsultra.com/forecasts/champions-league/
+RB Leipzig,StatsUltra,12,89,,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Napoli,StatsUltra,11,87,,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Fenerbahce,StatsUltra,11,69,3,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Manchester United,StatsUltra,10,65,1,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Lille,StatsUltra,10,69,,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Roma,StatsUltra,10,67,,2026-12-25,https://statsultra.com/forecasts/champions-league/
+VfB Stuttgart,StatsUltra,10,61,,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Bodo/Glimt,StatsUltra,9,32,,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Viking,StatsUltra,9,38,,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Shakhtar Donetsk,StatsUltra,8,24,,2026-12-25,https://statsultra.com/forecasts/champions-league/
+PSV Eindhoven,StatsUltra,8,24,,2026-12-25,https://statsultra.com/forecasts/champions-league/
+LASK,StatsUltra,8,22,,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Lens,StatsUltra,7,4,,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Slavia Prague,StatsUltra,6,6,,2026-12-25,https://statsultra.com/forecasts/champions-league/
+AEK Athens,StatsUltra,6,3,,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Feyenoord,StatsUltra,4,<1,,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Sabah,StatsUltra,4,,,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Slovan Bratislava,StatsUltra,1,,,2026-12-25,https://statsultra.com/forecasts/champions-league/
+Real Madrid,Opta,22.63,,,2026-12-10,https://www.si.com/soccer/supercomputer-predicts-champions-league-standings-playoffs-race-dramatic-matchday-6
+Barcelona,Opta,18.84,,,2026-12-10,https://www.si.com/soccer/supercomputer-predicts-champions-league-standings-playoffs-race-dramatic-matchday-6
+Paris Saint-Germain,Opta,17.86,,,2026-12-10,https://www.si.com/soccer/supercomputer-predicts-champions-league-standings-playoffs-race-dramatic-matchday-6
+Borussia Dortmund,Opta,16.15,,,2026-12-10,https://www.si.com/soccer/supercomputer-predicts-champions-league-standings-playoffs-race-dramatic-matchday-6
+Arsenal,Opta,15.40,,,2026-12-10,https://www.si.com/soccer/supercomputer-predicts-champions-league-standings-playoffs-race-dramatic-matchday-6
+Liverpool,Opta,15.31,,,2026-12-10,https://www.si.com/soccer/supercomputer-predicts-champions-league-standings-playoffs-race-dramatic-matchday-6
+Como,Opta,14.84,,,2026-12-10,https://www.si.com/soccer/supercomputer-predicts-champions-league-standings-playoffs-race-dramatic-matchday-6
+Real Betis,Opta,14.57,,,2026-12-10,https://www.si.com/soccer/supercomputer-predicts-champions-league-standings-playoffs-race-dramatic-matchday-6
+Manchester City,Opta,13.85,,,2026-12-10,https://www.si.com/soccer/supercomputer-predicts-champions-league-standings-playoffs-race-dramatic-matchday-6
+Aston Villa,Opta,12.97,,,2026-12-10,https://www.si.com/soccer/supercomputer-predicts-champions-league-standings-playoffs-race-dramatic-matchday-6
+Inter Milan,Opta,12.80,,,2026-12-10,https://www.si.com/soccer/supercomputer-predicts-champions-league-standings-playoffs-race-dramatic-matchday-6
+Sporting CP,Opta,12.76,,,2026-12-10,https://www.si.com/soccer/supercomputer-predicts-champions-league-standings-playoffs-race-dramatic-matchday-6
+Galatasaray,Opta,12.46,,,2026-12-10,https://www.si.com/soccer/supercomputer-predicts-champions-league-standings-playoffs-race-dramatic-matchday-6
+Porto,Opta,12.41,,,2026-12-10,https://www.si.com/soccer/supercomputer-predicts-champions-league-standings-playoffs-race-dramatic-matchday-6
+Club Brugge,Opta,12.06,,,2026-12-10,https://www.si.com/soccer/supercomputer-predicts-champions-league-standings-playoffs-race-dramatic-matchday-6
+Bayern Munich,Opta,11.94,,,2026-12-10,https://www.si.com/soccer/supercomputer-predicts-champions-league-standings-playoffs-race-dramatic-matchday-6
+Villarreal,Opta,11.81,,,2026-12-10,https://www.si.com/soccer/supercomputer-predicts-champions-league-standings-playoffs-race-dramatic-matchday-6
+Fenerbahce,Opta,11.33,,,2026-12-10,https://www.si.com/soccer/supercomputer-predicts-champions-league-standings-playoffs-race-dramatic-matchday-6
+Atletico Madrid,Opta,11.28,,,2026-12-10,https://www.si.com/soccer/supercomputer-predicts-champions-league-standings-playoffs-race-dramatic-matchday-6
+RB Leipzig,Opta,10.62,,,2026-12-10,https://www.si.com/soccer/supercomputer-predicts-champions-league-standings-playoffs-race-dramatic-matchday-6
+Napoli,Opta,10.35,,,2026-12-10,https://www.si.com/soccer/supercomputer-predicts-champions-league-standings-playoffs-race-dramatic-matchday-6
+Lille,Opta,10.13,,,2026-12-10,https://www.si.com/soccer/supercomputer-predicts-champions-league-standings-playoffs-race-dramatic-matchday-6
+Manchester United,Opta,10.11,,,2026-12-10,https://www.si.com/soccer/supercomputer-predicts-champions-league-standings-playoffs-race-dramatic-matchday-6
+Roma,Opta,9.53,,,2026-12-10,https://www.si.com/soccer/supercomputer-predicts-champions-league-standings-playoffs-race-dramatic-matchday-6
