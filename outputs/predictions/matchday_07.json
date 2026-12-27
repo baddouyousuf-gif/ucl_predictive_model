@@ -1,7 +1,7 @@
 {
  "matchday": 7,
  "kind": "live",
- "data_until": "2026-12-24",
+ "data_until": "2026-12-26",
  "first_game": "2027-01-19",
  "sims": 100000
 }

@@ -39,11 +39,12 @@ Helpers used by the steps above: `engine.py` (goal rates for any list of games),
 ## Not part of a normal round
 
 - **The tests behind the README:** `test_style.py` (does playing style help?), `test_market.py` (against the bookmakers), `test_past_tables.py` (final tables of the last two seasons), `test_profiles.py`.
+- `absences.py`: learns from past games what a missing regular costs, and tests it. The result is `outputs/absence_effect.json`, which `rounds.py` applies to the injury list.
 - **The old model:** `trees.py`, `walkforward.py`, `blend.py`. The first version used boosted trees. They stay only so the comparison can be repeated. `features.py` belongs to it too, but still supplies the Elo comparison.
 - `build_history.py` and `rebuild.sh`: rebuild the match history and all the tests from scratch.
 - `pipeline/snapshots_2026_12_25.py`: numbers copied by hand from web pages on that day.
 
-`outputs/draft_2026-12-25/` is the first version's forecast, kept to compare with. The current forecasts are in `outputs/predictions/`.
+`outputs/draft_2026-12-25/` is the first version's forecast, kept to compare with. The current forecasts are in `outputs/predictions/`. When a round gets a new forecast before it starts, the one from the earlier day moves to `outputs/earlier_forecasts/`.
 
 ## What the README shows
 

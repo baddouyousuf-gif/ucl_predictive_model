@@ -19,5 +19,6 @@ python model/style_history.py --all    # what the team profiles expected, for ev
 python model/chances.py                # set the weights of the forecast model
 python model/test_style.py             # does playing style help?
 python model/test_market.py            # against the bookmakers, with error ranges
+python model/absences.py               # what missing regulars cost, and its test
 python model/test_past_tables.py       # final tables of the last two seasons
 python update.py --no-download

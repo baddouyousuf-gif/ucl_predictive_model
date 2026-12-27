@@ -17,22 +17,13 @@ def devig(o):
 
 
 def absences(teams):
-    """How much of each club's strongest eleven (by market value) is expected to miss each matchday.
+    """How many regulars each club is expected to be without, compared with the average of the 36 clubs.
 
-    A missing player is replaced by the most valuable available club-mate in his position. The change counts only in
-    proportion to the minutes he has played this season: if he was already out, the ratings have already seen it.
+    Each player of the strongest eleven counts by his chance of missing the game times his share of the minutes this season.
+    Someone who has hardly played counts little: the ratings have already seen the club without him.
     """
-    q = workbook.table("squads_availability"); q["value"] = q.market_value_eur_m.fillna(q.market_value_eur_m.median())
-    q["minutes_share"] = q.minutes_share.fillna(0).clip(0, 1); out = {}; full = {}
-    for t, g in q.groupby("team"):
-        xi = g[g.in_strongest_xi == 1]; full[t] = xi.value.sum()
-        for md in (7, 8):
-            c = f"out_md{md}"; loss = 0.0
-            for _, p in xi[xi[c].fillna(0) > 0].iterrows():
-                b = g[(g.in_strongest_xi == 0) & (g.position == p.position) & (g[c].fillna(0) < .5)].value.max()
-                loss += p[c] * p.minutes_share * max(p.value - (b if b == b else p.value * .3), 0)
-            out[(t, md)] = np.log(1 - loss / full[t])
-    return out, pd.Series(full).reindex(teams)
+    q = workbook.table("squads_availability"); q = q[q.in_strongest_xi == 1]; share = q.minutes_share.fillna(0).clip(0, 1)
+    x = pd.DataFrame({md: (q[f"out_md{md}"].fillna(0) * share).groupby(q.team).sum() for md in (7, 8)}).reindex(teams).fillna(0); return x - x.mean()
 
 
 def implied_rates(o, rho):

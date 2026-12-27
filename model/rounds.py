@@ -17,7 +17,7 @@ comes true: whole points and goals), matchday_NN_average.csv (after that matchda
 matchday_NN_final.csv (after matchday 8), matchday_NN_places.csv (chance of every final place), matchday_NN.json
 Scores in outputs/: tracking.csv, oos_this_season_scores.csv, oos_this_season_matches.csv
 """
-import argparse, datetime as dt, json, sys
+import argparse, datetime as dt, json, shutil, sys
 from pathlib import Path
 import numpy as np, pandas as pd
 sys.path.insert(0, str(Path(__file__).parent))
@@ -77,9 +77,8 @@ def forecast(md, kind, sch, h, g, asof, weights, sims):
     x, y, R, side = E.predict(h, g, asof, fx, weights)
     T = R.table().reindex([id_[t] for t in names]); ATT, DFN = T.att.to_numpy(), T.dfn.to_numpy()
     if kind == "live":
-        miss, val = I.absences(names); s = np.polyfit(np.log(val.to_numpy()), ATT + DFN, 1)[0] / 2
-        a = np.array([miss.get((t, m), 0) for t, m in zip(left.home, left.matchday)]) * s; b = np.array([miss.get((t, m), 0) for t, m in zip(left.away, left.matchday)]) * s
-        x, y = x + a - b, y + b - a
+        miss = I.absences(names); w = json.load(open(ROOT / "outputs/absence_effect.json")); a, b = (np.array([miss.loc[t, m] for t, m in zip(left[k], left.matchday)]) for k in ("home", "away"))
+        x, y = x + w["own"] * a + w["opponent"] * b, y + w["own"] * b + w["opponent"] * a
     rates = dict(model=(x, y)); o = workbook.table("ucl_match_odds_draftkings"); o = o[o.matchday <= (8 if kind == "live" else md)].reset_index(drop=True)
     has = set(zip(o[o.matchday >= md].home, o[o.matchday >= md].away))
     if len(o):
@@ -110,6 +109,17 @@ def forecast(md, kind, sch, h, g, asof, weights, sims):
     pd.concat([v[2].assign(version=k) for k, v in out.items()]).to_csv(f"{b}_places.csv", float_format="%.5f")
     json.dump(dict(matchday=md, kind=kind, data_until=str((pd.Timestamp(asof) - pd.Timedelta(days=1)).date()), first_game=str(left[left.matchday == md].date.min()), sims=sims), open(f"{b}.json", "w"), indent=1)
     print(f"matchday {md}: {kind}, data before {pd.Timestamp(asof).date()}", flush=True)
+
+
+def keep_earlier(md, asof):
+    """A new forecast for a round never overwrites one from an earlier day: that one moves to outputs/earlier_forecasts/."""
+    f = PRED / f"matchday_{md:02d}.json"
+    if not f.exists(): return
+    made = pd.Timestamp(json.load(open(f))["data_until"]) + pd.Timedelta(days=1)
+    if made >= pd.Timestamp(asof): return
+    to = ROOT / f"outputs/earlier_forecasts/matchday_{md:02d}_{made.date()}"; to.mkdir(parents=True, exist_ok=True)
+    for x in PRED.glob(f"matchday_{md:02d}*"): shutil.copy2(x, to / x.name)
+    print(f"matchday {md}: the forecast of {made.date()} is kept in {to.relative_to(ROOT).as_posix()}")
 
 
 def score(sch, X):
@@ -173,7 +183,9 @@ def main():
     if jobs:
         g, w = style_history.games(), chances.load(); last = g[g.comp == "UCL"].date.max(); need = sch[sch.matchday < jobs[-1][0]].date.max()
         if last < pd.Timestamp(need): print(f"NOTE: the chances_by_game sheet stops at {last.date()} but games were played up to {pd.Timestamp(need).date()}. Run python update.py --style DIR to refresh it.")
-        for m, k, day in jobs: forecast(m, k, sch, h, g, day, w, a.sims)
+        for m, k, day in jobs:
+            if k == "live": keep_earlier(m, day)
+            forecast(m, k, sch, h, g, day, w, a.sims)
     return score(sch, H)
 
 

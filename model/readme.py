@@ -42,11 +42,24 @@ def record(T, S):
     return "![Predicted against actual](outputs/charts/track_record.png)\n\n" + "\n".join(rows) + "\n\n" + line
 
 
+def moved(md, m):
+    """One line on the last forecast made on an earlier day, and the games that moved most since."""
+    old = sorted((OUT / "earlier_forecasts").glob(f"matchday_{md:02d}_*"))
+    if not old: return []
+    o = pd.read_csv(old[-1] / f"matchday_{md:02d}_matches.csv"); x = m.merge(o[["home", "away", "blend_home", "blend_away"]], on=["home", "away"], suffixes=("", "_old")); x["by"] = (x.blend_home - x.blend_home_old).abs().combine((x.blend_away - x.blend_away_old).abs(), max)
+    say = []
+    for r in x.sort_values("by", ascending=False).head(3).itertuples():
+        side, was, now = max((nice(r.home), r.blend_home_old, r.blend_home), (nice(r.away), r.blend_away_old, r.blend_away), key=lambda t: abs(t[2] - t[1]))
+        if pc(was) != pc(now): say.append(f"{side} to win against {nice(r.away) if side == nice(r.home) else nice(r.home)}, {pc(was)} to {pc(now)}")
+    when = day(old[-1].name[-10:]); path = old[-1].relative_to(ROOT).as_posix()
+    return ["", f"My [{when} version]({path}) is still here, unchanged. " + ("Biggest moves since: " + "; ".join(say) + "." if say else "Nothing has moved since.")]
+
+
 def forecast(md):
     """The round ahead: the games and the table after them. Chances for the end of the league phase stay in the predictions workbook."""
     b = PRED / f"matchday_{md:02d}"; info = json.load(open(f"{b}.json")); m = pd.read_csv(f"{b}_matches.csv"); m = m[m.matchday == md]
     t = pd.read_csv(f"{b}_table.csv").sort_values("place")
-    out = [f"*Forecast from data up to {day(info['data_until'])}. Early predictions: they will move as results, injuries and odds come in.*", "",
+    out = [f"*Forecast from data up to {day(info['data_until'])}. Early predictions: they will move as results, injuries and odds come in.*", *moved(md, m), "",
            f"#### The table after matchday {md}", "", f"![Predicted table after matchday {md}](outputs/charts/matchday_{md:02d}_table.png)", "",
            f"**My top 8 after it:** {', '.join(nice(c) for c in t.club.head(8))}.", "", "The real points so far, plus 3, 1 or 0 for my pick in each game. A pick is the likeliest result, and a draw is almost never the likeliest, so the real round will have more of them.", "", "#### The games", ""]
     out += ["| Match | My pick | Home | Draw | Away | Profile against profile (xG) | My odds | DraftKings |", "|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|"]

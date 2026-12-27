@@ -8,7 +8,7 @@ This grew out of my [El Clásico forecast](https://github.com/baddouyousuf-gif/e
 
 > **These are early predictions, based on previous data.** They will change after every round as results, injuries and odds come in. That's the point: I want to see whether they get better.
 
-**How I publish.** I started this after matchday 6, so matchdays 1 to 6 were all posted at once, after they were played. For those I *replayed* the season: each forecast uses only what was known before that matchday started. From matchday 7 on, every forecast is posted *before* the games, then scored after them, and never edited.
+**How I publish.** I started this after matchday 6, so matchdays 1 to 6 were all posted at once, after they were played. For those I *replayed* the season: each forecast uses only what was known before that matchday started. From matchday 7 on, every forecast is posted *before* the games and scored after them. If I update one before the round starts, the older version stays in the repo with its date.
 
 **Jump to:** [How I'm doing](#how-im-doing) · [Methods](#methods) · [Data](#the-data) · [This round](#this-round) · [Limits](#limits) · [Run it](#run-it)
 
@@ -40,7 +40,7 @@ This grew out of my [El Clásico forecast](https://github.com/baddouyousuf-gif/e
 
 1. **Bayesian goal ratings.** Every club in Europe gets an attack and a defence rating, estimated together, so beating a weak team 5-0 doesn't count like beating a strong one 5-0. Domestic leagues give most of the evidence, and European games connect the leagues to each other. Being Bayesian, it also knows how unsure it is.
 2. **Team Profile against Team Profile.** Each club has a profile of 35 numbers: possession, pressing, passes before a goal, xG and so on, all adjusted for who they were playing. For every game, the model sets what one side usually creates against what the other usually allows. Six of the numbers feed the forecast: goals, xG, shots, shot quality, big chances and touches in the box. The other 29 describe how a team plays, but they didn't improve the predictions (see below).
-3. **Absences.** Injuries and bans in the strongest eleven lower a team's strength, based on market value and minutes played. Live forecasts only: I don't have old injury lists to replay with.
+3. **Missing regulars.** When a club loses players from its strongest eleven to injuries or bans, it scores a bit less and concedes a bit more. The size of the effect comes from past games (see below). Live forecasts only: I don't have old injury lists to replay with.
 4. **The market.** The published forecast is halfway between my model and DraftKings' odds. My model's own odds are listed next to theirs for every game.
 5. **Monte Carlo.** 100,000 simulations of the matchday, with UEFA's ten official tiebreakers.
 
@@ -60,6 +60,20 @@ I tested it on 20,601 games from 2022-23 to this autumn. Every version learned f
 
 The gain is clear over all games (0.007, 95% range 0.006 to 0.009) and likely in Europe (0.006, range 0.001 to 0.011). In the Champions League alone there are only 861 games, and that's too few to be sure (0.004, range -0.004 to 0.012).
 
+### Do missing players matter?
+
+Yes. For every past game I took the eleven players with the most minutes for each club and checked who didn't play at all. A regular who normally plays every minute costs his team about 3% of its goals, and the other side scores about 4% more. Same kind of test, on seasons the model hadn't seen:
+
+| | Games | Without this | With it | Change (95% range) |
+|---|:-:|:-:|:-:|:-:|
+| All games | 20,777 | 0.9674 | **0.9654** | -0.0020 (-0.0027 to -0.0013) |
+| Europe | 2,691 | 0.9370 | **0.9361** | -0.0008 (-0.0030 to 0.0013) |
+| Champions League | 876 | 0.9048 | **0.9020** | -0.0027 (-0.0064 to 0.0009) |
+
+It's clear over all games. In Europe alone it points the same way, but it could still be luck. One catch: the test knows who really played, and before a matchday I only have injury news. So expect a smaller gain in my forecasts.
+
+I also tried rest days, the previous game's line-up and giving recent games more weight. The first two didn't help. The third helped in the leagues but not in Europe, so I left it out.
+
 ### New model against my first one
 
 My first version, from 25 December, mixed the goal ratings with boosted trees and had no profiles.
@@ -73,7 +87,7 @@ It's better on the past seasons and slightly worse on this one. 108 games can't 
 
 ### Against the bookmakers
 
-I don't have old Champions League odds, so I compared on 12,332 league games. The bookmakers win: 0.961 against 0.973 for my model. The half-and-half mix gets 0.964. If I only wanted the lowest number, I'd copy the odds. **Going halfway is my choice, not something the tests picked:** I want a forecast that is still mine, with the market keeping it honest. It's one cell in the Settings sheet.
+I don't have old Champions League odds, so I compared on 12,332 league games. The bookmakers win: 0.961 against 0.973 for my model. The half-and-half mix gets 0.964. Knowing which regulars are missing brings my model down to 0.970, about a fifth of the way to them. If I only wanted the lowest number, I'd copy the odds. **Going halfway is my choice, not something the tests picked:** I want a forecast that is still mine, with the market keeping it honest. It's one cell in the Settings sheet.
 
 ### Can it call the final table?
 
@@ -119,7 +133,9 @@ Each edition looks one round ahead and one round back. Older rounds are in [`pas
 ### Matchday 7 · 19–20 January 2027 · forecast
 
 <!-- auto:forecast7 -->
-*Forecast from data up to 24 December 2026. Early predictions: they will move as results, injuries and odds come in.*
+*Forecast from data up to 26 December 2026. Early predictions: they will move as results, injuries and odds come in.*
+
+My [25 December 2026 version](outputs/earlier_forecasts/matchday_07_2026-12-25) is still here, unchanged. Biggest moves since: Fenerbahçe to win against Villarreal, 44% to 45%; Bayern to win against Man Utd, 48% to 47%; Inter to win against Liverpool, 42% to 41%.
 
 #### The table after matchday 7
 
@@ -133,24 +149,24 @@ The real points so far, plus 3, 1 or 0 for my pick in each game. A pick is the l
 
 | Match | My pick | Home | Draw | Away | Profile against profile (xG) | My odds | DraftKings |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| AEK Athens – Roma | 1-2 | 25% | 23% | 53% | 1.4 – 1.6 | 3.81 / 4.24 / 1.99 | 4.00 / 4.10 / 1.74 |
-| Aston Villa – Dortmund | 2-1 | 50% | 23% | 26% | 1.7 – 1.2 | 1.90 / 4.34 / 4.12 | 2.00 / 3.70 / 3.35 |
-| Bodø/Glimt – Atlético | 1-2 | 32% | 23% | 45% | 1.5 – 1.5 | 2.88 / 4.35 / 2.36 | 3.30 / 3.80 / 2.00 |
-| Galatasaray – Feyenoord | 2-1 | 56% | 21% | 23% | 1.7 – 1.4 | 1.93 / 4.73 / 3.72 | 1.62 / 4.40 / 4.50 |
-| Inter – Liverpool | 2-1 | 42% | 22% | 35% | 1.7 – 1.6 | 2.32 / 4.55 / 2.86 | 2.30 / 3.80 / 2.70 |
-| Lille – Slovan Bratislava | 3-0 | 87% | 9% | 3% | 2.0 – 0.5 | 1.14 / 11.22 / 30.17 | 1.12 / 8.50 / 16.00 |
-| Porto – Slavia Prague | 2-0 | 61% | 21% | 18% | 1.6 – 1.1 | 1.70 / 4.46 / 5.37 | 1.54 / 4.40 / 5.25 |
-| Real Madrid – LASK | 3-0 | 90% | 7% | 3% | 2.4 – 1.0 | 1.09 / 17.17 / 37.40 | 1.11 / 10.00 / 14.00 |
-| Stuttgart – Club Brugge | 2-1 | 50% | 21% | 29% | 1.9 – 1.6 | 2.02 / 4.79 / 3.37 | 1.91 / 4.10 / 3.25 |
-| Como – PSG | 1-2 | 32% | 23% | 45% | 1.5 – 1.5 | 2.86 / 4.27 / 2.40 | 3.25 / 3.70 / 2.05 |
-| Fenerbahçe – Villarreal | 2-1 | 44% | 23% | 34% | 1.5 – 1.5 | 2.27 / 4.45 / 2.99 | 2.25 / 3.60 / 2.85 |
-| Lens – Man City | 1-2 | 15% | 18% | 67% | 1.3 – 1.9 | 5.69 / 5.44 / 1.56 | 6.50 / 5.25 / 1.38 |
-| Man Utd – Bayern | 1-2 | 31% | 21% | 48% | 1.5 – 2.0 | 3.16 / 4.79 / 2.11 | 3.10 / 4.00 / 2.00 |
-| Leipzig – Shakhtar | 2-0 | 66% | 19% | 15% | 1.9 – 1.1 | 1.51 / 5.00 / 7.20 | 1.48 / 4.80 / 5.50 |
-| Betis – Arsenal | 0-1 | 20% | 23% | 57% | 1.1 – 1.6 | 5.82 / 4.62 / 1.64 | 4.00 / 3.75 / 1.80 |
-| Sabah – Napoli | 1-2 | 13% | 17% | 70% | 1.0 – 2.2 | 7.23 / 5.82 / 1.45 | 6.50 / 5.25 / 1.37 |
-| Sporting – Barcelona | 1-2 | 23% | 20% | 57% | 1.5 – 2.1 | 3.61 / 4.72 / 1.96 | 4.80 / 4.80 / 1.54 |
-| Viking – PSV | 1-2 | 31% | 21% | 48% | 1.4 – 1.9 | 3.70 / 5.07 / 1.88 | 2.75 / 4.00 / 2.20 |
+| AEK Athens – Roma | 1-2 | 24% | 22% | 54% | 1.4 – 1.6 | 3.99 / 4.30 / 1.94 | 4.00 / 4.10 / 1.74 |
+| Aston Villa – Dortmund | 2-1 | 51% | 23% | 26% | 1.7 – 1.2 | 1.89 / 4.35 / 4.15 | 2.00 / 3.70 / 3.35 |
+| Bodø/Glimt – Atlético | 1-2 | 32% | 23% | 45% | 1.5 – 1.5 | 2.87 / 4.34 / 2.38 | 3.30 / 3.80 / 2.00 |
+| Galatasaray – Feyenoord | 2-1 | 56% | 21% | 24% | 1.7 – 1.4 | 2.00 / 4.66 / 3.49 | 1.59 / 4.50 / 4.60 |
+| Inter – Liverpool | 2-1 | 41% | 22% | 36% | 1.7 – 1.6 | 2.44 / 4.53 / 2.70 | 2.30 / 3.80 / 2.70 |
+| Lille – Slovan Bratislava | 3-0 | 88% | 9% | 3% | 2.0 – 0.5 | 1.14 / 11.42 / 31.05 | 1.12 / 8.50 / 16.00 |
+| Porto – Slavia Prague | 2-0 | 61% | 21% | 17% | 1.6 – 1.1 | 1.67 / 4.51 / 5.53 | 1.54 / 4.40 / 5.25 |
+| Real Madrid – LASK | 3-0 | 90% | 7% | 3% | 2.4 – 1.0 | 1.09 / 16.91 / 36.60 | 1.11 / 10.00 / 14.00 |
+| Stuttgart – Club Brugge | 2-1 | 50% | 21% | 30% | 1.9 – 1.6 | 2.06 / 4.76 / 3.29 | 1.91 / 4.10 / 3.25 |
+| Como – PSG | 1-2 | 33% | 23% | 44% | 1.5 – 1.5 | 2.78 / 4.26 / 2.46 | 3.25 / 3.70 / 2.05 |
+| Fenerbahçe – Villarreal | 2-1 | 45% | 23% | 32% | 1.5 – 1.5 | 2.13 / 4.51 / 3.23 | 2.25 / 3.60 / 2.85 |
+| Lens – Man City | 1-2 | 15% | 18% | 67% | 1.3 – 1.9 | 5.69 / 5.43 / 1.56 | 6.50 / 5.25 / 1.38 |
+| Man Utd – Bayern | 1-2 | 32% | 21% | 47% | 1.6 – 2.0 | 2.95 / 4.75 / 2.22 | 3.10 / 4.00 / 2.00 |
+| Leipzig – Shakhtar | 2-0 | 66% | 19% | 15% | 1.9 – 1.1 | 1.51 / 5.02 / 7.27 | 1.48 / 4.80 / 5.50 |
+| Betis – Arsenal | 0-1 | 20% | 23% | 57% | 1.1 – 1.6 | 5.80 / 4.60 / 1.64 | 4.00 / 3.75 / 1.80 |
+| Sabah – Napoli | 1-2 | 13% | 17% | 70% | 1.0 – 2.2 | 7.02 / 5.74 / 1.46 | 6.50 / 5.25 / 1.37 |
+| Sporting – Barcelona | 1-2 | 23% | 20% | 57% | 1.5 – 2.1 | 3.58 / 4.71 / 1.97 | 4.80 / 4.80 / 1.54 |
+| Viking – PSV | 1-2 | 31% | 21% | 48% | 1.4 – 1.9 | 3.55 / 5.01 / 1.93 | 2.75 / 4.00 / 2.20 |
 
 The percentages are the published forecast (model and market together). Profile against profile is the xG each side should create, penalties left out: what it usually makes against what the other usually allows. My odds come from the model alone, with no margin added.
 <!-- /auto:forecast7 -->
@@ -208,7 +224,7 @@ After six rounds, Bayern are 5 points below what I predicted for them and Real M
 - For Czechia, Slovakia, Ukraine and Azerbaijan, 2025-26 league results are missing.
 - Coach changes aren't in the model. Games under the old coach still count, though older games fade.
 - Shakhtar and Sabah have few games with chance data, so for them the model leans on goals.
-- The effect of absences is an estimate that I haven't been able to test on past games.
+- The effect of missing regulars was tested with the players who really played, not with the injury news of the day. A star counts the same as any other regular with the same minutes.
 - It doesn't know who might rest players.
 
 ## Run it
@@ -226,7 +242,7 @@ New to the code? Start with [`CODE_GUIDE.md`](CODE_GUIDE.md).
 data/        UCL_Data.xlsx, the only thing the model reads (sources in data/SOURCES.md)
 pipeline/    scripts that collect the data and put it in the workbook
 model/       the model, the tests, the simulator
-outputs/     every forecast, the scores and the charts
+outputs/     every forecast, the scores and the charts (older versions in earlier_forecasts/)
 past_matchdays.md   the rounds before the last one
 dashboard/   builds the file my Tableau dashboard reads
 ```

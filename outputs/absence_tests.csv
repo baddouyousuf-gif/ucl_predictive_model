@@ -1,0 +1,6 @@
+games_in,games,model,with_missing_regulars,change,low,high,bookmakers
+all games,20777,0.96743,0.96540,-0.00203,-0.00272,-0.00133,
+European games,2691,0.93696,0.93614,-0.00083,-0.00297,0.00130,
+Champions League,876,0.90477,0.90204,-0.00272,-0.00639,0.00090,
+"Champions League, autumn 2026",141,0.93558,0.92915,-0.00644,-0.01348,0.00169,
+"League games with odds, 2022-26",12332,0.97254,0.97026,-0.00229,-0.00310,-0.00146,0.96053

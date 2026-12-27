@@ -63,8 +63,8 @@ matchday,date,team,opponent,venue,formation,coach,player,position,role,minutes,m
 1,2026-09-08,Club Brugge,Aston Villa,H,4-2-3-1,Ivan Leko,Jorne Spileers,DEF,bench,0,3.65
 1,2026-09-08,Club Brugge,Aston Villa,H,4-2-3-1,Ivan Leko,Samba Coulibaly,DEF,bench,0,
 1,2026-09-08,Club Brugge,Aston Villa,H,4-2-3-1,Ivan Leko,Lynnt Audoor,MID,bench,0,1.41
-1,2026-09-08,Club Brugge,Aston Villa,H,4-2-3-1,Ivan Leko,Wisdom Mike,MID,bench,0,6.78
 1,2026-09-08,Club Brugge,Aston Villa,H,4-2-3-1,Ivan Leko,Andrej Vasović,ATT,bench,0,9.17
+1,2026-09-08,Club Brugge,Aston Villa,H,4-2-3-1,Ivan Leko,Wisdom Mike,ATT,bench,0,6.78
 1,2026-09-08,Aston Villa,Club Brugge,A,4-2-3-1,Unai Emery,Zion Suzuki,GK,started,90,37.44
 1,2026-09-08,Aston Villa,Club Brugge,A,4-2-3-1,Unai Emery,Aaron Wan-Bissaka,DEF,started,68,17.57
 1,2026-09-08,Aston Villa,Club Brugge,A,4-2-3-1,Unai Emery,Victor Nilsson Lindelöf,DEF,started,90,3.4
@@ -950,7 +950,7 @@ matchday,date,team,opponent,venue,formation,coach,player,position,role,minutes,m
 2,2026-10-13,Inter Milan,Club Brugge,H,3-5-2,Cristian Chivu,Marcus Thuram,ATT,started,67,45.61
 2,2026-10-13,Inter Milan,Club Brugge,H,3-5-2,Cristian Chivu,Petar Sučić,MID,bench,23,47.06
 2,2026-10-13,Inter Milan,Club Brugge,H,3-5-2,Cristian Chivu,Francesco Pio Esposito,ATT,bench,23,61.27
-2,2026-10-13,Inter Milan,Club Brugge,H,3-5-2,Cristian Chivu,Djed Spence,DEF,bench,12,40.05
+2,2026-10-13,Inter Milan,Club Brugge,H,3-5-2,Cristian Chivu,Djed Spence,MID,bench,12,40.05
 2,2026-10-13,Inter Milan,Club Brugge,H,3-5-2,Cristian Chivu,Ange-Yoan Bonny,ATT,bench,12,41.72
 2,2026-10-13,Inter Milan,Club Brugge,H,3-5-2,Cristian Chivu,Aleksandar Stanković,MID,bench,2,42.01
 2,2026-10-13,Inter Milan,Club Brugge,H,3-5-2,Cristian Chivu,Ivan Provedel,GK,bench,0,2.24
